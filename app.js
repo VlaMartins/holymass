@@ -538,11 +538,10 @@ function renderQueue() {
 }
 
 function setCatalog(songs, savedQueue = queue, selectedId = selected?.id) {
-  const firstSong = songs[0];
   catalog = songs.sort((a, b) => titleOrder.compare(a.sortName, b.sortName));
   byId = new Map(catalog.map((song) => [song.id, song]));
   queue = savedQueue.filter((id) => byId.has(id));
-  select(byId.get(selectedId) ?? firstSong);
+  select(byId.get(selectedId));
   renderResults();
   renderQueue();
 }
