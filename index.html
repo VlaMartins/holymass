@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Canto | Projeção de celebrações</title>
+<script>
+  try {
+    if (localStorage.getItem("canto-theme") === "dark") document.documentElement.dataset.theme = "dark";
+  } catch {}
+</script>
+<link rel="stylesheet" href="style.css">
+<script defer src="repertorio.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="brand-icon" aria-hidden="true">♫</span><div><strong>Canto</strong><small>Projeção de celebrações</small></div></div>
+  <div class="repertoire-actions">
+    <button id="theme-toggle" class="outline" type="button">Modo escuro</button>
+    <button id="import" class="outline">↑ <span>Importar JSON</span></button>
+    <button id="export" class="outline">↓ <span>Baixar JSON</span></button>
+    <button id="new-song" class="primary">＋ Novo canto</button>
+  </div>
+  <input type="file" id="file" accept=".json,application/json" hidden>
+</header>
+<main class="workspace">
+  <section class="panel library" aria-labelledby="library-heading">
+    <div class="section-head"><h2 id="library-heading">Repertório</h2><span id="count" class="muted"></span></div>
+    <label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Buscar canto, número ou trecho" aria-label="Buscar canto, artista, número do hinário ou trecho"><kbd>/</kbd></label>
+    <div id="results" class="results"></div>
+    <div class="queue">
+      <div class="section-head"><h2>Fila da celebração</h2><span id="queue-count" class="muted"></span></div>
+      <ol id="queue-list"></ol>
+      <div class="queue-actions"><button id="save" class="outline">Salvar fila</button><button id="clear-queue" class="subtle">Limpar fila</button></div>
+    </div>
+  </section>
+  <section class="panel song" aria-labelledby="song-title">
+    <div class="song-header">
+      <div class="eyebrow" id="song-info"></div><h1 id="song-title"></h1>
+      <div class="song-actions"><button id="enqueue" class="outline">＋ Adicionar à fila</button><button id="edit-song" class="outline">Editar canto</button><div id="links"></div></div>
+    </div>
+    <div class="slides-heading"><h2>Slides</h2><small class="muted">Clique em um slide para projetar</small></div>
+    <div id="slides" class="slides"></div>
+  </section>
+  <aside class="panel controls" aria-labelledby="projection-heading">
+    <div class="section-head"><h2 id="projection-heading">Telão</h2><span id="connection" class="connection">Fechado</span></div>
+    <div id="preview" class="screen" data-mode="clear"><div class="screen-text"></div></div>
+    <p id="projection-state" class="projection-state"></p>
+    <button id="open-screen" class="primary"><span aria-hidden="true">↗</span> Abrir janela do telão</button>
+    <div class="control-actions">
+      <button id="black" class="outline"><span>Tela preta</span><kbd>P</kbd></button>
+      <button id="clear" class="outline"><span>Limpar texto</span><kbd>C</kbd></button>
+    </div>
+    <div class="shortcuts"><h2>Atalhos</h2><dl><div><dt>Buscar</dt><dd><kbd>/</kbd> <kbd>Ctrl K</kbd></dd></div><div><dt>Avançar slide</dt><dd><kbd>↓</kbd> <kbd>→</kbd></dd></div><div><dt>Voltar slide</dt><dd><kbd>↑</kbd> <kbd>←</kbd></dd></div><div><dt>Sair da busca / limpar texto</dt><dd><kbd>Esc</kbd></dd></div></dl></div>
+  </aside>
+</main>
+<footer><span id="status" role="status"></span><span class="local"><i></i> Sessão local</span></footer>
+<div id="result-menu" popover>
+  <button id="enqueue-menu-item" type="button" autofocus>Adicionar à fila da celebração</button>
+</div>
+<dialog id="song-editor" class="panel-dialog" aria-labelledby="editor-title">
+  <form id="song-form">
+    <h2 id="editor-title">Novo canto</h2>
+    <p id="editor-destination" class="muted"></p>
+    <label>Nome do canto <input name="name" required autofocus></label>
+    <label>Artista ou categoria <input name="artist"></label>
+    <label>Letra <textarea name="lyrics" rows="8" required aria-describedby="lyrics-help"></textarea></label>
+    <p id="lyrics-help" class="muted">Separe as estrofes com uma linha em branco. Cada estrofe vira um slide.</p>
+    <details>
+      <summary>Links opcionais</summary>
+      <label>YouTube <input type="url" name="youtube_url" placeholder="https://"></label>
+      <label>Cifra <input type="url" name="cifra_url" placeholder="https://"></label>
+      <label>Letra <input type="url" name="letra_url" placeholder="https://"></label>
+    </details>
+    <p id="editor-error" class="editor-error" role="alert" hidden></p>
+    <div class="editor-actions">
+      <button id="cancel-song" type="button" class="outline">Cancelar</button>
+      <button id="delete-song" type="button" class="outline danger-text" hidden>Excluir canto</button>
+      <button id="save-song" type="submit" class="primary">Salvar canto</button>
+    </div>
+  </form>
+</dialog>
+<dialog id="delete-dialog" class="panel-dialog" aria-labelledby="delete-title" aria-describedby="delete-warning delete-description">
+  <form id="delete-form">
+    <h2 id="delete-title">Você deseja excluir esse canto?</h2>
+    <p id="delete-warning">Em caso de exclusão, ele não poderá mais ser recuperado!</p>
+    <p id="delete-description"></p>
+    <p id="delete-error" class="editor-error" role="alert" hidden></p>
+    <div class="editor-actions">
+      <button id="cancel-delete" type="button" class="outline" autofocus>Cancelar</button>
+      <button id="confirm-delete" type="submit" class="danger-button">Excluir canto</button>
+    </div>
+  </form>
+</dialog>
+</body>
+</html>
