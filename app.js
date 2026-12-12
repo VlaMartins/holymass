@@ -47,8 +47,23 @@ const bundledCollections = [
   { version: "bacabal-2026", prefix: "hinario-liturgico-bacabal-" },
   { version: "catanduvas-2010", prefix: "catanduvas-" }
 ];
+const bundledAdditionsRevision = "cantos-2026-12";
+const bundledAdditionIds = [
+  "canto-08a9f58b-9cd8-4858-abbb-29d0dcdb0280",
+  "canto-d7b90cc5-3c03-43e4-8d39-b13482e37427",
+  "canto-26c6eeb0-5a18-4a2d-8d17-0cb065f98f23",
+  "canto-eb80ff3d-a75d-42ac-8167-ebf75a1cc111",
+  "canto-ee10e7a5-ffe9-4710-9437-f846962b0245",
+  "canto-a0ef55a3-4874-4f73-b6a4-d94649276d7a",
+  "canto-a55c7b3b-3713-4a36-9af7-21d41666b488",
+  "canto-0c6d5bd0-c974-40ab-b03a-1b15d3457df1",
+  "canto-f69bb0b2-d451-4f8d-940a-4a11bd2263d1",
+  "canto-521bf8cf-83a8-4d55-b866-51e5ae988d3d",
+  "canto-7c7bb5ac-93d4-4e7b-aa22-535122fbbefa",
+  "canto-80161c4e-ce3e-41ab-8fa5-9b01ebb4cf43"
+];
 const bundledLinkRevision = "links-2026-12";
-const bundledHymnal = [...bundledCollections.map(({ version }) => version), bundledLinkRevision].join("+");
+const bundledHymnal = [...bundledCollections.map(({ version }) => version), bundledLinkRevision, bundledAdditionsRevision].join("+");
 let repertoireDocument = { musics: repertorioInicial };
 let adminAuthenticated = false;
 let repertoireRevision;
@@ -678,6 +693,11 @@ function addBundledHymns(data, bundledVersion) {
     const collection = repertorioInicial.filter((song) => song.id.startsWith(prefix));
     return collection.some((song) => savedIds.has(song.id)) ? [] : collection;
   });
+  if (!applied.has(bundledAdditionsRevision)) {
+    for (const id of bundledAdditionIds) {
+      if (!savedIds.has(id) && bundledById.has(id)) additions.push(bundledById.get(id));
+    }
+  }
   const includeLinks = !applied.has(bundledLinkRevision);
   let changed = Boolean(additions.length);
   const songs = data.musics.map((song) => {
