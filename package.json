@@ -1,0 +1,11 @@
+{
+  "name": "canto-holymass",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "senha": "node server.mjs --gerar-hash"
+  }
+}

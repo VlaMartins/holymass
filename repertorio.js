@@ -32,8 +32,8 @@ const repertorioInicial = [
     "id": "natal-noite-feliz",
     "name": "Noite Feliz",
     "artist": "Natal",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=kI-8PJ_thcc",
+    "cifra_url": "https://www.cifraclub.com.br/natal/noite-feliz/versao-2.html",
     "letra_url": "https://www.letras.mus.br/natal/509388/",
     "content": [
       "Noite feliz, noite feliz<br>Ó Senhor, Deus de amor<br>Pobrezinho nasceu em Belém<br>Eis na lapa Jesus, nosso bem",
@@ -49,7 +49,7 @@ const repertorioInicial = [
     "id": "jesse-o-noite-santa",
     "name": "Ó Noite Santa",
     "artist": "Jessé",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=vkEPrmiQma0",
     "cifra_url": "",
     "letra_url": "https://www.letras.mus.br/jesse/1126678/",
     "content": [
@@ -65,7 +65,7 @@ const repertorioInicial = [
     "id": "comunidade-recado-noite-excelsa",
     "name": "Noite Excelsa",
     "artist": "Comunidade Recado",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=rAH_2CPPzMM",
     "cifra_url": "",
     "letra_url": "https://www.letras.mus.br/comunidade-recado/noite-excelsa/",
     "content": [
@@ -97,8 +97,8 @@ const repertorioInicial = [
     "id": "natal-e-vida-que-nasce",
     "name": "Natal é Vida que Nasce",
     "artist": "",
-    "youtube_url": "https://www.youtube.com/embed/",
-    "cifra_url": "https://www.cifraclub.com.br/",
+    "youtube_url": "https://www.youtube.com/watch?v=pDQ_vTytj1k",
+    "cifra_url": "https://www12.senado.leg.br/institucional/ouvidoria/arquivos-pdfs/teste-de-pdf#page=46",
     "letra_url": "https://www.letras.mus.br/",
     "content": [
       "NATAL É VIDA QUE NASCE.<br>NATAL É CRISTO QUE VEM.<br>NÓS SOMOS O SEU PRESÉPIO<br>E A NOSSA CASA É BELÉM.",
@@ -132,8 +132,8 @@ const repertorioInicial = [
     "id": "anjos-de-resgate-maria-da-eucaristia",
     "name": "Maria da Eucaristia",
     "artist": "Anjos de Resgate",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=UMw17Rr1d1g",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=422",
     "letra_url": "https://www.letras.mus.br/anjos-de-resgate-musicas/244414/",
     "content": [
       "Quão grande graça após uma consagração<br>Feita por Pedro, por Tiago ou por João<br>A mãe que alimentou Jesus em seu ser<br>Comunga agora o Deus, comunhão",
@@ -149,7 +149,7 @@ const repertorioInicial = [
     "id": "aline-barros-vem-chegando-o-natal",
     "name": "Vem Chegando o Natal",
     "artist": "Aline Barros",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=YhOXnXyNl_I",
     "cifra_url": "",
     "letra_url": "https://www.letras.mus.br/aline-barros/547180/",
     "content": [
@@ -194,7 +194,7 @@ const repertorioInicial = [
     "id": "flávio-vitor-jr.-enquanto-eu-te-adoro",
     "name": "Enquanto Eu Te Adoro",
     "artist": "Flávio Vitor Jr.",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=3ynmTTyBg3w",
     "cifra_url": "",
     "letra_url": "https://www.letras.mus.br/flavio-vitor-jr/enquanto-eu-te-adoro/",
     "content": [
@@ -208,7 +208,7 @@ const repertorioInicial = [
     "id": "fraternidade-o-caminho-pedi-e-vos-será-dado",
     "name": "Pedi e Vos Será Dado",
     "artist": "Fraternidade O Caminho",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=vNZwH2lpXQA",
     "cifra_url": "",
     "letra_url": "https://www.letras.mus.br/fraternidade-caminho/1516847/",
     "content": [
@@ -236,7 +236,7 @@ const repertorioInicial = [
     "id": "frei-gilson-tu-és-o-centro",
     "name": "Tu És o Centro",
     "artist": "Frei Gilson",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=FURNjcDNVd4",
     "cifra_url": "",
     "letra_url": "https://www.letras.mus.br/frei-gilson/tu-es-o-centro/",
     "content": [
@@ -250,8 +250,8 @@ const repertorioInicial = [
     "id": "shalom-cordeiro-de-deus",
     "name": "Cordeiro de Deus",
     "artist": "Comunidade Católica Shalom",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=janev45m3K4",
+    "cifra_url": "https://www.moru.com.br/CIFRAS/cifras11.htm#_Toc186028251",
     "letra_url": "https://www.letras.mus.br/comunidade-catolica-shalom/cordeiro-de-jesus/",
     "content": [
       "Cordeiro de Deus que tirais o pecado do mundo<br>Tende Piedade!",
@@ -396,7 +396,7 @@ const repertorioInicial = [
     "id": "padre-reginaldo-manzotti-pelo-nome-(as-muralhas-vão-cair)",
     "name": "Pelo Nome (As Muralhas Vão Cair)",
     "artist": "Padre Reginaldo Manzotti",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=jWo0hu6ljWM",
     "cifra_url": "",
     "letra_url": "https://www.letras.mus.br/padre-reginaldo-manzotti/pelo-nome-as-muralhas-vao-cair",
     "content": [
@@ -412,7 +412,7 @@ const repertorioInicial = [
     "id": "eliana-ribeiro-enviai",
     "name": "Enviai",
     "artist": "Eliana Ribeiro",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=qBpYmwwGSVI",
     "cifra_url": "",
     "letra_url": "https://www.letras.mus.br/eliana-ribeiro/1601964/",
     "content": [
@@ -430,7 +430,7 @@ const repertorioInicial = [
     "id": "diante-do-trono-águas-purificadoras",
     "name": "Águas Purificadoras",
     "artist": "Diante do Trono",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=e-QIQWy43wk",
     "cifra_url": "",
     "letra_url": "https://www.letras.mus.br/diante-do-trono/80790/",
     "content": [
@@ -444,7 +444,7 @@ const repertorioInicial = [
     "id": "suely-façanha-com-poesia",
     "name": "Com Poesia",
     "artist": "Suely Façanha",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=CoQZPTlAimI",
     "cifra_url": "",
     "letra_url": "https://www.letras.mus.br/suely-facanha/804207/",
     "content": [
@@ -459,7 +459,7 @@ const repertorioInicial = [
     "name": "Laços de Amor",
     "artist": "Mensagem Brasil",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=30",
     "letra_url": "https://www.letras.mus.br/mensagem-brasil/475582/",
     "content": [
       "Senhor, nos escolheste desde sempre<br>E conduziste o nosso caminhar<br>Com laços de amor nos envolveste<br>Criaste-nos somente para amar",
@@ -472,7 +472,7 @@ const repertorioInicial = [
     "id": "voz-da-verdade-o-escudo",
     "name": "O Escudo",
     "artist": "Voz da Verdade",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=9GMkZ3FX2sI",
     "cifra_url": "",
     "letra_url": "https://www.letras.mus.br/voz-da-verdade/192851/",
     "content": [
@@ -488,8 +488,8 @@ const repertorioInicial = [
     "id": "músicas-católicas-tão-sublime-sacramento",
     "name": "Tão Sublime Sacramento",
     "artist": "Músicas Católicas",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=wox-PHXYnoo",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=266",
     "letra_url": "https://www.letras.mus.br/catolicas/1169086",
     "content": [
       "Tão sublime sacramento<br>Adoremos neste altar<br>Pois o Antigo Testamento<br>Deu ao Novo seu lugar<br>Venha a fé, por suplemento<br>Os sentidos completar",
@@ -502,7 +502,7 @@ const repertorioInicial = [
     "id": "músicas-católicas-agora-o-tempo-se-cumpriu",
     "name": "Agora o Tempo Se Cumpriu",
     "artist": "Músicas Católicas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=Gq0bmEXYWFY",
     "cifra_url": "",
     "letra_url": "https://www.letras.mus.br/catolicas/agora-o-tempo-se-cumpriu",
     "content": [
@@ -526,8 +526,8 @@ const repertorioInicial = [
     "id": "músicas-católicas-consagração-à-nossa-senhora",
     "name": "Consagração À Nossa Senhora",
     "artist": "Músicas Católicas",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=Xy6haZelsn0",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=133",
     "letra_url": "https://www.letras.mus.br/catolicas/1169030",
     "content": [
       "Ó, minha Senhora e também minha Mãe<br>Eu me ofereço inteiramente, todo a Vós<br>E em prova da minha devoção<br>Eu hoje Vos dou meu coração",
@@ -540,7 +540,7 @@ const repertorioInicial = [
     "id": "músicas-católicas-teu-sou",
     "name": "Teu Sou",
     "artist": "Músicas Católicas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=hTHYLvHMn7E",
     "cifra_url": "",
     "letra_url": "https://www.letras.mus.br/catolicas/1233477",
     "content": [
@@ -574,7 +574,7 @@ const repertorioInicial = [
     "id": "cassiane-com-muito-louvor",
     "name": "Com Muito Louvor",
     "artist": "Cassiane",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=6qmmG7v1eSk",
     "cifra_url": "",
     "letra_url": "https://www.letras.mus.br/cassiane/1247638",
     "content": [
@@ -591,8 +591,8 @@ const repertorioInicial = [
     "id": "músicas-católicas-a-bíblia-é-a-palavra-de-deus",
     "name": "A Bíblia É a Palavra de Deus",
     "artist": "Músicas Católicas",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=4u93vTqze44",
+    "cifra_url": "https://www12.senado.leg.br/institucional/ouvidoria/arquivos-pdfs/teste-de-pdf#page=216",
     "letra_url": "https://www.letras.mus.br/catolicas/1893778",
     "content": [
       "A bíblia é a palavra de Deus<br>Semeada no meio do povo<br>Que cresceu e cresceu e nos transformou<br>Ensinando-nos viver num mundo novo",
@@ -608,8 +608,8 @@ const repertorioInicial = [
     "id": "músicas-católicas-a-ele-a-glória",
     "name": "A Ele a Glória",
     "artist": "Músicas Católicas",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=8Z4RxbpT8aw",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=117",
     "letra_url": "https://www.letras.mus.br/catolicas/1109358",
     "content": [
       "Alfa, ômega, princípio e fim<br>Sim ele é, sim ele é<br>Sim ele é, sim ele é",
@@ -624,8 +624,8 @@ const repertorioInicial = [
     "id": "músicas-católicas-a-viagem",
     "name": "A Viagem",
     "artist": "Músicas Católicas",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=1ODIN9pdRHo",
+    "cifra_url": "https://www.moru.com.br/CIFRAS/cifras11.htm#_Toc186028195",
     "letra_url": "https://www.letras.mus.br/catolicas/1109385",
     "content": [
       "A viagem",
@@ -639,8 +639,8 @@ const repertorioInicial = [
     "id": "músicas-católicas-abraço-de-pai",
     "name": "Abraço de Pai",
     "artist": "Músicas Católicas",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=Tnm0TwM8TCo",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=26",
     "letra_url": "https://www.letras.mus.br/catolicas/1265638",
     "content": [
       "Quanto eu esperei, ansioso queria te ver<br>E te falar o que há em mim, já não podia me conter.<br>Me decidi, Senhor, hoje quero rasgar meu viver<br>E te mostrar meu coração, tudo o que tenho e sou.",
@@ -654,7 +654,7 @@ const repertorioInicial = [
     "name": "Alegres Vamos À Casa do Pai",
     "artist": "Músicas Católicas",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://www12.senado.leg.br/institucional/ouvidoria/arquivos-pdfs/teste-de-pdf#page=37",
     "letra_url": "https://www.letras.mus.br/catolicas/1893775",
     "content": [
       "Alegres vamos à casa do Pai<br>E na alegria cantar Seu louvor!<br>Em sua casa, somos felizes<br>Participamos da ceia do amor",
@@ -667,7 +667,7 @@ const repertorioInicial = [
     "id": "músicas-católicas-aleluia,-ponho-me-a-ouvir",
     "name": "Aleluia, Ponho-me a Ouvir",
     "artist": "Músicas Católicas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=l_XTo_ydR84",
     "cifra_url": "",
     "letra_url": "https://www.letras.mus.br/catolicas/aleluia-ponho-me-a-ouvir",
     "content": [
@@ -678,8 +678,8 @@ const repertorioInicial = [
     "id": "músicas-católicas-amar-te-mais",
     "name": "Amar-te Mais",
     "artist": "Músicas Católicas",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=HY-hISwSkBc",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=89",
     "letra_url": "https://www.letras.mus.br/catolicas/1109399",
     "content": [
       "Amar-te mais que a mim mesmo<br>Amar-te mais que tudo que há aqui<br>Amar-te mais que aos mais queridos<br>Amar-te e dar a vida só por ti",
@@ -691,7 +691,7 @@ const repertorioInicial = [
     "id": "músicas-católicas-antes-da-morte-e-ressurreição",
     "name": "Antes da Morte e Ressurreição",
     "artist": "Músicas Católicas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=Ll9b6ODrVsA",
     "cifra_url": "",
     "letra_url": "https://www.letras.mus.br/catolicas/1704938",
     "content": [
@@ -717,7 +717,7 @@ const repertorioInicial = [
     "id": "músicas-católicas-bendito-és-tu",
     "name": "Bendito És Tu",
     "artist": "Músicas Católicas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=8P2WP27YuMQ",
     "cifra_url": "",
     "letra_url": "https://www.letras.mus.br/catolicas/bendito-es-tu-o-deus-criador",
     "content": [
@@ -732,7 +732,7 @@ const repertorioInicial = [
     "id": "canção-nova-tão-perto-de-mim",
     "name": "Tão Perto de Mim",
     "artist": "Canção Nova",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=niw1I7lplhU",
     "cifra_url": "",
     "letra_url": "https://www.letras.mus.br/cancao-nova/423919",
     "content": [
@@ -749,7 +749,7 @@ const repertorioInicial = [
     "id": "músicas-católicas-caminhando-com-maria",
     "name": "Caminhando Com Maria",
     "artist": "Músicas Católicas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=DCU6Q0vSpwc",
     "cifra_url": "",
     "letra_url": "https://www.letras.mus.br/catolicas/1609909",
     "content": [
@@ -767,8 +767,8 @@ const repertorioInicial = [
     "id": "músicas-católicas-como-são-belos",
     "name": "Como São Belos",
     "artist": "Músicas Católicas",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=jkKHldH9aqg",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=127",
     "letra_url": "https://www.letras.mus.br/catolicas/1169029",
     "content": [
       "Como são belos os pés do mensageiro que anuncia a paz<br>Como são belos os pés do mensageiro que anuncia o Senhor<br>Ele vive, Ele reina, Ele é Deus e Senhor<br>Ele vive, Ele reina, Ele é Deus e Senhor<br>O meu Senhor chegou com toda Glória, vivo Ele está, Ele está<br>Bem junto a nós, Seu Corpo Santo a nos tocar. E vivo eu sei, Ele está<br>Ele vive, Ele reina, Ele é Deus e Senhor<br>Ele vive, Ele reina, Ele é Deus e Senhor",
@@ -779,7 +779,7 @@ const repertorioInicial = [
     "id": "músicas-católicas-cristãos,-vinde-todos",
     "name": "Cristãos, Vinde Todos",
     "artist": "Músicas Católicas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=PoE_NK-bRDM",
     "cifra_url": "",
     "letra_url": "https://www.letras.mus.br/catolicas/1332909",
     "content": [
@@ -801,7 +801,7 @@ const repertorioInicial = [
     "name": "Deus Existe",
     "artist": "Músicas Católicas",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=64",
     "letra_url": "https://www.letras.mus.br/catolicas/1169036",
     "content": [
       "Deus existe e eu o posso tocar, se a ele entregar o meu<br>coração pois e nele que se encontra a Salvação",
@@ -822,7 +822,7 @@ const repertorioInicial = [
     "name": "Deus do Impossível",
     "artist": "Músicas Católicas",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=217",
     "letra_url": "https://www.letras.mus.br/catolicas/1896996",
     "content": [
       "O meu Deus é o Deus do impossível.<br>Iavé, Jireh.<br>O grande El Shadday,<br>Que abriu o mar vermelho e ao seu povo fez passar.<br>Que da rocha água limpa fez brotar.",
@@ -836,7 +836,7 @@ const repertorioInicial = [
     "name": "Deus Trino",
     "artist": "Músicas Católicas",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=255",
     "letra_url": "https://www.letras.mus.br/catolicas/1931846",
     "content": [
       "Em nome do Pai<br>em nome do Filho<br>do Espírito Santo é que estamos aqui",
@@ -849,8 +849,8 @@ const repertorioInicial = [
     "id": "músicas-católicas-diante-do-rei",
     "name": "Diante do Rei",
     "artist": "Músicas Católicas",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=Or_b6_s_k0M",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=23",
     "letra_url": "https://www.letras.mus.br/catolicas/1930365",
     "content": [
       "Vem, senhor jesus<br>O coração já bate forte ao te ver<br>A tua graça hoje quero receber<br>Sem a benção do senhor não sei viver",
@@ -862,8 +862,8 @@ const repertorioInicial = [
     "id": "músicas-católicas-eis-o-tempo-de-conversão",
     "name": "Eis o Tempo de Conversão",
     "artist": "Músicas Católicas",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=gzw4OxGVGoI",
+    "cifra_url": "https://www12.senado.leg.br/institucional/ouvidoria/arquivos-pdfs/teste-de-pdf#page=32",
     "letra_url": "https://www.letras.mus.br/catolicas/eis-o-tempo-de-conversao",
     "content": [
       "Eis o tempo de conversão<br>Eis o dia da salvação<br>Ao Pai voltemos, juntos andemos<br>Eis o tempo de conversão!",
@@ -881,8 +881,8 @@ const repertorioInicial = [
     "id": "músicas-católicas-estás-entre-nós",
     "name": "Estás Entre Nós",
     "artist": "Músicas Católicas",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=EWDYdJSLT_o",
+    "cifra_url": "https://www12.senado.leg.br/institucional/ouvidoria/arquivos-pdfs/teste-de-pdf#page=159",
     "letra_url": "https://www.letras.mus.br/catolicas/1212899",
     "content": [
       "Tu és minha vida, outro Deus não há<br>Tu és minha estrada, a minha verdade<br>Em tua Palavra eu caminharei, enquanto eu viver<br>E até quando tu quiseres<br>Já não sentirei temor, pois estás aqui<br>Tu estás no meio de nós",
@@ -912,7 +912,7 @@ const repertorioInicial = [
     "id": "músicas-católicas-imaculada,-maria-de-deus",
     "name": "Imaculada, Maria de Deus",
     "artist": "Músicas Católicas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=Ry0iQs39wIs",
     "cifra_url": "",
     "letra_url": "https://www.letras.mus.br/catolicas/imaculada",
     "content": [
@@ -930,8 +930,8 @@ const repertorioInicial = [
     "id": "adriana-arydes-colo-de-mãe",
     "name": "Colo de Mãe",
     "artist": "Adriana Arydes",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=KqMqqFEDlQc",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=57",
     "letra_url": "https://www.letras.mus.br/adriana/219368",
     "content": [
       "Ave cheia de graça, bendita sejas mãe<br>Te amo com amor eterno, singelo de coração<br>Quero então colocar minha vida em tuas mãos<br>Sentir que podes ninar-me, mãezinha, com tua proteção",
@@ -943,8 +943,8 @@ const repertorioInicial = [
     "id": "adriana-arydes-lindo-céu",
     "name": "Lindo Céu",
     "artist": "Adriana Arydes",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=RaCbRfReXXk",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=396",
     "letra_url": "https://www.letras.mus.br/adriana/178755",
     "content": [
       "Por sobre as nuvens<br>Existe um lindo céu<br>Maravilhoso céu<br>Morada dos anjos",
@@ -966,8 +966,8 @@ const repertorioInicial = [
     "id": "adriana-arydes-quem-perde-a-sua-vida-a-encontrará",
     "name": "Quem Perde a Sua Vida a Encontrará",
     "artist": "Adriana Arydes",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=rBa6XUA_F3I",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=68",
     "letra_url": "https://www.letras.mus.br/adriana/178756",
     "content": [
       "Quem perde a sua vida por mim<br>A encontrará, a encontrará, a encontrará",
@@ -983,8 +983,8 @@ const repertorioInicial = [
     "id": "adriana-arydes-se-compreendesses-o-dom-de-deus",
     "name": "Se Compreendesses o Dom de Deus",
     "artist": "Adriana Arydes",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=ri0wtLrEqy4",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=28",
     "letra_url": "https://www.letras.mus.br/adriana/205610",
     "content": [
       "Se compreendesses o Dom de Deus<br>Se compreendesses o amor que Deus tem por Ti<br>Se descobrisses o que Ele quer te presentear",
@@ -998,7 +998,7 @@ const repertorioInicial = [
     "name": "Pra Te Louvar",
     "artist": "Adriana Arydes",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=58",
     "letra_url": "https://www.letras.mus.br/adriana/221024",
     "content": [
       "Pra te louvar foi que eu nasci Senhor, eu sei<br>Pra te louvar um novo canto entoarei",
@@ -1011,8 +1011,8 @@ const repertorioInicial = [
     "id": "adriana-arydes-nada-é-impossivel-para-ti",
     "name": "Nada É Impossivel Para Ti",
     "artist": "Adriana Arydes",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=vFY6QVtM8AM",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=400",
     "letra_url": "https://www.letras.mus.br/adriana/409739",
     "content": [
       "Por que tenho medo<br>Se nada é impossível para ti?<br>Por que tenho medo<br>Se nada é impossível para ti?",
@@ -1034,8 +1034,8 @@ const repertorioInicial = [
     "id": "adriana-arydes-glória-e-majestade",
     "name": "Glória e Majestade",
     "artist": "Adriana Arydes",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=Elg1AVu3F98",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=399",
     "letra_url": "https://www.letras.mus.br/adriana/200874",
     "content": [
       "Deus criou o céu<br>Criou o mar, criou a terra<br>Tudo o que há",
@@ -1047,8 +1047,8 @@ const repertorioInicial = [
     "id": "adriana-arydes-pacto-de-esperança",
     "name": "Pacto de Esperança",
     "artist": "Adriana Arydes",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=0Wuv3ngH0Zg",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=56",
     "letra_url": "https://www.letras.mus.br/adriana/221023",
     "content": [
       "Me surpreende Senhor<br>Achar-te tão pequeno em um humilde pão<br>Que minha boca pode triturar<br>E poder sentir dentro de mim um amigo de verdade",
@@ -1093,7 +1093,7 @@ const repertorioInicial = [
     "id": "pe.-fábio-de-melo-vou-cantar-teu-amor",
     "name": "Vou Cantar Teu Amor",
     "artist": "Pe. Fábio de Melo",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=hTK6dAAde9w",
     "cifra_url": "https://www.cifraclub.com.br/catolicas/vou-cantar-teu-amor",
     "letra_url": "https://www.letras.mus.br/pe-fabio-de-melo/1194764/",
     "content": [
@@ -1128,7 +1128,7 @@ const repertorioInicial = [
     "id": "canção-nova-glória-a-deus-nas-alturas",
     "name": "Glória a Deus Nas Alturas",
     "artist": "Canção Nova",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=RNKE7A2CKFM",
     "cifra_url": "https://www.cifraclub.com.br/cancao-nova/gloria-a-deus-nas-alturas",
     "letra_url": "https://www.letras.mus.br/cancao-nova/728256",
     "content": [
@@ -1154,8 +1154,8 @@ const repertorioInicial = [
     "id": "padre-zezinho-oracao-pela-familia",
     "name": "Oração Pela Família",
     "artist": "Padre Zezinho",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=0XNZXgt3NrE",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=193",
     "letra_url": "https://www.letras.mus.br/padre-zezinho/205789/",
     "content": [
       "Que nenhuma família comece em qualquer de repente<br>Que nenhuma família termine por falta de amor<br>Que o casal seja um para o outro de corpo e de mente<br>E que nada no mundo separe um casal sonhador!",
@@ -1363,7 +1363,7 @@ const repertorioInicial = [
     "name": "Alma Missionária",
     "artist": "Reginaldo Manzotti",
     "youtube_url": "https://www.youtube.com/embed/",
-    "cifra_url": "https://www.cifraclub.com.br/",
+    "cifra_url": "https://www.moru.com.br/CIFRAS/cifras11.htm#_Toc186028219",
     "letra_url": "https://www.letras.mus.br/",
     "content": [
       "Senhor, toma minha vida nova<br>Antes que a espera<br>Desgaste anos em mim",
@@ -1446,8 +1446,8 @@ const repertorioInicial = [
     "id": "eis-me-aqui-senhor-catolicas",
     "name": "Eis-me aqui Senhor",
     "artist": "Católicas",
-    "youtube_url": "https://www.youtube.com/embed/",
-    "cifra_url": "https://www.cifraclub.com.br/",
+    "youtube_url": "https://www.youtube.com/watch?v=sBJ6d_cZU4A",
+    "cifra_url": "https://www12.senado.leg.br/institucional/ouvidoria/arquivos-pdfs/teste-de-pdf#page=25",
     "letra_url": "https://www.letras.mus.br/",
     "content": [
       "Eis-me aqui, Senhor<br>Eis-me aqui, Senhor<br>Pra fazer Tua vontade, pra viver no Teu amor<br>Pra fazer Tua vontade, pra viver no Teu amor<br>Eis-me aqui, Senhor",
@@ -1563,7 +1563,7 @@ const repertorioInicial = [
     "id": "gloria-ao-nosso-deus",
     "name": "Glória ao Nosso Deus",
     "artist": "Agnus Dei",
-    "youtube_url": "https://www.youtube.com/embed/",
+    "youtube_url": "https://www.youtube.com/watch?v=FDQHky7QeOg",
     "cifra_url": "https://www.cifraclub.com.br/",
     "letra_url": "https://www.letras.mus.br/",
     "content": [
@@ -2051,19 +2051,21 @@ const repertorioInicial = [
       "Na comunhão, Jesus Se dá no pão<br>O Cordeiro imolado é refeição<br>Nosso alimento de amor e salvação<br>Em torno deste altar somos irmãos",
       "O pão da vida és Tu, Jesus, o pão do céu<br>O caminho, a verdade, via de amor<br>Dom de Deus, nosso Redentor",
       "Toma e come<br>Isto e o meu corpo<br>Que do trigo se faz pao, e refeicao<br>Na Eucaristia<br>O Vinho de torna Sangue<br>Verdadeira bebida, nossa alegria"
-    ]
+    ],
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=199"
   },
   {
     "id": "porque-ele-vive",
     "name": "Porque Ele Vive",
     "artist": "",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=8cmOH8J7iIo",
     "content": [
       "Deus enviou seu filho amado<br>Para morrer em meu lugar<br>Na cruz pagou por meus pecados<br>Mas o sepulcro vazio está porque ele vive",
       "Porque ele vive, eu posso crer no amanhã<br>Porque ele vive, temor não há<br>Mas eu bem sei que o meu futuro<br>Está nas mãos do meu Jesus que vivo está",
       "Um dia eu vou cruzar os rios<br>E verei então, um céu de luz<br>E verei que lá, em plena glória<br>Vitorioso, vive e reina o meu Jesus",
       "Porque ele vive, eu posso crer no amanhã<br>Porque ele vive, temor não há<br>Mas eu bem sei que o meu futuro<br>Está nas mãos do meu Jesus que vivo está"
-    ]
+    ],
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=195"
   },
   {
     "id": "ao-ouvir-tua-voz-shalom",
@@ -2074,7 +2076,8 @@ const repertorioInicial = [
       "Aleluia! Aleluia!<br>Aleluia! Aleluia!",
       "Ao ouvir tua voz<br>Nosso coração se encheu de alegria<br>E com júbilo sem fim nós cantaremos<br>A tua paz!",
       "Aleluia! Aleluia!<br>Aleluia! Aleluia!"
-    ]
+    ],
+    "cifra_url": "https://www12.senado.leg.br/institucional/ouvidoria/arquivos-pdfs/teste-de-pdf#page=89"
   },
   {
     "id": "tu-me-guias-dany-grace",
@@ -2103,7 +2106,7 @@ const repertorioInicial = [
     "id": "o-povo-de-deus-pe-zezinho",
     "name": "O Povo de Deus",
     "artist": "Padre Zezinho",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=pF9po-45uNw",
     "content": [
       "O povo de Deus no deserto andava<br>Mas à sua frente Alguém caminhava<br>O povo de Deus era rico de nada<br>Só tinha a esperança e o pó da estrada",
       "Também sou Teu povo, Senhor<br>E estou nessa estrada<br>Somente a Tua graça me basta e mais nada!",
@@ -2114,13 +2117,14 @@ const repertorioInicial = [
       "O povo de Deus ao longe avistou<br>A terra querida que o amor preparou<br>O povo de Deus corria e cantava<br>E nos seus louvores, Teu poder proclamava",
       "Também sou Teu povo, Senhor<br>E estou nessa estrada<br>Somente a Tua graça me basta e mais nada!"
     ],
-    "hinario_numero": "250"
+    "hinario_numero": "250",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=261"
   },
   {
     "id": "hosana-hey",
     "name": "Hosana Hey",
     "artist": "Roberto Malvezzi",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=8EBXWQ798Ls",
     "content": [
       "Hosana, hey! Hosana, ha!<br>Hosana, hey! Hosana, hey! Hosana, ha!",
       "Ele é o Santo, é o filho de Maria<br>É o Deus de Israel<br>É o filho de Davi",
@@ -2132,13 +2136,14 @@ const repertorioInicial = [
       "Ele é a alegria, é a razão de meu viver<br>É a vida de meus dias<br>É amparo no sofrer",
       "Hosana, hey! Hosana, ha!<br>Hosana, hey! Hosana, hey! Hosana, ha!"
     ],
-    "hinario_numero": "240"
+    "hinario_numero": "240",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=245"
   },
   {
     "id": "louvemos-ao-senhor",
     "name": "Louvemos Ao Senhor",
     "artist": "Comunidade da Graça",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=76S1BZ9EN2k",
     "content": [
       "Louvemos ao Senhor, louvemos ao Senhor<br>Adoremos nos seu santo monte<br>Nosso amado Pai, seu nome é santo<br>Louvamos ao Senhor<br>Pois seu nome é santo",
       "Magnifiquemos ao Senhor<br>Ao Rei que é digno de louvor<br>Excelso, supremo e mui digno de louvor",
@@ -2159,7 +2164,7 @@ const repertorioInicial = [
     "id": "a-ti-meu-deus",
     "name": "A Ti, Meu Deus",
     "artist": "",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=07KrTwjlKhY",
     "content": [
       "A Ti, meu Deus<br>Elevo meu coração<br>Elevo as minhas mãos<br>Meu olhar, minha voz",
       "A Ti, meu Deus<br>Eu quero oferecer<br>Meus passos e meu viver<br>Meus caminhos, meu sofrer",
@@ -2184,7 +2189,7 @@ const repertorioInicial = [
     "id": "perdao-senhor-catolicas",
     "name": "Perdão Senhor",
     "artist": "Catolicas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=uAefMX386S4",
     "content": [
       "Perdão, Senhor, tantos erros cometi<br>Perdão, Senhor, tantas vezes me omiti<br>Perdão, Senhor pelos males que causei<br>Pelas coisas que falei, pelo irmão que eu julguei<br>Perdão, Senhor, pelos males que causei<br>Pelas coisas que falei, pelo irmão que eu julguei",
       "Piedade, Senhor, tem piedade, senhor<br>Meu pecado vem lavar com seu amor<br>Piedade, Senhor, tem piedade, senhor<br>E liberta minha alma para o amor",
@@ -2194,13 +2199,14 @@ const repertorioInicial = [
       "Piedade, Senhor, tem piedade, senhor<br>Meu pecado vem lavar com seu amor<br>Piedade, Senhor, tem piedade, senhor<br>E liberta minha alma para o amor",
       "Perdão, Senhor porque sou tão pecador<br>Perdão, Senhor, sou pequeno e sem valor<br>Mas mesmo assim tu me amas<br>Quero então te entregar meu coração<br>Suplicar o teu perdão<br>Mas mesmo assim tu me amas<br>Quero então te entregar meu coração<br>Suplicar o teu perdão",
       "Piedade, Senhor, tem piedade, senhor<br>Meu pecado vem lavar com seu amor<br>Piedade, Senhor, tem piedade, senhor<br>E liberta minha alma para o amor"
-    ]
+    ],
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=334"
   },
   {
     "id": "que-santidade-de-vida",
     "name": "Que Santidade de Vida",
     "artist": "Jonas Abib",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=nIVZQssjSUo",
     "cifra_url": "https://www.cifraclub.com.br/padre-jonas/que-santidade-de-vida",
     "content": [
       "Que santidade de vida<br>Que homens devemos ser<br>Pois se tudo no céu e na terra<br>O Senhor chamará",
@@ -2227,7 +2233,7 @@ const repertorioInicial = [
     "id": "estas-entre-nos",
     "name": "Estás entre nós",
     "artist": "Eliana Ribeiro",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=GyA1-MkKzL0",
     "content": [
       "Tu és minha vida outro Deus não há<br>Tu és minha estrada a minha verdade<br>Em Tua palavra eu caminharei<br>Enquanto eu viver e até quando Tu quiseres",
       "Já não sentirei temor<br>Pois estás aqui<br>Tu estás no meio de nós",
@@ -2240,18 +2246,20 @@ const repertorioInicial = [
       "Santo Espírito de amor<br>Desce sobre nós<br>Tu, de mil caminhos<br>Nos conduzes a uma fé",
       "E por mil estradas<br>Onde andarmos nós<br>Qual semente nos levarás?"
     ],
-    "hinario_numero": "198"
+    "hinario_numero": "198",
+    "cifra_url": "https://www12.senado.leg.br/institucional/ouvidoria/arquivos-pdfs/teste-de-pdf#page=159"
   },
   {
     "id": "buscai-primeiro",
     "name": "Buscai Primeiro",
     "artist": "Católicas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=EFFsMVg_uFU",
     "content": [
       "Buscai primeiro o reino de DeusE a sua justiça<br>Todas as coisas vos serão acrescentadas<br>Alelu-, aleluia",
       "Não só de pão o homem viverá<br>Mas de toda palavra<br>Que procede da boca de Deus<br>Alelu-, aleluia",
       "Buscai primeiro o reino de DeusE a sua justiça<br>Todas as coisas vos serão acrescentadas<br>Alelu-, aleluia"
-    ]
+    ],
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=123"
   },
   {
     "id": "ha-um-barco-esquecido-na-praia",
@@ -2277,7 +2285,7 @@ const repertorioInicial = [
     "id": "conheco-um-coracao-marcelo-rossi",
     "name": "Conheço um Coração",
     "artist": "Padre Marcelo Rossi",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=9CGiPvgKArE",
     "content": [
       "Conheço um coração tão manso, humilde e sereno<br>Que louva ao Pai por revelar seu nome aos pequenos<br>Que tem o dom de amar, que sabe perdoar<br>E deu a vida para nos salvar!",
       "Jesus, manda Teu Espírito<br>Para transformar meu coração<br>Jesus, manda Teu Espírito<br>Para transformar meu coração",
@@ -2285,7 +2293,8 @@ const repertorioInicial = [
       "Jesus, manda Teu Espírito<br>Para transformar meu coração<br>Jesus, manda Teu Espírito<br>Para transformar meu coração",
       "Lava, purifica e restaura-me de novo<br>Serás o nosso Deus e nós seremos o Seu povo<br>Derrama sobre nós, a água do amor<br>O Espírito de Deus, nosso Senhor!",
       "Jesus, manda Teu Espírito<br>Para transformar meu coração<br>Jesus, manda Teu Espírito<br>Para transformar meu coração"
-    ]
+    ],
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=124"
   },
   {
     "id": "divino-hospede",
@@ -2363,7 +2372,8 @@ const repertorioInicial = [
       "Christe eleison<br>Kyrie eleison<br>Kyrie eleison",
       "Senhor, que muito perdoais<br>A todo aquele<br>Que muito ama<br>Tende piedade de nós",
       "Kyrie eleison<br>Kyrie eleison<br>Kyrie eleison"
-    ]
+    ],
+    "cifra_url": "https://www12.senado.leg.br/institucional/ouvidoria/arquivos-pdfs/teste-de-pdf#page=59"
   },
   {
     "id": "bandeira-do-divino",
@@ -2771,8 +2781,8 @@ const repertorioInicial = [
     "id": "chuva-de-graca-eliana-ribeiro",
     "name": "Chuva de Graça",
     "artist": "Eliana Ribeiro",
-    "youtube_url": "https://www.youtube.com/embed/",
-    "cifra_url": "https://www.cifraclub.com.br/",
+    "youtube_url": "https://www.youtube.com/watch?v=EQj1GzLkicU",
+    "cifra_url": "https://letrascatolicas.com.br/musica/chuva-de-graca#cifra",
     "content": [
       "Chuva de graça pedimos a Ti<br>Chuva de graça, derrama em nós<br>Chuva de graça neste lugar<br>Derrama<br>",
       "Há uma chuva de graça aqui<br>Está chovendo sobre todos nós<br>E quem mais se entregar<br>Mais se molhará",
@@ -2845,8 +2855,8 @@ const repertorioInicial = [
     "id": "cordeiro-jardel",
     "name": "Cordeiro",
     "artist": "Jardel",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=tpjSo2K6zAE",
+    "cifra_url": "https://www12.senado.leg.br/institucional/ouvidoria/arquivos-pdfs/teste-de-pdf#page=148",
     "content": [
       "Cordeiro de Deus, que tirais o pecado do mundo<br>Tende piedade\nPiedade de nós (2x)",
       "Cordeiro de Deus, que tirais o pecado do mundo<br>Dai-nos a paz\nA Vossa paz"
@@ -2886,7 +2896,7 @@ const repertorioInicial = [
     "id": "fala-senhor",
     "name": "Fala Senhor",
     "artist": "Márcio Todeschini",
-    "youtube_url": "https://www.youtube.com/embed/",
+    "youtube_url": "https://www.youtube.com/watch?v=2FtlfYGEgJY",
     "cifra_url": "https://www.cifraclub.com.br/marcio-todeschini/fala-senhor",
     "content": [
       "Deus quer falar comigo<br>em coisas tão pequenas<br>nas coisas simples",
@@ -2925,8 +2935,8 @@ const repertorioInicial = [
     "id": "eu-navegarei",
     "name": "Eu navegarei",
     "artist": "Católicas",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=Lzn9t2qKtCg",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=240",
     "content": [
       "Eu navegarei<br>No oceano do Espírito<br>E ali adorarei<br>Ao Deus do meu amor",
       "Espírito, Espírito<br>Que desce como fogo<br>Vem como em pentecostes<br>E enche-me de novo (2x)",
@@ -2972,8 +2982,8 @@ const repertorioInicial = [
     "id": "santo-pe-ney",
     "name": "Santo",
     "artist": "Pe Ney Brasil",
-    "youtube_url": "https://www.youtube.com/embed/",
-    "cifra_url": "https://www.cifraclub.com.br/",
+    "youtube_url": "https://www.youtube.com/watch?v=WJ4OVZ9q_28",
+    "cifra_url": "https://www12.senado.leg.br/institucional/ouvidoria/arquivos-pdfs/teste-de-pdf#page=145",
     "content": [
       "Santo, Santo, Santo é o Senhor<br>Santo, Santo, Santo é o Senhor, nosso Deus",
       "Senhor Deus do universo<br>O céu e a terra proclamam vossa Glória<br>Hosana nas alturas",
@@ -2999,7 +3009,7 @@ const repertorioInicial = [
     "name": "Kyrie Eleison",
     "artist": "JMJ RIO 2013",
     "youtube_url": "https://www.youtube.com/embed/_Qc2MAKYdXw",
-    "cifra_url": "https://www.cifraclub.com.br/",
+    "cifra_url": "https://www12.senado.leg.br/institucional/ouvidoria/arquivos-pdfs/teste-de-pdf#page=56",
     "content": [
       "Senhor, que viestes salvar<br>Os corações arrependidos",
       "Kyrie eleison, eleison, eleison<br>Kyrie eleison, eleison, eleison",
@@ -3013,7 +3023,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-001",
     "name": "A palavra do Senhor criou os céus",
     "artist": "Entrada, Final",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=u7eAEcwYfTo",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3034,7 +3044,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-002",
     "name": "A vós, ó meu Deus, elevo a minha alma.",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=le30jgQ5ZsY",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3052,7 +3062,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-003",
     "name": "Acolhei, ó Redentor, nossos hinos de louvor, nossos hinos de",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=30qfJ8a9Xmo",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3070,7 +3080,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-004",
     "name": "Agora é tempo de ser Igreja caminhar juntos, participar.",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=v02EWqHcFgw",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3084,7 +3094,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-005",
     "name": "Alegrai-vos sempre no Senhor eu repito, alegrai-vos.",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=dPZcGZxV7p0",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3099,7 +3109,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-006",
     "name": "Alegremo-nos todos no Senhor, celebrando a festa",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=lfe_wvljMvg",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3124,7 +3134,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-007",
     "name": "Bendito seja Deus Pai bendito o Filho unigênito",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=ARhRE9EgYeI",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3140,7 +3150,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-008",
     "name": "Cantai ao Senhor Deus um canto novo!",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=DTaHPijbybg",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3169,7 +3179,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-010",
     "name": "Chegue até vós a minha súplica; inclinai o vosso ouvido à minha prece.",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=sUjgwP2mfGA",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3185,7 +3195,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-011",
     "name": "Com a Igreja subiremos o altar do Senhor.",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=ATNpE6N6W1c",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3215,8 +3225,8 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-013",
     "name": "Cristo venceu, Aleluia! Ressuscitou, Aleluia!",
     "artist": "Entrada, Final",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=Vziis1OPpVY",
+    "cifra_url": "https://www12.senado.leg.br/institucional/ouvidoria/arquivos-pdfs/teste-de-pdf#page=52",
     "letra_url": "",
     "content": [
       "Cristo venceu, Aleluia!<br>Ressuscitou, Aleluia!<br>O Pai lhe deu glória e poder<br>Eis nosso canto, Aleluia!",
@@ -3231,7 +3241,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-014",
     "name": "Dai-nos a paz Senhor em vós nós esperamos",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=1tsJhykdZxM",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3245,7 +3255,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-015",
     "name": "De alegria vibrei no Senhor pois vestiu-me com sua",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=k6NJ-ZWNRkk",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3261,7 +3271,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-016",
     "name": "Deus habita em seu templo santo",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=zhWKhHoiVDQ",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3275,7 +3285,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-017",
     "name": "Do altar de Deus me aproximarei, meu Deus e minha vida.",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=HzNF1O1qwLM",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3291,7 +3301,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-018",
     "name": "Do seu povo ele é a força salvação do seu ungido",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=vRakxptEGdE",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3304,7 +3314,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-019",
     "name": "Eis-me aqui!",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=PY_VR8eH8IU",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3320,7 +3330,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-021",
     "name": "Eis o dia do Senhor! Celebremos o seu eterno",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=MyCVtK973yw",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3338,7 +3348,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-022",
     "name": "Eis o santos que, vivendo neste mundo",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=LFuv4qt8EhI",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3355,7 +3365,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-024",
     "name": "Eis que veio o Senhor dos senhores",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=mUddgwX3Leo",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3369,7 +3379,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-025",
     "name": "Entoai ao Senhor novo canto pois prodígios, foi ele quem fez. Sua mão e o seu braço santo a vitória lhe deram de vez.",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=tdo5oIG5gIE",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3385,7 +3395,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-026",
     "name": "Estes são os que vieram depois da grande tribulação, e lavaram suas túnicas no sangue do Cordeiro.",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=zHz-Hht250g",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3419,7 +3429,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-028",
     "name": "Eu vos chamo, ó meu Deus, porque me ouvis; / inclinai o vosso ouvido",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=4zkxm0MNfSA",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3448,7 +3458,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-030",
     "name": "Festejemos são Joaquim e sant’ana, pais da virgem Maria, pois Deus lhes concedeu a bênção de todas as nações.",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=Rc3e9haCpQs",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3465,7 +3475,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-031",
     "name": "Foste sempre fiel a tua Igreja",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=IOcZyz0Ikjw",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3479,7 +3489,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-032",
     "name": "Glória ao Senhor criador para sempre.",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=g5ocShFQeo0",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3495,7 +3505,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-033",
     "name": "Glorifica o Senhor, Jerusalém",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=_85L7uh4EdM",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3511,7 +3521,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-034",
     "name": "Grande sinal apareceu no céu, uma mulher que tem o sol por manto, a lua sob os pés, e sobre a cabeça uma coroa de doze estrelas",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=s-kmR2Nf03A",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3526,7 +3536,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-035",
     "name": "Hosana ao Filho de Davi! Hosana ao Filho de Davi!",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=s8-LpbQ9bCo",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3540,7 +3550,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-036",
     "name": "Irei aos altares de Deus irei aos altares dedeus o Deus da",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=2IBIM0NNOO4",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3556,7 +3566,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-037",
     "name": "Jacó gerou José, o esposo de Maria, da qual nasceu Jesus",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=cBj2Sz5LIUM",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3583,7 +3593,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-038",
     "name": "Jesus se dirigiu para as águas do Jordão",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=S32n1oj32UU",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3600,7 +3610,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-039",
     "name": "Marcha da Igreja",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=ooQXgI5oYzQ",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3615,7 +3625,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-040",
     "name": "Meus pensamentos são de paz e não de aflição, diz o Senhor.",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=WOnO2W9y_uw",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3630,7 +3640,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-041",
     "name": "Nós estamos aqui reunidos como estavam em Jerusalém",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=6Ue1aBsdiEA",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3647,7 +3657,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-042",
     "name": "O Cordeiro que foi imolado",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=YQBWeIxxaGY",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3665,7 +3675,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-043",
     "name": "O Espírito Santo apareceu e da nuvem luminosa o Pai falou",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=7wu8FqNxFJc",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3680,7 +3690,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-044",
     "name": "Ó homens galileus por que estais a olhar os céus?",
     "artist": "Entrada, Final",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=iNcAXhxtFXI",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3697,7 +3707,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-045",
     "name": "Ó Pai, somos nós o povo eleito",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=1OrBtKwJot4",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3718,7 +3728,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-046",
     "name": "O Primeiro Natal",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=5nCb6qg0rSw",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3735,7 +3745,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-047",
     "name": "O Senhor alimentou seu povo com a flor do trigo",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=QHD_h-3fDWU",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3754,7 +3764,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-048",
     "name": "O Senhor inclinou para mim o seu ouvido; inclinou para mim o seu ouvido.",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=TbHeyZBBw-4",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3771,7 +3781,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-050",
     "name": "O Senhor se tornou para mim o Salvador",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=22H2sovnJUk",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3794,7 +3804,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-051",
     "name": "Ó Senhor, tudo está em vossa mão e a vós ninguém pode resistir. Vós fizestes, Senhor, todas as coisas sois o Deus criador do universo.",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=IPi24Lkk9KU",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3808,7 +3818,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-052",
     "name": "Ó, Senhor, vós sois bom e clemente",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=FzcNuvb4_YI",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3824,7 +3834,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-053",
     "name": "Orvalhai lá do alto, ó céus,e as nuvens chovam o justo!",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=-HLGHMRPNrs",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3840,7 +3850,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-054",
     "name": "Ouvi, Senhor, a voz do meu apelo",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=ez5TKKTTX9o",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3855,7 +3865,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-055",
     "name": "Povo eleito, sacerdócio régio, nação santa, povo",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=9I0kb3YClLY",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3871,8 +3881,8 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-056",
     "name": "Quanto a nós, devemos gloriarnos na cruz",
     "artist": "Entrada",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=tdThx4LqltE",
+    "cifra_url": "https://www12.senado.leg.br/institucional/ouvidoria/arquivos-pdfs/teste-de-pdf#page=51",
     "letra_url": "",
     "content": [
       "Quanto a nós, devemos gloriar-<br>Nos na cruz<br>De nosso Senhor Jesus Cristo<br>Que é nossa salvação, nossa vida<br>Nossa esperança de ressurreição<br>E pelo qual fomos salvos e<br>Libertos",
@@ -3888,7 +3898,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-057",
     "name": "Recordamos Senhor Deus, vossa",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=-L5uQIKzDzA",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3906,7 +3916,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-058",
     "name": "Reis e nações",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=lzthHQSgYRk",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3921,7 +3931,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-059",
     "name": "Se levardes em conta nossas faltas, quem haverá, ó Senhor, de subsistir? Mas em vós se encontra o perdão, eu vos temo e em vós espero, ó meu Deus",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=_9_Q0druVK8",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3936,8 +3946,8 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-060",
     "name": "Senhor, quem entrará no santuário pra te louvar?",
     "artist": "Entrada",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=vtUWcsXLce0",
+    "cifra_url": "https://www.moru.com.br/CIFRAS/cifras11.htm#_Toc186028234",
     "letra_url": "",
     "content": [
       "Senhor, quem entrará<br>No santuário pra te louvar? (2x)",
@@ -3954,7 +3964,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-061",
     "name": "Senhor, voltai-vos para mim, tende piedade!",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=krWYD4AMqHY",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3971,7 +3981,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-062",
     "name": "Shemá Israel, adonai elohenu adonai ehad!",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=RhCl9ZKw4qc",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -3983,7 +3993,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-063",
     "name": "Tu és o Rei dos reis! O Deus do céu deu-te reino, força e glória",
     "artist": "Entrada, Final",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=ysbKkk1_tI8",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -4012,7 +4022,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-065",
     "name": "Vem, Espírito Santo, vem. Vem iluminar",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=J5Glg_L6-Ro",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -4026,7 +4036,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-066",
     "name": "Venham todos, adoremos! “Eis meu filho muito amado!”",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=9Df0WYhCl84",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -4040,7 +4050,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-067",
     "name": "Vinde alegres cantemos",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=FM48lWvnFPQ",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -4060,7 +4070,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-068",
     "name": "Volta, meu povo, ao teu Senhor",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=OJU5fiquIZo",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -4076,7 +4086,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-069",
     "name": "Vós sois justo, Senhor, ao julgardes",
     "artist": "Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=2ZVFZE0YOQ0",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -4092,7 +4102,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-070",
     "name": "A abstinência quaresmal vós consagrastes, ó Jesus",
     "artist": "Oferendas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=i13kTFHLNM0",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -4109,7 +4119,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-071",
     "name": "A mão direita do Senhor fez",
     "artist": "Oferendas, Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=fjJ3iY8dqys",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -4130,7 +4140,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-072",
     "name": "A mesa santa",
     "artist": "Oferendas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=Ww5xtWufItg",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -4146,7 +4156,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-073",
     "name": "A vida dos justos está nas mãos de Deus",
     "artist": "Oferendas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=OPRoQNkY-jI",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -4162,8 +4172,8 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-074",
     "name": "A vós, Senhor apresentamos estes dons",
     "artist": "Oferendas",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=GPbF4kxZgK0",
+    "cifra_url": "https://www12.senado.leg.br/institucional/ouvidoria/arquivos-pdfs/teste-de-pdf#page=97",
     "letra_url": "",
     "content": [
       "A vós, Senhor<br>Apresentamos estes dons<br>O pão e o vinho, Aleluia!",
@@ -4194,7 +4204,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-077",
     "name": "Ansioso, desde a aurora vos busco para ver vosso poder, ó Senhor Deus.:/ Aleluia.",
     "artist": "Oferendas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=7FRC0iJCdm8",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -4211,7 +4221,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-078",
     "name": "Ave Maria, cheia de graça (Lc 1,28.42)",
     "artist": "Oferendas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=he0KKVu-oSI",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -4234,7 +4244,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-079",
     "name": "Ave Maria, cheia de graça, o Senhor está contigo",
     "artist": "Oferendas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=he0KKVu-oSI",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -4256,7 +4266,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-080",
     "name": "Bendigamos ao Pai e ao Filho, bendigamos ao Espírito Santo",
     "artist": "Oferendas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=7HOfhd-ZCMM",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -4273,7 +4283,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-082",
     "name": "Bendito seja o nome do Senhor",
     "artist": "Oferendas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=EXFWWjTZ4Ec",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -4292,7 +4302,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-083",
     "name": "Bendito sejais, Senhor, pelos dons que apresentamos. Bendito pelo pão. Bendito pelo vinho. Bendito sejais, também pela graça no caminho!",
     "artist": "Oferendas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=k5HFE2sdftw",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -4305,8 +4315,8 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-084",
     "name": "Bendito sejas, ó Rei da glória",
     "artist": "Oferendas",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=7svdY_Ioj9Q",
+    "cifra_url": "https://www12.senado.leg.br/institucional/ouvidoria/arquivos-pdfs/teste-de-pdf#page=109",
     "letra_url": "",
     "content": [
       "Bendito sejas, ó Rei da glória,<br>Ressuscitado Senhor da Igreja!<br>Aqui trazemos as nossas ofertas!",
@@ -4322,7 +4332,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-085",
     "name": "Bom é louvar o Senhor, nosso Deus",
     "artist": "Oferendas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=yqXALpyn5b0",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -4339,7 +4349,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-086",
     "name": "Confirmai em nós, ó Deus, o que em nós realizastes",
     "artist": "Oferendas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=G60KxmKJDxI",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -4356,7 +4366,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-087",
     "name": "Criai em nós um coração que seja puro",
     "artist": "Oferendas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=5qoLjfgafzA",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -4372,8 +4382,8 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-088",
     "name": "Deus ama os pobres e se fez pobre tambémdesceu à terra e fez pousada em Belém!",
     "artist": "Oferendas",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=JuvL3-T5UV8",
+    "cifra_url": "https://www12.senado.leg.br/institucional/ouvidoria/arquivos-pdfs/teste-de-pdf#page=108",
     "letra_url": "",
     "content": [
       "As nossas mãos se abrem<br>Mesmo na luta e na dor<br>E trazem pão e vinho<br>Para esperar o Senhor.",
@@ -4389,7 +4399,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-089",
     "name": "Do nascer do sol até o seu ocaso",
     "artist": "Oferendas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=TfHPXP4zPso",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -4407,7 +4417,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-090",
     "name": "Felizes os que lavam suas vestes no sangue do Cordeiro!",
     "artist": "Oferendas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=iP4DAVk7D6s",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -4441,7 +4451,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-092",
     "name": "Ficai atento ao clamor da minha prece, ó meu rei e meu Senhor!",
     "artist": "Oferendas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=E50CR5zrvBo",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -4463,7 +4473,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-093",
     "name": "Fiz de ti uma luz para as nações, para levares a minha salvação",
     "artist": "Oferendas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=3_m1acM0_HA",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -4499,8 +4509,8 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-095",
     "name": "Muito suspira por ti teu povo fiel, tua Israel!",
     "artist": "Oferendas",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=YARtz6puV-Q",
+    "cifra_url": "https://www12.senado.leg.br/institucional/ouvidoria/arquivos-pdfs/teste-de-pdf#page=43",
     "letra_url": "",
     "content": [
       "Solo: Muito suspira por ti<br>Teu povo fiel, tua Israel!",
@@ -4520,7 +4530,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-096",
     "name": "Nas terras do Oriente",
     "artist": "Oferendas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=NM5aff7OCZE",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -4536,7 +4546,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-097",
     "name": "Nossa glória é a cruz, onde nos salvou Jesus.",
     "artist": "Oferendas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=oVwYuvpJ3zM",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -4551,7 +4561,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-098",
     "name": "O céu se rejubile e exulte a terra, na presença do Senhor",
     "artist": "Oferendas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=FwXJX6wpRzk",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -4574,7 +4584,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-099",
     "name": "O insulto me partiu o coração",
     "artist": "Oferendas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=YC5KWLXZV8k",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -4591,8 +4601,8 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-100",
     "name": "Ó morte, estás vencida pelo Senhor da vida",
     "artist": "Oferendas",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=CztZ8ldLEKg",
+    "cifra_url": "https://www12.senado.leg.br/institucional/ouvidoria/arquivos-pdfs/teste-de-pdf#page=113",
     "letra_url": "",
     "content": [
       "Ó morte, estás vencida<br>Pelo Senhor da vida,<br>Pelo Senhor da vida!",
@@ -4610,7 +4620,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-101",
     "name": "Ó Senhor meu Deus eu te louvarei",
     "artist": "Oferendas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=bA_rgArDAdc",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -4626,7 +4636,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-102",
     "name": "O Senhor nos dará tudo o que é bom, e a nossa terra nos dará suas colheitas.",
     "artist": "Oferendas, Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=o7YDve6UC2U",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -4645,7 +4655,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-103",
     "name": "O vosso coração de pedra se converterá em novo",
     "artist": "Oferendas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=g3XG9ZZjsyo",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -4661,8 +4671,8 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-104",
     "name": "Olhando a sagrada família Jesus",
     "artist": "Oferendas",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=NDlHXts9Eek",
+    "cifra_url": "https://www12.senado.leg.br/institucional/ouvidoria/arquivos-pdfs/teste-de-pdf#page=20",
     "letra_url": "",
     "content": [
       "Olhando a sagrada família Jesus<br>Maria e José<br>Saibamos fazer a partilha<br>Dos gestos de amor e de fé",
@@ -4677,8 +4687,8 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-105",
     "name": "Onde o amor e a caridade, Deus aí",
     "artist": "Oferendas",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=3Aj8C0KTxgY",
+    "cifra_url": "https://www12.senado.leg.br/institucional/ouvidoria/arquivos-pdfs/teste-de-pdf#page=114",
     "letra_url": "",
     "content": [
       "Onde o amor e a<br>Caridade, Deus aí<br>Está! (2x)",
@@ -4693,7 +4703,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-106",
     "name": "Podes pedir-me, e em resposta eu te darei por tua herança os povos todos e as nações. A terra inteira há de ser o teu domínio; a terra inteira há de ser o teu domínio!",
     "artist": "Oferendas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=SxU2FOENM6c",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -4708,7 +4718,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-107",
     "name": "Por entre aclamações Deus se elevou, o Senhor subiu ao toque da trombeta, Aleluia, Aleluia!",
     "artist": "Oferendas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=7cTcEsQnYWE",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -4725,7 +4735,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-108",
     "name": "Preparai os caminhos do Senhor",
     "artist": "Oferendas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=dNkh1WjqVSQ",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -4740,7 +4750,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-109",
     "name": "Que poderei retribuir ao Senhor",
     "artist": "Oferendas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=dilVax6Phg4",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -4757,7 +4767,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-110",
     "name": "Quem me protege e me ampara é meu Deus; é o Senhor quem sustenta minha vida!",
     "artist": "Oferendas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=yeuBKm59ggg",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -4775,7 +4785,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-111",
     "name": "Quem nos separará? Quem vai nos separar?",
     "artist": "Oferendas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=wrTyd6vdRmA",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -4790,7 +4800,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-112",
     "name": "Sê bendito, Senhor, para sempre",
     "artist": "Oferendas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=3uTo8RzuQag",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -4806,7 +4816,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-113",
     "name": "Sede, Senhor, o meu abrigo protetor!",
     "artist": "Oferendas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=F0t5lBAh_9Y",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -4823,7 +4833,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-114",
     "name": "Senhor, meu Deus, obrigado, Senhor",
     "artist": "Oferendas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=dHTC1g21_bs",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -4840,8 +4850,8 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-116",
     "name": "Sou bom pastor, ovelhas guardarei",
     "artist": "Oferendas",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=ddE0VxthD_g",
+    "cifra_url": "https://www12.senado.leg.br/institucional/ouvidoria/arquivos-pdfs/teste-de-pdf#page=51",
     "letra_url": "",
     "content": [
       "Sou bom pastor, ovelhas guardarei:<br>Não tenho outro ofício nem terei.<br>Quantas vidas eu tiver eu lhes darei!",
@@ -4855,7 +4865,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-118",
     "name": "Adorai o Senhor no esplendor da santidade.",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=Iu0FA_nlmHM",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -4873,7 +4883,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-120",
     "name": "Amparai-me e serei salvo, ó Senhor!",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=xDlCJZsAUCQ",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -4891,7 +4901,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-121",
     "name": "Andavam pensando, tão tristes",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=ho1eZHKGPCs",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -4912,7 +4922,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-123",
     "name": "Ao Senhor, eu peço apenas uma coisa, e",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=C-tc0AwSe3E",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -4931,7 +4941,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-124",
     "name": "Até mesmo o pardal um abrigo encontra",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=9iPdceKExuw",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -4965,7 +4975,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-126",
     "name": "Bem-aventurados os que têm um coração de pobre",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=neT4Vp00Crc",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -4985,7 +4995,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-127",
     "name": "Bom é o Senhor para quem confia nele, para aquele que o procura.",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=bd1DODd07O0",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5002,7 +5012,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-128",
     "name": "Buscai em primeiro lugar o reino de Deus e a sua",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=KY7PZfU1EjU",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5025,7 +5035,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-129",
     "name": "Cantai ao nosso Deus, porque é suave",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=OWdSo7dLOSc",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5047,7 +5057,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-130",
     "name": "Cantar a beleza da vida",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=u_cnQujpNfM",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5065,7 +5075,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-131",
     "name": "Cantarei eternamente as misericórdias do Senhor; de geração em geração anunciarei, anunciarei vossa verdade.",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=UzGOTxFsTFo",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5083,7 +5093,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-132",
     "name": "Com a vossa vitória então exultaremos",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=y7s7aJLmIlg",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5099,7 +5109,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-133",
     "name": "Com teu dedo vem tocar as minhas mãos.",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=0VqAVivVM9o",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5114,7 +5124,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-135",
     "name": "Cristo, quero ser instrumento",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=vE23Be1sMAg",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5130,7 +5140,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-136",
     "name": "Destruí este templo, disse Cristo",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=34DnzUVn70E",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5146,7 +5156,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-137",
     "name": "Deus enviou aos vossos corações",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=AyYzfppRLpY",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5161,7 +5171,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-138",
     "name": "Eis aquele de quem João dizia",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=wQcwxS3QhDk",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5178,7 +5188,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-139",
     "name": "Em memória, em memória, em memória de mim.",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=DR9cu3wdH0U",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5194,7 +5204,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-140",
     "name": "Então da nuvem luminosa dizia uma voz",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=MMyL_QZpr5M",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5210,7 +5220,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-141",
     "name": "Então irei aos altares do Senhor",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=VByRLa9t09M",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5227,7 +5237,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-142",
     "name": "Estende a mão, toca o lugar dos cravos, não sejas incrédulo, mas fiel, Aleluia!",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=A2jKSlLQCwY",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5240,7 +5250,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-143",
     "name": "Estende a tua mão toca o lugar dos cravos",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=uMXUbfxFlLM",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5257,8 +5267,8 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-144",
     "name": "Eu quis comer esta ceia agora",
     "artist": "Comunhão",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=tF0NRx4ZZBY",
+    "cifra_url": "https://www12.senado.leg.br/institucional/ouvidoria/arquivos-pdfs/teste-de-pdf#page=171",
     "letra_url": "",
     "content": [
       "Eu quis comer esta ceia<br>Agora<br>Pois vou morrer, já<br>Chegou minha hora",
@@ -5273,7 +5283,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-145",
     "name": "Eu sou a videira, meu pai é agricultor.",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=7UPJR137t1E",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5289,7 +5299,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-146",
     "name": "Eu sou o bom pastor, Aleluia. Eu conheço as minhas ovelhas",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=XuCxDQfn0jk",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5306,7 +5316,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-147",
     "name": "Eu sou o cami-nho, a verdade e a vida!",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=1yCRGrFutxI",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5322,7 +5332,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-148",
     "name": "Eu sou o pão que vem do céu quem crer em mim, irá viver.",
     "artist": "Comunhão, Oferendas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=g8WD0ObDyl4",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5364,7 +5374,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-150",
     "name": "Eu vos digo que a viúva ao doar de sua pobreza",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=Cei_rPMGOcI",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5381,7 +5391,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-151",
     "name": "Feliz o homem que ama o Senhor e segue seu mandamento.",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=ec4c_HZ9pkU",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5398,7 +5408,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-152",
     "name": "Grande eu proclamo, és meu Deus, sempre irei te",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=5dITpcPZEnk",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5414,7 +5424,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-153",
     "name": "Jerusalém, cidade bem edificada",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=9PVoPz9aEEI",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5431,7 +5441,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-154",
     "name": "Jerusalém, povo de Deus, Igreja santa,levanta e vai, sobre as montanhas, ergue o olhar:lá no oriente desponta o sol da alegria,que vem de Deus, aos filhos teus: Eis o teu dia!",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=jfTtMA-Z0ug",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5448,7 +5458,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-155",
     "name": "José, filho de Davi, não receies",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=floo-hUDcV8",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5468,7 +5478,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-156",
     "name": "Lembrai-vos da promessa ao vosso servo",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=7PtViMG1tVc",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5485,7 +5495,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-157",
     "name": "Levanta-te, Jerusalém, põe-te no alto e vê: Vem a ti a alegria do teu Deus!",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=n2jRvTSsILI",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5502,7 +5512,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-158",
     "name": "Mostrai serena a vossa face ao vosso",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=BWOL6xz0PZs",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5515,7 +5525,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-159",
     "name": "Mulher, ninguém te condenou? Ninguém, Senhor, me condenou",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=loeCRNwUF5U",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5531,7 +5541,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-160",
     "name": "Na Galileia vereis Jesus, como ele vos havia dito, Aleluia",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=ev-58_qawdU",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5555,7 +5565,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-161",
     "name": "Não conteis a mais ninguém a visão que vós tivestes, enquanto o Filho do homem não tiver ressuscitado!",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=dWdFahT5f78",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5573,7 +5583,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-162",
     "name": "Nem só de pão a gente vive, somente de comer, mas das palavras todas que saem da boca de Deus.",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=uHLffng20fg",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5589,8 +5599,8 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-163",
     "name": "No presépio, pequenino Deus é hoje nosso irmão",
     "artist": "Comunhão",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=w5CHNHqedEc",
+    "cifra_url": "https://www12.senado.leg.br/institucional/ouvidoria/arquivos-pdfs/teste-de-pdf#page=157",
     "letra_url": "",
     "content": [
       "No presépio, pequenino,<br>Deus é hoje nosso irmão<br>E nos dá seu corpo e sangue nesta<br>santa comunhão.",
@@ -5622,7 +5632,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-165",
     "name": "O céu e a terra passarão, diz o Senhor",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=iopARUIZTS4",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5639,7 +5649,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-166",
     "name": "O Cristo, nossa páscoa, foi imolado",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=-6Wxl8i_IdU",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5659,7 +5669,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-167",
     "name": "O dono arrendará sua vinha para",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=NhBJU3jRb64",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5675,7 +5685,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-168",
     "name": "Ó Pai, se este cálice não pode passar sem que eu o beba, faça-se a tua vontade, a tua vontade!",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=bqn9r81-Rfk",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5691,7 +5701,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-169",
     "name": "O que medita dia e noite na lei do Senhor",
     "artist": "Comunhão, Entrada, Oferendas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=Nsw0df3eExU",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5710,7 +5720,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-170",
     "name": "O Senhor é minha luz; minha luz e salvação!",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=gsOp6VBH2b8",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5732,7 +5742,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-171",
     "name": "O Senhor em seu trono reina para sempre.",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=S3HXoENsVHo",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5748,7 +5758,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-172",
     "name": "O Senhor Jesus ungiu os meus olhos.",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=PhIZf4MH4AU",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5766,7 +5776,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-173",
     "name": "O Senhor subiu ao céu Aleluia, Aleluia!",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=GPczpTn-haE",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5784,7 +5794,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-174",
     "name": "O Verbo se fez carne, e vimos a sua glória",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=B3kdTEmXbgY",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5802,7 +5812,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-175",
     "name": "Os vossos mandamentos vós nos destes",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=0D6aJ1RlTUs",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5821,7 +5831,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-176",
     "name": "Ouço uma voz lá no deserto a gritar",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=Bc344S5zWWU",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5837,7 +5847,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-177",
     "name": "Para mim só há um bem: É estar com Deus",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=rFmD0JfxXcQ",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5872,8 +5882,8 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-179",
     "name": "Pelos prados e campinas",
     "artist": "Comunhão",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=XRf24IM-nII",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=198",
     "letra_url": "",
     "content": [
       "Pelos prados e campinas verdejantes eu<br>vou<br>É o Senhor que me leva a descansar<br>Junto às fontes de águas puras repousantes<br>eu vou<br>Minhas forças o Senhor vai animar",
@@ -5889,7 +5899,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-180",
     "name": "Povo de Deus, foi assim",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=lEmfZDpf9rg",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5928,8 +5938,8 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-182",
     "name": "Prova de amor maior não há que doar a vida pelo irmão!",
     "artist": "Comunhão",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=-l3r-w-om0E",
+    "cifra_url": "https://www12.senado.leg.br/institucional/ouvidoria/arquivos-pdfs/teste-de-pdf#page=173",
     "letra_url": "",
     "content": [
       "Prova de amor maior não há<br>Que doar a vida pelo irmão! (bis)",
@@ -5944,7 +5954,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-183",
     "name": "Provai e vede quão suave é o Senhor!",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=ncVOu9HhBAM",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5966,7 +5976,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-184",
     "name": "Que eu vos cante, ó Senhor, pelo bem que me fizestes!",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=FNe4fu_SXBk",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -5984,7 +5994,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-185",
     "name": "Quem quer vir após mim, negue-se a si mesmo, tome a sua cruz e siga-me.",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=L6wDqHASa_w",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6005,7 +6015,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-186",
     "name": "Ressuscitei, Senhor, contigo estou,senhor, teu grande amor, Senhor, de mim se recordou, tua mão se levantou, me libertou!",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=8Hpb1-L9HJI",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6022,7 +6032,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-187",
     "name": "Se alguém me quer seguir a si tem que negar, tomar",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=h74sa2v3arI",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6039,7 +6049,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-188",
     "name": "Se alguém quiser me seguir renegue a si mesmo",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=NqyntIT1qj8",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6056,7 +6066,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-189",
     "name": "Se me amardes realmente, observai meus mandamentos",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=RnL6gjidXRA",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6069,7 +6079,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-190",
     "name": "Senhor, mostra-nos o Pai e isto nos basta.",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=kDaAX7jgT8I",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6097,7 +6107,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-192",
     "name": "Senhor, vem dar-nos sabedoria",
     "artist": "Comunhão, Unção (Crisma)",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=OYQa5KrQvb8",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6117,7 +6127,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-193",
     "name": "Sobre Cristo o Espírito pousou",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=WgKYHoyCebI",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6133,7 +6143,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-194",
     "name": "Todas as gerações me chamarão bem-aventurada",
     "artist": "Comunhão, Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=P1U7bJTw9Vc",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6150,7 +6160,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-195",
     "name": "Todos ficaram cheios do Espírito Santo e proclamavam as maravilhas de Deus, Aleluia, Aleluia!",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=_gEnacvnn5Y",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6187,7 +6197,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-197",
     "name": "Tu és a luz, Senhor do meu andar, Senhor",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=KSIhoSzxPvU",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6203,7 +6213,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-199",
     "name": "Tu és Pedro e sobre esta pedra construirei a minha Igreja.",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=IySRosk_l6o",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6222,7 +6232,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-200",
     "name": "Um cálice foi levantado",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=GoN_2oXJ5Po",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6239,8 +6249,8 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-203",
     "name": "Vem Senhor! Vem salvar teu povo",
     "artist": "Comunhão",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=LhSxu9jjw9g",
+    "cifra_url": "https://www12.senado.leg.br/institucional/ouvidoria/arquivos-pdfs/teste-de-pdf#page=151",
     "letra_url": "",
     "content": [
       "Vão brotar em desertos mil fontes<br>Que canteiros de paz vão regar<br>Também vidas sem luz de horizontes<br>Na luz viva do céu vão brilhar!",
@@ -6254,7 +6264,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-204",
     "name": "Vimos sua estrela no Oriente",
     "artist": "Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=1LIXjfSETy0",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6270,7 +6280,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-205",
     "name": "Vinde adoremos e prostremo- nos por terra",
     "artist": "Comunhão, Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=a00XcHySgBg",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6285,7 +6295,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-206",
     "name": "Alma de Cristo, santificai-me corpo de Cristo, salvai-me",
     "artist": "Pós-comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=IDvEDu9UIvo",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6317,7 +6327,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-209",
     "name": "Creio em Ti",
     "artist": "Pós-comunhão, Final, Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=TEnDbpWUPqI",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6348,7 +6358,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-211",
     "name": "Deus de amor, nós te adoramos",
     "artist": "Pós-comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=Fo8L8ns-0g4",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6382,7 +6392,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-213",
     "name": "Glória a Jesus na Hóstia santa",
     "artist": "Pós-comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=hnPYEGHRT_g",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6396,7 +6406,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-214",
     "name": "Hino a São José (Protetor do Senhor)",
     "artist": "Pós-comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=KEdZ6ji6VJY",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6415,7 +6425,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-215",
     "name": "Hoje aos teus pés deixamos nossa vida hoje",
     "artist": "Pós-comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=Cbq6WX2cCec",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6446,7 +6456,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-218",
     "name": "Ó Hóstia Santa",
     "artist": "Pós-comunhão, Oferendas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=Tn5M-ZkTwiU",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6462,7 +6472,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-219",
     "name": "O Poderoso fez em mim maravilhas",
     "artist": "Pós-comunhão, Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=8ldxBo3xC5c",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6478,7 +6488,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-220",
     "name": "Ó vem, Emanuel (Veni, veni, Emmanuel)",
     "artist": "Pós-comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=XlVIYt3vG_s",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6498,7 +6508,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-221",
     "name": "Ó, vinde, Espírito criador as nossas almas visitai",
     "artist": "Pós-comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=tgZEK5IEDEs",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6516,7 +6526,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-222",
     "name": "Onde reina o amor fraterno amor.",
     "artist": "Pós-comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=CbVCrj9q7NA",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6529,7 +6539,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-223",
     "name": "Provai e vede (Sl 33)",
     "artist": "Pós-comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=zOLzDPYhJnw",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6544,7 +6554,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-224",
     "name": "Quem nos separará?",
     "artist": "Pós-comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=srS9a_kWKV0",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6559,7 +6569,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-225",
     "name": "Quero bendizer-vos todos os dias da minha vida",
     "artist": "Pós-comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=kOLzVZwLLPc",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6576,7 +6586,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-226",
     "name": "Seguir-Te-ei",
     "artist": "Pós-comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=nTdhx9Zz04U",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6592,7 +6602,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-228",
     "name": "Anunciai com gritos de alegria",
     "artist": "Final, Entrada, Comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=ygGISX2a6Rs",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6609,7 +6619,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-229",
     "name": "Ao entregar o paraíso ao ser humano",
     "artist": "Final",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=puXg_QBgzY4",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6624,7 +6634,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-230",
     "name": "Ave, rainha do céu ave, dos anjos, senhora",
     "artist": "Final, Pós-comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=Q6dX68lZutE",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6639,7 +6649,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-231",
     "name": "Bem merecestes ter com amor em vossos braços o Salvador",
     "artist": "Final, Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=7VZlPytsaZo",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6655,7 +6665,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-232",
     "name": "Com minha mãe estarei",
     "artist": "Final",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=wYPPfjzaLcw",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6670,7 +6680,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-233",
     "name": "Conduzidos a este deserto Deus nos chama à libertação",
     "artist": "Final",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=wEmSaxz8IWY",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6684,7 +6694,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-234",
     "name": "Corações ardentes, pés a caminho",
     "artist": "Final",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=PCBBFkRohao",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6698,7 +6708,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-235",
     "name": "Cristo ressuscitou, Aleluia! Venceu a morte com amor!",
     "artist": "Final",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=1MJbgk3_SCI",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6712,7 +6722,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-236",
     "name": "Cristo vence (Christus vincit)",
     "artist": "Final",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=RilRrgNoT7U",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6727,7 +6737,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-237",
     "name": "Dos povos todos, missionários da esperança.",
     "artist": "Final",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=qeYRRpr6Q7s",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6742,7 +6752,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-238",
     "name": "É tempo do meu advento, da vinda surpresa no meio de vós",
     "artist": "Final",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=quk1H1da2Jo",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6755,7 +6765,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-239",
     "name": "Então, Jesus é missão, a Igreja é missão",
     "artist": "Final, Pós-comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=P_9QiAlRmog",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6769,7 +6779,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-241",
     "name": "Ide e fazei discípulos meus ide e fazei discípulos meus",
     "artist": "Final, Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=bU_Mnxd2Nd4",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6784,7 +6794,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-243",
     "name": "Jubilosos vos saudamos grande servo do Senhor",
     "artist": "Final",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=HEG1VQc384o",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6799,7 +6809,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-244",
     "name": "Lembra, Senhor, o teu amor, fiel para sempre",
     "artist": "Final, Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=L0k50gYmxeA",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6813,8 +6823,8 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-245",
     "name": "Maria de Nazaré Maria me cativou",
     "artist": "Final",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=Y8ved9AwQpA",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=221",
     "letra_url": "",
     "content": [
       "Maria de Nazaré,<br>Maria me cativou<br>Fez mais forte a minha fé<br>E por filho me adotou<br>As vezes eu paro e fico a pensar<br>E sem perceber, me vejo a rezar<br>E meu coração se põe a cantar<br>Pra virgem de Nazaré",
@@ -6828,7 +6838,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-246",
     "name": "Maria, mãe dos caminhantes ensina-nos a caminhar",
     "artist": "Final",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=n4bTphGz3js",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6842,7 +6852,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-247",
     "name": "Meu bom José, meu bom José pobre carpinteiro lá de",
     "artist": "Final",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=nHskQ4Ys2hQ",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6872,7 +6882,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-249",
     "name": "O Espírito do Senhor o universo todo encheu.",
     "artist": "Final",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=c0U17mx8aXU",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6902,7 +6912,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-252",
     "name": "O Senhor fez em mim maravilhas e santo é o seu nome, e santo",
     "artist": "Final",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=KNn2AOk_ZAE",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6921,7 +6931,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-254",
     "name": "Pecador, agora é tempo de pesar e de temor",
     "artist": "Final, Cinzas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=qg82A1FnASQ",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6938,7 +6948,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-255",
     "name": "Pelas estradas da vida",
     "artist": "Final, Pós-comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=YmRwpO4OehI",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6953,8 +6963,8 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-257",
     "name": "Quero ouvir teu apelo, Senhor ao teu chamado de amor responder",
     "artist": "Final",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=zqmYLwjOu-Q",
+    "cifra_url": "https://www.moru.com.br/CIFRAS/cifras11.htm#_Toc186028257",
     "letra_url": "",
     "content": [
       "Quero ouvir teu apelo, Senhor<br>Ao teu chamado de amor responder<br>Na alegria te quero servir<br>E anunciar o teu reino de amor",
@@ -6966,7 +6976,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-258",
     "name": "Rainha do céu, alegrai-vos, Aleluia.",
     "artist": "Final, Mariano",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=qaT5IxQc8qU",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6980,7 +6990,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-260",
     "name": "Salve, ó mãe do nosso Redentor",
     "artist": "Final",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=O5EpzQXAJn4",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -6993,7 +7003,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-261",
     "name": "Salve Rainha",
     "artist": "Final, Pós-comunhão",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=65AGwRisdoU",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -7022,7 +7032,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-263",
     "name": "Santo Antônio, pregador do evangelho",
     "artist": "Final",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=68HFVNnPiPM",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -7036,8 +7046,8 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-264",
     "name": "São três reis que chegam lá do oriente",
     "artist": "Final",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=9dXmZfh0qpo",
+    "cifra_url": "https://www12.senado.leg.br/institucional/ouvidoria/arquivos-pdfs/teste-de-pdf#page=11",
     "letra_url": "",
     "content": [
       "São três reis que chegam lá do oriente<br>Para ver um rei que acaba de nascer.<br>Dizem que um é branco, o outro, cor de<br>jambo,<br>O outro rei é negro e que vieram ver.<br>O novo rei que nasceu, igual estrela no céu!",
@@ -7064,7 +7074,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-267",
     "name": "Toda a Igreja unida celebra a memória pascal do Cordeiro",
     "artist": "Final",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=BfHMZaccuFg",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -7079,7 +7089,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-268",
     "name": "Tu és a glória de Jerusalém! Ave Maria!",
     "artist": "Final",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=kDfO-znKKHg",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -7091,7 +7101,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-269",
     "name": "Vem Senhor, vem nos salvar com teu povo vem caminhar.",
     "artist": "Final, Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=0lEsW4qK5aU",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -7107,7 +7117,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-270",
     "name": "Vinde, cristãos, vinde à porfia",
     "artist": "Final, Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=YNr-A_wnESQ",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -7122,7 +7132,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-271",
     "name": "Vitória! Tu reinarás! Ó cruz, tu nos salvarás!",
     "artist": "Final",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=wuNYiZ69cuk",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -7138,7 +7148,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-272",
     "name": "A vós, ó Deus, louvamos a vós, Senhor, cantamos.",
     "artist": "Te Deum",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=huSuAwhdzfg",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -7161,7 +7171,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-274",
     "name": "Chama viva da minha esperança",
     "artist": "Hino, Final",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=o_eDx5yxXzo",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -7176,8 +7186,8 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-275",
     "name": "Convertei-vos, povo meu do Senhor vamos lembrar.",
     "artist": "Cinzas",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=9rD9k-w81Kk",
+    "cifra_url": "https://www12.senado.leg.br/institucional/ouvidoria/arquivos-pdfs/teste-de-pdf#page=230",
     "letra_url": "",
     "content": [
       "Converter ao evangelho,<br>Na palavra acreditar,<br>Caridade e penitencia,<br>Quem as cinzas abraçar.<br>Não esqueças: Somos pó<br>E ao pó vamos voltar. (bis)",
@@ -7193,7 +7203,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-276",
     "name": "Entre o pórtico e o altar chorando dirão os",
     "artist": "Cinzas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=hSM5nSdZXQA",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -7211,7 +7221,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-277",
     "name": "Espírito criador! Com o Pai fazeis fecundo",
     "artist": "Unção (Crisma), Oferendas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=kwd_qDa4ckU",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -7226,8 +7236,8 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-278",
     "name": "Espírito de Deus enviai dos céus",
     "artist": "Sequência",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=NbbgMejbwPg",
+    "cifra_url": "https://www12.senado.leg.br/institucional/ouvidoria/arquivos-pdfs/teste-de-pdf#page=221",
     "letra_url": "",
     "content": [
       "Espírito de Deus,<br>Enviai dos céus<br>Um raio de luz!<br>Vinde, pai dos pobres,<br>Dai aos corações<br>Vossos sete dons.",
@@ -7243,7 +7253,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-279",
     "name": "Espírito Santo de Deus Espírito Santo de Deus",
     "artist": "Unção (Crisma)",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=01AFklebP14",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -7282,7 +7292,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-281",
     "name": "Recupera-se o perdido rompe-se a dura prisão",
     "artist": "Responsório",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=n1cEm113AaY",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -7314,7 +7324,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-283",
     "name": "Santo Antônio, rogai por nós! Intercedei a Deus por nós!",
     "artist": "Ladainha, Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=AWHb5OdgvsA",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -7330,7 +7340,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-284",
     "name": "Senhor, tende piedade de nós",
     "artist": "Ladainha, Pós-comunhão, Oferendas",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=e0fq1CDoAMY",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -7348,7 +7358,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-286",
     "name": "Terra, exulta de alegria Louva teu pastor e guia",
     "artist": "Sequência",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=XYDo2FwzvSE",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -7370,7 +7380,7 @@ const repertorioInicial = [
     "id": "hinario-liturgico-bacabal-287",
     "name": "Vem, Espírito de Deus; vem Espírito Santo",
     "artist": "Unção (Crisma), Entrada",
-    "youtube_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=01AFklebP14",
     "cifra_url": "",
     "letra_url": "",
     "content": [
@@ -7405,8 +7415,8 @@ const repertorioInicial = [
     "id": "catanduvas-001",
     "name": "Vem oh! Água viva",
     "artist": "Flavinho",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=7YxqUc7RpyY",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=7",
     "letra_url": "",
     "content": [
       "Batiza-me Senhor no Teu Espírito<br>Pois minh alma sedenta está. (2X)",
@@ -7420,7 +7430,7 @@ const repertorioInicial = [
     "name": "É justo",
     "artist": "Alexandre Pivato",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=8",
     "letra_url": "",
     "content": [
       "É justo que eu te louve<br>Pois para mim é cura e salvação<br>É justo que eu te louve<br>Pois pra Ti, é prova do meu amor",
@@ -7433,8 +7443,8 @@ const repertorioInicial = [
     "id": "catanduvas-003",
     "name": "Mãe Fiel",
     "artist": "Marcos e Cintya de castro",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=_EQUW0zHGpc",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=10",
     "letra_url": "",
     "content": [
       "Mostra-me o caminho<br>Mostra-me a luz, mostra-me Jesus",
@@ -7448,7 +7458,7 @@ const repertorioInicial = [
     "name": "Confia em mim",
     "artist": "Vida Reluz",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=11",
     "letra_url": "",
     "content": [
       "Vem, que a tempestade já não pode te abalar<br>A segurança em meu barco encontrarás<br>Confia em mim o meu amor te abrigará",
@@ -7462,7 +7472,7 @@ const repertorioInicial = [
     "name": "Virgem do silêncio",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=12",
     "letra_url": "",
     "content": [
       "Nossa Senhora virgem do silêncio<br>Quero sempre te amar<br>Deitar no teu colo, sentir teu perfume<br>Teu carinho materno ganhar (2x)",
@@ -7476,7 +7486,7 @@ const repertorioInicial = [
     "name": "E sou o que sou",
     "artist": "Rildo Barros, Elaine Mendonça e Elisângela Barros · DOM",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=13",
     "letra_url": "",
     "content": [
       "Eu Sou o que Sou<br>Sou o Deus de amor<br>Estou aqui pra te curar",
@@ -7489,7 +7499,7 @@ const repertorioInicial = [
     "name": "Imagem e semelhança",
     "artist": "Walmir Alencar",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=15",
     "letra_url": "",
     "content": [
       "Se alguém duvidar de ti dizendo que não a.....mas<br>E pelos erros teus, julgar o teu viver<br>Não desanimes, não. Deus vê teu cora.......ção<br>A menor intenção de ser melhor já é amor<br>Desde um sorriso a um olhar, sim é amor<br>Se à imagem e semelhança do Amor foste criado,",
@@ -7502,7 +7512,7 @@ const repertorioInicial = [
     "name": "Estar contigo",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=16",
     "letra_url": "",
     "content": [
       "Grande mistério de amor<br>Tão verdadeiro e tão singelo<br>Se fez tão pequeno neste simples pão<br>É todo alimento de minh’alma",
@@ -7513,8 +7523,8 @@ const repertorioInicial = [
     "id": "catanduvas-009",
     "name": "Hoje é tempo de louvar a Deus",
     "artist": "",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=dZYvr_7hbW0",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=17",
     "letra_url": "",
     "content": [
       "Hoje é tempo de louvar a Deus, em nós agora habita o Seu Espírito.",
@@ -7528,7 +7538,7 @@ const repertorioInicial = [
     "name": "Já é tempo de amar",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=19",
     "letra_url": "",
     "content": [
       "Já é tempo de amar, de ver a fé crescer<br>E deixar brotar a paz no coração<br>Todos querem ter amor, mas precisam descobrir<br>Que o amor está presente em cada irmão",
@@ -7541,7 +7551,7 @@ const repertorioInicial = [
     "name": "Eu tenho paz como um rio",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=20",
     "letra_url": "",
     "content": [
       "Eu tenho paz como um rio, eu tenho paz como um rio<br>Eu tenho paz como um rio em meu ser<br>Eu tenho paz como um rio, eu tenho paz como um rio<br>Eu tenho paz como um rio em meu ser.",
@@ -7555,7 +7565,7 @@ const repertorioInicial = [
     "name": "Toque de Deus",
     "artist": "Vida Reluz",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=21",
     "letra_url": "",
     "content": [
       "O que você está sentindo<br>É toque de Deus<br>O que está acontecendo aqui<br>É ação de Deus",
@@ -7569,7 +7579,7 @@ const repertorioInicial = [
     "name": "Jóia Rara",
     "artist": "Felipe Souza",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=22",
     "letra_url": "",
     "content": [
       "Este é o momento de mais pura doação<br>De quem sabe amar como ninguém jamais amou<br>Ele nos dá sua vida, o seu plano de amor nos revela.<br>É alimento da alma o pão que desceu do céu,<br>Nos dá o seu corpo e seu sangue para a nossa comunhão.",
@@ -7581,7 +7591,7 @@ const repertorioInicial = [
     "name": "Eu louvarei",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=24",
     "letra_url": "",
     "content": [
       "Eu louvarei, eu louvarei, eu louvarei, eu louvarei, eu louvarei o meu Senhor.<br>Eu louvarei, eu louvarei, eu louvarei, eu louvarei, eu louvarei o meu Senhor.",
@@ -7596,7 +7606,7 @@ const repertorioInicial = [
     "name": "Por isso eu te louvo",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=27",
     "letra_url": "",
     "content": [
       "Senhor, quando eu estou perto de ti<br>A alegria brota em meu coração<br>Nada continua como era antes<br>A tristeza logo vai chegando ao fim",
@@ -7611,7 +7621,7 @@ const repertorioInicial = [
     "name": "Eu creio nas promessas",
     "artist": "Martín Valverde",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=29",
     "letra_url": "",
     "content": [
       "Eu creio nas promessas de Deus<br>Eu creio nas promessas de Deus<br>Eu creio nas promessas do meu Senhor (2x)",
@@ -7625,8 +7635,8 @@ const repertorioInicial = [
     "id": "catanduvas-021",
     "name": "Deus é mais",
     "artist": "Nelsinho Corrêa",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=BE2ZbbzbFYE",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=31",
     "letra_url": "",
     "content": [
       "Deus é mais, Deus é mais, Deus é mais que eu<br>Deus é mais, Deus é mais, Deus é mais que tudo.",
@@ -7639,8 +7649,8 @@ const repertorioInicial = [
     "id": "catanduvas-022",
     "name": "Só por Ti Jesus",
     "artist": "Eugênio Jorge",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=F5CVUg6KZko",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=32",
     "letra_url": "",
     "content": [
       "Só por Ti, Jesus, quero me consumir,<br>Como vela que queima no altar, me consumir de amor.<br>Só em Ti, Jesus, quero me derramar,<br>Como o rio se entrega ao mar, me derramar de amor. (2X)",
@@ -7651,8 +7661,8 @@ const repertorioInicial = [
     "id": "catanduvas-023",
     "name": "Fico feliz",
     "artist": "Aline Barros",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=SzWOaesjFOg",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=33",
     "letra_url": "",
     "content": [
       "Fico feliz em vir em Tua casa, erguer minha voz e cantar<br>Fico feliz em vir em Tua casa, erguer minhas mãos e adorar.(2x)",
@@ -7666,8 +7676,8 @@ const repertorioInicial = [
     "id": "catanduvas-024",
     "name": "Doce Jesus",
     "artist": "Flavinho",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=xhEYjQ6OkQ8",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=34",
     "letra_url": "",
     "content": [
       "Minha vida se modificou<br>Quando teu nome eu invoquei<br>Como brisa sobre mim pousou<br>Teu amor e tua luz",
@@ -7680,8 +7690,8 @@ const repertorioInicial = [
     "id": "catanduvas-025",
     "name": "A Chave do coração",
     "artist": "Dalvimar Gallo",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=6hYb6WB_bbg",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=35",
     "letra_url": "",
     "content": [
       "Qual é a chave?<br>Qual é o segredo?<br>Que abre as portas do teu coração (2x)",
@@ -7695,7 +7705,7 @@ const repertorioInicial = [
     "name": "Anjos de resgate",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=37",
     "letra_url": "",
     "content": [
       "Manda teus anjos sobre nós<br>E abençoa a todos que esperam em vós<br>Manda teus anjos pra nos ensinar<br>A te louvar e glorificar<br>Envia também Teu Espírito de paz e amor,<br>O meu coração tem sede do meu criador.",
@@ -7709,7 +7719,7 @@ const repertorioInicial = [
     "name": "Amor que não se cansa",
     "artist": "Fábio de Melo",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=38",
     "letra_url": "",
     "content": [
       "Se a tristeza te rouba as palavras<br>Se as razões se perderam no tempo<br>Relembrar as histórias passadas desperta saudades",
@@ -7722,7 +7732,7 @@ const repertorioInicial = [
     "name": "Vinho novo",
     "artist": "Shalom",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=39",
     "letra_url": "",
     "content": [
       "O amor me faz compreender<br>Que me basta o que vem de meu Deus<br>A graça que me sustenta<br>Vem do Espírito de Deus",
@@ -7736,7 +7746,7 @@ const repertorioInicial = [
     "name": "Ave Maria",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=40",
     "letra_url": "",
     "content": [
       "Toda natureza faz ressoar<br>O teu canto de amor, oh! Mãe<br>Quando na visita do mensageiro<br>De Deus responderá, sim<br>Como uma resposta de gratidão<br>De amor, de alegria",
@@ -7749,7 +7759,7 @@ const repertorioInicial = [
     "name": "Eis aí Tua Mãe",
     "artist": "Walmir Alencar",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=42",
     "letra_url": "",
     "content": [
       "João era o discípulo amado de Jesus.<br>Em seu coração havia grande necessidade do seu amor.<br>Aos pés da cruz, vendo seu mestre partir.<br>Quanta solidão! Já não sabia aonde ir.<br>Disse Jesus: “Mulher eis aí o teu filho, filho eis aí tua mãe”.",
@@ -7761,8 +7771,8 @@ const repertorioInicial = [
     "id": "catanduvas-031",
     "name": "Eu te chamo Jesus",
     "artist": "Maurinho",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=N8lRhWAx0Xk",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=43",
     "letra_url": "",
     "content": [
       "Queria poder dizer em palavras o que eu sinto agora.<br>Queria poder dizer para todos que o Senhor<br>É meu amigo mais querido, minha história de amor.",
@@ -7776,7 +7786,7 @@ const repertorioInicial = [
     "name": "Amigos Pela Fé",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=44",
     "letra_url": "",
     "content": [
       "Quem me dará um ombro amigo quando eu precisar<br>E se eu cair, se eu vacilar, quem vai me levantar<br>Sou eu quem vai ouvir você quando o mundo não puder te entender.<br>Foi Deus quem te escolheu pra ser o melhor amigo que eu pudesse ter.",
@@ -7791,7 +7801,7 @@ const repertorioInicial = [
     "name": "Vem Santo Espírito",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=45",
     "letra_url": "",
     "content": [
       "Vem Santo Espírito, enche o meu coração<br>Sei que tenho sede, dai-me desta água sempre<br>Cura a minha vida, faz uma transformação<br>Lava-me na fonte do perdão.",
@@ -7804,7 +7814,7 @@ const repertorioInicial = [
     "name": "Voltei, Senhor",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=46",
     "letra_url": "",
     "content": [
       "Voltei pra te dizer, Senhor.<br>Estou aqui( e vim buscar)<br>E vim buscar o Teu perdão sem fim, consola o meu coração.",
@@ -7820,7 +7830,7 @@ const repertorioInicial = [
     "name": "Coração Chagado",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=47",
     "letra_url": "",
     "content": [
       "Um dia falei com Deus, senti que Ele estava ali.<br>E tudo eu lhe entreguei e Ele me ouviu.",
@@ -7835,7 +7845,7 @@ const repertorioInicial = [
     "name": "Toma meu ser",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=48",
     "letra_url": "",
     "content": [
       "De tudo o que sou<br>De toda minha vida<br>De todo o meu caminho és Senhor<br>De todos os meus planos<br>De toda minha vontade<br>Tu és meu Deus e Senhor",
@@ -7848,7 +7858,7 @@ const repertorioInicial = [
     "name": "Quem Poderá",
     "artist": "Walmir Alencar/Izaias",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=50",
     "letra_url": "",
     "content": [
       "Quem poderá resistir se Jesus derramando está<br>Seu sangue precioso aqui neste lugar?!<br>Quem poderá resistir se Jesus derramando está<br>Seu sangue precioso aqui neste lugar?!"
@@ -7859,7 +7869,7 @@ const repertorioInicial = [
     "name": "Uma nova luz",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=52",
     "letra_url": "",
     "content": [
       "Existe um grande céu tão perto de você<br>Eu sei que encontrei esta nova forma de viver.<br>Me tocou com o seu amor e mudou meu coração.<br>Me iluminou com sua luz, me deu a paz com o seu perdão.",
@@ -7873,7 +7883,7 @@ const repertorioInicial = [
     "name": "Quando os anjos cantam glória",
     "artist": "Dalvimar Gallo",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=53",
     "letra_url": "",
     "content": [
       "Conversando com dois anjos que desceram lá do céu<br>Comecei a perguntar então se comigo eles andavam.<br>Responderam: “Quase sempre sim, só num momento te deixamos”.<br>E preocupado, imaginei assim: é quando entra o pecado em mim.",
@@ -7886,8 +7896,8 @@ const repertorioInicial = [
     "id": "catanduvas-041",
     "name": "Chamado",
     "artist": "",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=iEQ41ZGZReQ",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=54",
     "letra_url": "",
     "content": [
       "Se cansado estás de caminhar se uma solidão agora quer te acompanhar<br>E a dor até quer te dominar, dê um basta aqui é o teu lugar",
@@ -7900,8 +7910,8 @@ const repertorioInicial = [
     "id": "catanduvas-045",
     "name": "Canção da unidade",
     "artist": "Saulinho",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=jMA-fMYKOVM",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=59",
     "letra_url": "",
     "content": [
       "Que sejam um é o que eu quero mais<br>Que sejam um é o que eu quero mais.<br>O meu amor .............é o que os torna capazes.",
@@ -7915,7 +7925,7 @@ const repertorioInicial = [
     "name": "Maria da Minha Infância",
     "artist": "Pe. Zezinho",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=60",
     "letra_url": "",
     "content": [
       "Eu era pequeno, nem me lembro, só lembro que a noite aos pés da cama<br>Juntava as mãozinhas e rezava apressado, mas rezava como alguém que ama<br>Nas Ave-Marias que eu rezava eu sempre engolia umas palavras<br>E muito cansado acabava dormindo, mas dormia como quem amava.",
@@ -7928,8 +7938,8 @@ const repertorioInicial = [
     "id": "catanduvas-047",
     "name": "Fogo suave",
     "artist": "Autoria: Ziza Fernandes",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=nz8fOnz1CT0",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=61",
     "letra_url": "",
     "content": [
       "Teus dedos tocam meu pensar, carinho em minha alma.<br>Sossega e acalma minha vida agitada.<br>Tua presença me acolhe, não vou embora<br>É Tua essa hora, estou nascendo.",
@@ -7942,8 +7952,8 @@ const repertorioInicial = [
     "id": "catanduvas-048",
     "name": "Quem é Filho de Deus",
     "artist": "Walmir Alencar",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=v_Axlt9gI7k",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=62",
     "letra_url": "",
     "content": [
       "Como é bom a gente se encontrar aqui neste lugar.<br>Onde dois ou mais estão unidos o Senhor está também.<br>De repente brota lá no fundo algo que o mundo não tem:<br>A alegria de poder dizer “que maravilha é ser um filho de Deus”.",
@@ -7957,7 +7967,7 @@ const repertorioInicial = [
     "name": "Pra que chorar",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=63",
     "letra_url": "",
     "content": [
       "Por que pensar que a tua dor nunca vai ter fim por tudo o que passou?<br>Achar que não vai ser feliz, que o mundo desabou e nada vai mudar?<br>Se Deus te criou por amor Ele não vai te abandonar, pra que chorar?",
@@ -7971,7 +7981,7 @@ const repertorioInicial = [
     "name": "Aceita Jesus",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=65",
     "letra_url": "",
     "content": [
       "A vida nos diz que a força está na união<br>Que o homem é a base de quem procura construir<br>Se o homem não ama, eu entendo, é melhor nem viver<br>Na união e no amor sempre vamos crescer",
@@ -7985,7 +7995,7 @@ const repertorioInicial = [
     "name": "Tempo de amar",
     "artist": "Música: Jean / Cristiano",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=66",
     "letra_url": "",
     "content": [
       "Sei que lágrimas rolam em teu rosto<br>E teus lábios não sorriem mais<br>E teu coração tornou-se um abrigo<br>Para o vazio para as ilusões.<br>Há quanto tempo não fazes uma oração<br>E te deita sem pedir a Deus o seu perdão",
@@ -8000,7 +8010,7 @@ const repertorioInicial = [
     "name": "Forte e poderoso",
     "artist": "Letra e Música: Jean",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=67",
     "letra_url": "",
     "content": [
       "Tu és forte e poderoso outro Deus assim não há<br>Fazes parar a tempestade fazes o sol brilhar<br>Minha vida eu entrego em tuas santas mãos<br>E te louvo sem cessar te louvo sem cessar",
@@ -8014,8 +8024,8 @@ const repertorioInicial = [
     "id": "catanduvas-055",
     "name": "Invocamos",
     "artist": "Eros Biondini",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=5JPxb9Beqow",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=69",
     "letra_url": "",
     "content": [
       "Invocamos o teu nome<br>Invocamos o teu poder<br>Invocamos a tua presença no meio de nós (2x)",
@@ -8028,7 +8038,7 @@ const repertorioInicial = [
     "name": "Adorar",
     "artist": "Salete e Tânia",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=70",
     "letra_url": "",
     "content": [
       "Adorar, bendizer e cantar Tua glória, oh! Senhor,<br>Exaltar e louvar Teu nome!<br>Adorar, bendizer e cantar Tua glória oh! Senhor,<br>Exaltar e louvar Teu nome!",
@@ -8042,7 +8052,7 @@ const repertorioInicial = [
     "name": "Filho de Davi",
     "artist": "Dunga",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=71",
     "letra_url": "",
     "content": [
       "Nem todos os maus momentos da minha vida<br>foram o bastante, não me levaram ao fracasso.<br>Mas não posso negar, nesses momentos<br>Eu pude entender quem sou e como estou.",
@@ -8055,8 +8065,8 @@ const repertorioInicial = [
     "id": "catanduvas-058",
     "name": "Só em Ti viver",
     "artist": "Autoria: Márcio Gomes Camacho",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=v1ekCZLk388",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=72",
     "letra_url": "",
     "content": [
       "As coisas que o mundo ofereci...... a,<br>me impediam de Te encontrar,<br>de ver que a vida é só em Ti.<br>Mas Tu vieste e toca...... ste<br>bem no fundo do meu coração,<br>me ensinaste a te amar...",
@@ -8068,8 +8078,8 @@ const repertorioInicial = [
     "id": "catanduvas-059",
     "name": "Sede santos",
     "artist": "Autoria: Jorge Mongó",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=NPgkxzhCPbs",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=73",
     "letra_url": "",
     "content": [
       "Deus consagrou um povo escolhido,<br>o amou profundamente desde toda a eternidade.<br>Para ser sal e luz, gerar Cristo Jesus no se io da humanidade. (2x)",
@@ -8083,7 +8093,7 @@ const repertorioInicial = [
     "name": "Assim como a corça",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=74",
     "letra_url": "",
     "content": [
       "Assim como a cor....ça suspira pelas águas.<br>Assim suspira minh'alma o Espíri........to de Deus.",
@@ -8094,8 +8104,8 @@ const repertorioInicial = [
     "id": "catanduvas-061",
     "name": "Declaramos",
     "artist": "Autoria: Walmir Alencar",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=UkhO77pbj8s",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=75",
     "letra_url": "",
     "content": [
       "Declaramos: Jesus é o Senhor.<br>Pois com grande amor veio salvar.<br>Aos povos raça e nações veio ensinar<br>que na vida outro Deus não há.",
@@ -8109,7 +8119,7 @@ const repertorioInicial = [
     "name": "Tudo pode ser mudado pela oração",
     "artist": "Salette",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=76",
     "letra_url": "",
     "content": [
       "Com Jesus tudo pode ser mudado pela força da oração<br>Com Jesus tudo pode ser mudado pela força da oração<br>Tenha fé, acredite<br>No poder de Deus meu irmão<br>Tenha fé, acredite<br>No poder de Deus meu irmão",
@@ -8122,7 +8132,7 @@ const repertorioInicial = [
     "name": "Rainha da paz",
     "artist": "Jean",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=77",
     "letra_url": "",
     "content": [
       "Teu olhar me conquistou me apaixonei aqui estou<br>Tua paz invadiu meu coração sou tão feliz",
@@ -8136,7 +8146,7 @@ const repertorioInicial = [
     "name": "Sonda-me",
     "artist": "Paulão",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=78",
     "letra_url": "",
     "content": [
       "Senhor eu sei que Tu me sondas, sei também que me conheces<br>Se me assento ou me levanto, conheces meus pensamentos<br>Quer deitado ou quer andando sabes todos os meus passos<br>E antes que haja em mim palavras sei que tudo me conheces",
@@ -8151,7 +8161,7 @@ const repertorioInicial = [
     "name": "Vaso novo",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=79",
     "letra_url": "",
     "content": [
       "... Eu quero ser, Jesus amado<br>Como um vaso nas mãos do oleiro.<br>Rompe-me a vida. Faz-me de novo.<br>Eu quero ser, eu quero ser um vaso novo.",
@@ -8163,7 +8173,7 @@ const repertorioInicial = [
     "name": "Outra Vez",
     "artist": "Márcio Pacheco/Sandro Barros",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=80",
     "letra_url": "",
     "content": [
       "Outra vez, mais uma vez<br>Eu preciso Te pedir perdão<br>Outra vez, mais uma vez<br>Eu julguei, eu feri o meu irmão<br>Outra vez",
@@ -8176,7 +8186,7 @@ const repertorioInicial = [
     "name": "Um certo Galileu",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=81",
     "letra_url": "",
     "content": [
       "Um certo dia a beira mar, apareceu um jovem Galileu.<br>Ninguém podia imaginar que alguém pudesse amar do jeito que ele amava.<br>Seu jeito simples de conversar tocava o coração de quem o escutava.<br>E seu nome era Jesus de Nazaré, sua fama se espalhou e todo s vinham ver<br>O fenômeno do jovem pregador, que tinha tanto amor.",
@@ -8189,8 +8199,8 @@ const repertorioInicial = [
     "id": "catanduvas-068",
     "name": "Na cruz com Cristo",
     "artist": "Flavinho",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=FcGA5vGgmmk",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=82",
     "letra_url": "",
     "content": [
       "Se aos pés da tua cruz já me encontro<br>Mas mesmo assim não compreendo tanto amor por mim<br>Se já me falta o entendimento, resta-me agora um grande amor por ti<br>Pois tudo mais me foi tirado",
@@ -8203,8 +8213,8 @@ const repertorioInicial = [
     "id": "catanduvas-069",
     "name": "Trono de Graça",
     "artist": "Martin Valverde",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=X0kDZ6zluWs",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=83",
     "letra_url": "",
     "content": [
       "Há .............. um Trono de Gra....................ça.<br>Há .............. um Trono de Gra.....................ça.",
@@ -8220,8 +8230,8 @@ const repertorioInicial = [
     "id": "catanduvas-070",
     "name": "Vem,vem, vem, Espírito Santo",
     "artist": "",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=_4eTEsKcshY",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=84",
     "letra_url": "",
     "content": [
       "Vem, vem, vem, Espírito Santo<br>Transforma minha vida quero renascer.<br>Vem, vem, vem, Espírito Santo<br>Transforma minha vida quero renascer.",
@@ -8234,8 +8244,8 @@ const repertorioInicial = [
     "id": "catanduvas-071",
     "name": "Vento do Espírito",
     "artist": "",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=Yn8QgCNSxT4",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=85",
     "letra_url": "",
     "content": [
       "Espírito, Espírito Santo ,, transforma-me, quero renascer.<br>Espírito, Espírito Santo ,, transforma-me, quero renascer.",
@@ -8251,7 +8261,7 @@ const repertorioInicial = [
     "name": "Volta pra casa",
     "artist": "Ziza Fernandes",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=86",
     "letra_url": "",
     "content": [
       "Te olhando nos olhos te vejo perdido<br>Vivendo tua vida andando pelo teu pensar<br>Tropeça em teus atos mentiras, fracassos<br>Do fruto de tua própria vida é do que te alimentarás...",
@@ -8265,7 +8275,7 @@ const repertorioInicial = [
     "name": "Glória",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=87",
     "letra_url": "",
     "content": [
       "Gló...ria Gló....ria.<br>Ao Pai Criador, ao Filho Redentor e ao Espírito, gló...ria.<br>Gló...ria Gló....ria.<br>Ao Pai Criador, ao Filho Redentor e ao Espírito, gló...ria.",
@@ -8277,8 +8287,8 @@ const repertorioInicial = [
     "id": "catanduvas-074",
     "name": "Aleluia, a minha alma abrirei",
     "artist": "",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=iOJazAXasB4",
+    "cifra_url": "https://img.cancaonova.com/noticias/pdf/aminhalmaabrirei#page=1",
     "letra_url": "",
     "content": [
       "Aleluia, aleluia a minh’alma abrirei.<br>Aleluia, aleluia, Cristo é meu Rei!",
@@ -8291,7 +8301,7 @@ const repertorioInicial = [
     "name": "Em Tua presença",
     "artist": "Autoria: Walmir Alencar / Fábio de Melo scj",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=92",
     "letra_url": "",
     "content": [
       "É Teu este momento de adoração,<br>não tenho nem palavras para me expressar.<br>No brilho dessa luz que vem do teu olhar,<br>Encontro meu abrigo, meu lugar.",
@@ -8305,7 +8315,7 @@ const repertorioInicial = [
     "name": "Este pranto em minha mãos",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=93",
     "letra_url": "",
     "content": [
       "Muito alegre eu te pedi o que era meu, partir, um sonho tão normal.<br>Dissipei meus bens, o coração também, no fim meu mundo era irreal.",
@@ -8321,7 +8331,7 @@ const repertorioInicial = [
     "name": "Céu na terra",
     "artist": "Eraldo Mattos",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=94",
     "letra_url": "",
     "content": [
       "Se mil vezes eu caí mil vezes estavas lá<br>Sempre fiel me amando e a me perdoar<br>Fui comprado por teu amor a vida vieste dar<br>Entregaste teu filho Jesus em meu lugar",
@@ -8335,7 +8345,7 @@ const repertorioInicial = [
     "name": "Prisioneiro",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=95",
     "letra_url": "",
     "content": [
       "Ah! Como é bom sentir a doce paz<br>E o amor que é suave, me leva a sorrir<br>E, você chegou, qual um ladrão e me fitou<br>E levou para si, o meu coração",
@@ -8347,7 +8357,7 @@ const repertorioInicial = [
     "name": "Passarinho",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=96",
     "letra_url": "",
     "content": [
       "Hoje, dentro do meu coração<br>Voa um passarinho<br>Luz de Deus, luz de amor",
@@ -8361,8 +8371,8 @@ const repertorioInicial = [
     "id": "catanduvas-082",
     "name": "Coração Adorador",
     "artist": "Banda Dom",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=ZkGx_UJ4fiE",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=98",
     "letra_url": "",
     "content": [
       "Derrama sobre mim<br>Teu Espírito Senhor<br>Vem preencher meu coração<br>Faz-me forte e fiel<br>Um servo Teu",
@@ -8375,7 +8385,7 @@ const repertorioInicial = [
     "name": "Sempre",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=99",
     "letra_url": "",
     "content": [
       "Sempre que eu vejo o céu se fechar<br>Que eu vejo a chuva cair e as plantas regar<br>Sempre que eu vejo o sol voltar<br>E o azul lá no céu surgir, penso em Ti",
@@ -8388,8 +8398,8 @@ const repertorioInicial = [
     "id": "catanduvas-084",
     "name": "Deus precisa de ti",
     "artist": "J. Cosme",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=e1sJRbYaORE",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=100",
     "letra_url": "",
     "content": [
       "Deus precisa ti muito mais que possas imaginar.<br>Deus precisa ti muito mais que possas imaginar.",
@@ -8401,8 +8411,8 @@ const repertorioInicial = [
     "id": "catanduvas-085",
     "name": "Anjos de Deus",
     "artist": "",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=GDOT8uGe-OA",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=101",
     "letra_url": "",
     "content": [
       "Se acontecer um barulho perto de você.<br>É um anjo chegando para receber.<br>Suas orações e leva-las a Deus.<br>Então abra o coração e comece a louvar.<br>Sinta o gozo do céu se derrama no altar.<br>Que um anjo já vem com a Benção nas mãos.",
@@ -8415,7 +8425,7 @@ const repertorioInicial = [
     "name": "Acreditar no Amor",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=102",
     "letra_url": "",
     "content": [
       "Tantas vezes você insistiu falar<br>Minha vida bem podia ser melhor<br>Convivência com os outros nem pensar<br>Se afastava pra não se decepcionar<br>Só não imaginou que tudo que se encontra<br>Nem sempre é um caminho a mais",
@@ -8429,7 +8439,7 @@ const repertorioInicial = [
     "name": "A Alegria.",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=103",
     "letra_url": "",
     "content": [
       "A alegria está no coração de quem já conhece a Jesus.<br>A verdadeira paz só tem aquele que já conhece a Jesus.",
@@ -8442,7 +8452,7 @@ const repertorioInicial = [
     "name": "Escolhida",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=104",
     "letra_url": "",
     "content": [
       "Uma entre todas foi a escolhida<br>Foste tu Maria, serva preferida<br>Mãe do meu Senhor, Mãe do meu Salvador.",
@@ -8455,7 +8465,7 @@ const repertorioInicial = [
     "name": "A busca",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=106",
     "letra_url": "",
     "content": [
       "Eu quis te abandonar, mas algo não deixou<br>Senti que ainda ardia aquele fogo em mim.<br>Eu quis te descobrir naquele céu azul<br>Que eu via tão distante difícil de alcançar.<br>Tentei te encontrar nos tubos dos cientistas<br>Em todo o lugar, nas máquinas modernas",
@@ -8468,7 +8478,7 @@ const repertorioInicial = [
     "name": "Amigos para sempre",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=107",
     "letra_url": "",
     "content": [
       "Eu não tenho nada pra dizer<br>Você parece num momento até saber o quanto eu estou sofrendo<br>Vem veja através dos olhos meus, a emoção que sinto em estar aqui<br>Sentir seu coração me amando.",
@@ -8481,7 +8491,7 @@ const repertorioInicial = [
     "name": "Ave Maria",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=108",
     "letra_url": "",
     "content": [
       "Ave Maria, Mãe imaculada<br>Virgem sem pecado<br>Tende piedade de nós<br>Daí com vosso olhar<br>Mil bênçãos de luz<br>Para nos salvar e amparar sempre a sorrir",
@@ -8494,7 +8504,7 @@ const repertorioInicial = [
     "name": "Arca da Aliança.",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=110",
     "letra_url": "",
     "content": [
       "Eu muitas vezes sai a procura de paz, e no desespero olha o que a gente faz<br>Entra em um barco não sabe de quem, não sabe se vai, não sabe se vem<br>Só sabe que entra, não sabe se sai, não tem marinheiro nem porto nem cais",
@@ -8509,7 +8519,7 @@ const repertorioInicial = [
     "name": "A paz do senhor",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=111",
     "letra_url": "",
     "content": [
       "No carinho de um abraço dá inicio a união<br>Braços dados todos juntos caminhamos como irmãos.<br>Quando estamos reunidos para a grande oração<br>Nosso coração ferido pede a renovação.<br>A paz é a graça que nos faz engrandecer<br>É um abraço bem apertado, o sorriso do irmão do lado",
@@ -8520,8 +8530,8 @@ const repertorioInicial = [
     "id": "catanduvas-094",
     "name": "Amigo Certo",
     "artist": "Pedro de Almeida",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=6mm2cAuFwg0",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=112",
     "letra_url": "",
     "content": [
       "Eu quero estar em tua vida<br>Cuidar de ti, te dar todo o meu amor,<br>Compartilhar contigo do teu dia-a-dia<br>Viver contigo, participar da tua alegria<br>Vou te consolar, na tristeza e na dor<br>E transformar todo o teu interior",
@@ -8533,8 +8543,8 @@ const repertorioInicial = [
     "id": "catanduvas-095",
     "name": "Aleluia quando estamos unidos",
     "artist": "",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=uq6y7fcsbaY",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=113",
     "letra_url": "",
     "content": [
       "Aleluia, Aleluia, Aleluia<br>Aleluia, Aleluia, Aleluia<br>Quando estamos unidos<br>Estás entre nós<br>E nos falarás da Tua vida",
@@ -8547,7 +8557,7 @@ const repertorioInicial = [
     "name": "Autoridade e Poder",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=115",
     "letra_url": "",
     "content": [
       "Não, não dá, sem Jesus não dá<br>Não, não dá sem Jesus não dá<br>Pra viver não dá, sem Jesus não dá<br>Pra viver não dá<br>Os que confiam no Senhor são como os montes de Sião<br>Que não se abalam",
@@ -8561,7 +8571,7 @@ const repertorioInicial = [
     "name": "A Paz Que Eu Sempre Quis",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=116",
     "letra_url": "",
     "content": [
       "Confuso estava o meu coração<br>Quando eu cheguei aqui.<br>Não estava em sintonia com o Senhor,<br>Mas ao desenrolar do dia eu pude perceber",
@@ -8573,7 +8583,7 @@ const repertorioInicial = [
     "name": "Aperte a minha mão",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=118",
     "letra_url": "",
     "content": [
       "Aperte a minha mão irmão quero te dar a paz do meu senhor<br>Me de um abraço forte, bem mais forte do que forte num gesto de amor.",
@@ -8585,7 +8595,7 @@ const repertorioInicial = [
     "name": "Ao amor voltamos",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=119",
     "letra_url": "",
     "content": [
       "Uma noite, Maria mulher, em teu ventre Jesus acolheu<br>Tua força, tua coragem fez, o mundo inteiro ao amor voltar.<br>Com José homem surpreendente, que compreendeu, o que Deus preparou<br>O amor se fez presente em nós, pois Jesus nos libertou.",
@@ -8599,7 +8609,7 @@ const repertorioInicial = [
     "name": "Basta Querer",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=120",
     "letra_url": "",
     "content": [
       "Meu pensamento vive em você, a luz do meu viver, Senhor.<br>Basta entrar, e eu me abrir pra Te amar,<br>nem precisa perguntar, Te amo!<br>Há um clima todo diferente,<br>que aquece e mexe com o coração da gente.",
@@ -8611,7 +8621,7 @@ const repertorioInicial = [
     "name": "Blues do Senhor",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=121",
     "letra_url": "",
     "content": [
       "Eu vou entoar com os anjos,<br>um novo canto ao eterno senhor.<br>Contando suas glórias pra sempre proclamando<br>Um grande louvor<br>Todo aquele que está na presença, já é mais que vencedor.<br>Louvamos aquele que era, que é, e sempre será.",
@@ -8623,7 +8633,7 @@ const repertorioInicial = [
     "name": "Brisa leve",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=122",
     "letra_url": "",
     "content": [
       "Quero mergulhar nas profunde___zas do Espírito de Deus",
@@ -8642,7 +8652,7 @@ const repertorioInicial = [
     "name": "Cura Senhor",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=125",
     "letra_url": "",
     "content": [
       "Vamos, Jesus, passear na minha vida<br>Quero voltar aos lugares em que fiquei só<br>Quero voltar lá contigo, vendo que estavas comigo<br>Quero sentir teu amor a me embalar",
@@ -8656,7 +8666,7 @@ const repertorioInicial = [
     "name": "Celebrai a Cristo",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=126",
     "letra_url": "",
     "content": [
       "Celebrai a Cristo, celebrai<br>Celebrai a Cristo, celebrai<br>Ressuscitou, ressuscitou<br>Ele vive para sempre<br>Ressuscitou, ressuscitou<br>Ele vive para sempre",
@@ -8668,7 +8678,7 @@ const repertorioInicial = [
     "name": "Canção da América",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=128",
     "letra_url": "",
     "content": [
       "Amigo é coisa pra se guardar<br>Debaixo de sete chaves, dentro do coração<br>Assim falava a canção, que na América ou.....vi<br>Mas quem cantava chorou, Ao ver seu amigo partir<br>Mas quem ficou, No pensamento voou<br>Com seu canto que o outro, Lembrou",
@@ -8682,7 +8692,7 @@ const repertorioInicial = [
     "name": "Bom D+ (Dominus)",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=129",
     "letra_url": "",
     "content": [
       "Bom d+, Jesus é d+, Ele é bom d+<br>Bom d+, Jesus é d+, Ele é bom d+<br>Bom d+ “da conta sô” é viver com Cristo, minha confiança e abrigo<br>Deus se faz presente em mim, mesmo que eu não creia, porquê ele é bom d+<br>Deus se faz presente em mim, mesmo que eu não creia, porquê ele é bom d+",
@@ -8696,7 +8706,7 @@ const repertorioInicial = [
     "name": "Certos amigos",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=130",
     "letra_url": "",
     "content": [
       "Quando esse trem de alegria vara a vida da gente<br>Sempre que a estação mais perto é o nosso coração<br>Difícil se sabe na hora o que a gente sente<br>Se certos amigos nos mostram que o mundo ainda é bom. Por saber.......<br>Que tenho você ao meu lado me sinto mais forte<br>Quero beijar o teu rosto e pegar tua mão",
@@ -8710,7 +8720,7 @@ const repertorioInicial = [
     "name": "Celebrai com Júbilo",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=131",
     "letra_url": "",
     "content": [
       "Celebrai com Júbilo ao senhor<br>Todos os moradores da terra<br>Servir ao Senhor com alegria<br>Apresentai-vos a Ele com cânticos<br>Sabeis que o Senhor é bom e eterna é a sua bondade, e sua fidelidade.<br>De geração a geração.",
@@ -8727,7 +8737,7 @@ const repertorioInicial = [
     "name": "Como é grande o meu amor por você",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=132",
     "letra_url": "",
     "content": [
       "Eu tenho tanto pra lhe falar<br>Mas com palavras não sei dizer<br>Como é grande o meu amor por você<br>E não há nada pra comparar<br>Para poder lhes explicar<br>Como é grande o meu amor por você.",
@@ -8740,7 +8750,7 @@ const repertorioInicial = [
     "name": "Canção do Amor talvez",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=134",
     "letra_url": "",
     "content": [
       "O amor talvez é como o sol, nas trevas de alguém<br>O amor é dar abrigo se a tempestade vem<br>E quando tudo é escuro e a vida é solidão<br>O amor é que ilumina o coração.<br>O amor talvez é uma janela, que a luz do sol nos traz<br>Nos convida a olhar por ela e nos mostra muito mais",
@@ -8753,8 +8763,8 @@ const repertorioInicial = [
     "id": "catanduvas-116",
     "name": "Celebra a Vitória",
     "artist": "",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=9tIC4AhGxUc",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=135",
     "letra_url": "",
     "content": [
       "Vê! Quem te elegeu, te ungiu e consagrou<br>Não temas! Nos lábios santos teu nome ressoou<br>Não te chamou como um servo qualquer<br>Mas com carinho, um filho seu<br>Te capacitou, toda força te deu<br>Amparou e acolheu",
@@ -8769,7 +8779,7 @@ const repertorioInicial = [
     "name": "Cidadão",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=137",
     "letra_url": "",
     "content": [
       "Ta vendo aquele edifício moço, ajudei a levantar<br>Foi um tempo de aflição eram quatro condução duas para ir e duas para voltar.<br>Hoje depois de pronto olho pra cima e fico tonto<br>Mas me chega um cidadão, e me diz desconfiado<br>Tu tai admirado ou ta querendo roubar.<br>Meu domingo está perdido vou pra casa entristecido, da vontade de beber.",
@@ -8783,7 +8793,7 @@ const repertorioInicial = [
     "name": "Cantai louvores à Deus",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=138",
     "letra_url": "",
     "content": [
       "Cantai louvores a Deus<br>Cantai louvores a Deus, todos os povos! (2x)",
@@ -8796,7 +8806,7 @@ const repertorioInicial = [
     "name": "Canção para Deus",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=139",
     "letra_url": "",
     "content": [
       "Creio na eficácia da palavra do Senhor.<br>Perdoou-nos da vergonha com seu filho, por amor.<br>A mediocridade do homem carne transformou-se<br>Em vida, em paz, em canto, em amor<br>Devo ter somente Deus como único guia<br>Ele é um Deus zeloso e não divide sua soberania",
@@ -8809,8 +8819,8 @@ const repertorioInicial = [
     "id": "catanduvas-121",
     "name": "Deus é Dez",
     "artist": "",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=c4ehFN4_SZA",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=140",
     "letra_url": "",
     "content": [
       "Venha viver uma grande emoção<br>E sentir no peito uma explosão<br>O amor verdadeiro ele quer te dar.<br>Vale a pena abrir o coração<br>E deixar Deus viver, junto com você<br>Ele é grande, Ele é puro, Ele é mais. Deus é dez",
@@ -8821,8 +8831,8 @@ const repertorioInicial = [
     "id": "catanduvas-122",
     "name": "Deus Quero Louvar-te",
     "artist": "",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=A8KuLbUQ0Mg",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=141",
     "letra_url": "",
     "content": [
       "Deus quero louvar-te<br>Quero adorar-te<br>Quero te servir, quero transmitir<br>Deus quero louvar-te<br>Deus quero louvar-te<br>Quero adorar-te",
@@ -8836,7 +8846,7 @@ const repertorioInicial = [
     "name": "Jesus Está Aqui",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=142",
     "letra_url": "",
     "content": [
       "Deus está aqui. ( Aleluia... )<br>Tão certo quanto o ar que eu respiro.<br>Tão certo como o amanhã que se levanta.<br>Tão certo como eu te falo e podes me ouvir.",
@@ -8850,7 +8860,7 @@ const repertorioInicial = [
     "name": "Deus imenso",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=143",
     "letra_url": "",
     "content": [
       "Não sou nada, eu bem sei<br>Tão pequeno, um grão de areia em tuas mãos<br>Barco à vela que se abandona<br>Segue o rumo e vai buscando o alto mar",
@@ -8862,8 +8872,8 @@ const repertorioInicial = [
     "id": "catanduvas-125",
     "name": "Doce é sentir",
     "artist": "",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=2qf2O7xX3iU",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=144",
     "letra_url": "",
     "content": [
       "Doce é sentir em meu coração<br>Humildemente, vai nascendo o amor.<br>Doce é saber, não estou sozinho<br>Sou uma parte de uma imensa vida<br>Que generosa, reluz em torno a mim<br>Imenso dom do teu amor sem fim.",
@@ -8875,7 +8885,7 @@ const repertorioInicial = [
     "name": "E a terra será",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=145",
     "letra_url": "",
     "content": [
       "Como o por do sol, o milênio vai passando<br>E de esperança, leva as mãos cheias.<br>E o novo milênio virá, e verá florescer nesta terra<br>O amor que existe entre nós, Crescerá.",
@@ -8888,7 +8898,7 @@ const repertorioInicial = [
     "name": "Estou voltando",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=146",
     "letra_url": "",
     "content": [
       "Estou voltando à casa de meu Pai<br>Pra receber a paz que não se vai<br>Quero pedir perdão porque errei<br>Não quero mais voltar nos caminhos onde andei.",
@@ -8900,7 +8910,7 @@ const repertorioInicial = [
     "name": "Eu quero amar",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=147",
     "letra_url": "",
     "content": [
       "Eu quero amar eu quero ser<br>Aquilo que Deus quer. (2x)",
@@ -8913,7 +8923,7 @@ const repertorioInicial = [
     "name": "Erguei as mãos",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=148",
     "letra_url": "",
     "content": [
       "Erguei as mãos e daí glória a Deus,<br>Erguei as mãos e daí glória a Deus,<br>Erguei as mãos e cantai como os filhos do Senhor.",
@@ -8930,7 +8940,7 @@ const repertorioInicial = [
     "name": "Estrela da manhã",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=149",
     "letra_url": "",
     "content": [
       "O Mãe ora pelos teus e intercede a Deus<br>Da tua proteção<br>Jesus, vem nos ajudar neste caminhar, nos acompanhar.<br>Quero ser um filho como foste a Maria<br>Quero Ter a graça de ser exemplo de amor<br>Quero a vida inteira te adorar ó meu Senhor",
@@ -8942,8 +8952,8 @@ const repertorioInicial = [
     "id": "catanduvas-131",
     "name": "Eu Celebrarei",
     "artist": "",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=6ANyXL69WjQ",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=150",
     "letra_url": "",
     "content": [
       "Eu celebrarei, cantando ao Senhor, e só Nele me alegrarei...<br>Eu celebrarei, cantando ao Senhor, e só Nele me alegrarei...",
@@ -8960,7 +8970,7 @@ const repertorioInicial = [
     "name": "Eu quero um rio",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=151",
     "letra_url": "",
     "content": [
       "Tchuba-Tchuba...",
@@ -8974,7 +8984,7 @@ const repertorioInicial = [
     "name": "Faço nova todas as coisas",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=152",
     "letra_url": "",
     "content": [
       "Eis que faço novas todas as coisas ...<br>É vida que brota da vida,<br>É fruto que cresce no amor,<br>É vida que vence a morte,<br>É vida que vem do Senhor. (bis)",
@@ -8987,7 +8997,7 @@ const repertorioInicial = [
     "name": "Glória, Glória, Aleluia",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=153",
     "letra_url": "",
     "content": [
       "Glória, glória aleluia<br>Glória, glória aleluia<br>Glória, glória aleluia<br>Louvemos ao Senhor.<br>Na beleza do que vemos Deus nos fala ao coração<br>Tudo canta, Deus é grande Deus é bom e Deus é Pai",
@@ -9000,7 +9010,7 @@ const repertorioInicial = [
     "name": "Hino do REJOC",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=155",
     "letra_url": "",
     "content": [
       "Nos tempos vividos de hoje, não há tempo para se amar.<br>Nos dias que tração a vida há muito prá se preocupar<br>Mas hoje estamos unidos cantamos a mesma canção<br>O tempo quem faz é a gente vem cantar também meu irmão.",
@@ -9012,7 +9022,7 @@ const repertorioInicial = [
     "name": "Hino do ALDEIA",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=157",
     "letra_url": "",
     "content": [
       "Na Aldeia de Cristo com Jesus vamos lá<br>Na Aldeia de Cristo vamos todos cantar,<br>Na Aldeia de Cristo o Amor vai brotar<br>Pra Aldeia de Cristo vamos lá.<br>Viemos por outro objetivo<br>Viemos aqui para Cristo encontrar,",
@@ -9025,7 +9035,7 @@ const repertorioInicial = [
     "name": "Hino do RAVI",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=158",
     "letra_url": "",
     "content": [
       "Em volta, toda a natureza<br>Convida a pensar diferente<br>Se estamos todos reunidos<br>A vida, vamos celebrar<br>O rio que sacia a sede<br>A terra, abrigo da semente",
@@ -9039,7 +9049,7 @@ const repertorioInicial = [
     "name": "Homem",
     "artist": "Roberto Carlos",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=159",
     "letra_url": "",
     "content": [
       "Um certo dia um homem esteve aqui<br>Tinha o olhar mais belo que já existiu, tinha no cantar uma oração<br>E no falar a mais linda canção que já se ouviu<br>Sua voz falava só de amor, todo gesto seu era de amor e paz ele trazia no coração.<br>Ele pelos campos caminhou, subiu as montanhas e falou do amor maior<br>Fez a luz brilhar na escuridão",
@@ -9051,8 +9061,8 @@ const repertorioInicial = [
     "id": "catanduvas-139",
     "name": "Inunda meu ser",
     "artist": "",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=Mf9lbvodeHk",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=160",
     "letra_url": "",
     "content": [
       "Espírito Santo de Deus. Inunda meu ser. Inunda meu ser.<br>Quero sentir o amor, do meu Senhor, do meu Senhor.",
@@ -9065,7 +9075,7 @@ const repertorioInicial = [
     "name": "Jesus Cristo",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=161",
     "letra_url": "",
     "content": [
       "Jesus Cristo, Jesus Cristo, Jesus Cristo<br>Eu estou aqui (2x)<br>Olho pro céu e vejo uma nuvem branca que vai passando<br>Olho pra terra e vejo uma multidão que vai caminhando<br>Como essa nuvem branca essa gente não sabe aonde vai<br>Quem poderá dizer o caminho certo é você meu Pai.",
@@ -9078,7 +9088,7 @@ const repertorioInicial = [
     "name": "Levanta-te",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=162",
     "letra_url": "",
     "content": [
       "Levanta-te, Levanta-te Senhor (2x)<br>Fujam diante de Ti os teus inimigos<br>Se dispersem diante de Ti<br>Todos aqueles que aborrecem sua presença",
@@ -9089,8 +9099,8 @@ const repertorioInicial = [
     "id": "catanduvas-143",
     "name": "Não dá mais pra voltar",
     "artist": "Autoria: Nelsinho Corrêa",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=L-IsSujnr8o",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=166",
     "letra_url": "",
     "content": [
       "Não dá mais pra voltar, o barco está em alto mar.<br>Não dá mais pra voltar, o barco está em alto mar.",
@@ -9103,8 +9113,8 @@ const repertorioInicial = [
     "id": "catanduvas-144",
     "name": "Podes reinar",
     "artist": "",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=Gg7iBaDyOGI",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=167",
     "letra_url": "",
     "content": [
       "Senhor eu sei que Teu este lugar,<br>Todos querem te adorar, toma Tua direção.<br>Sim, óh vem, óh Santo Espírito os espaços preencher,<br>Reverência a tua voz vamos fazer.",
@@ -9117,8 +9127,8 @@ const repertorioInicial = [
     "id": "catanduvas-145",
     "name": "Quero e preciso",
     "artist": "Dunga",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=Hf4bVSgVazY",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=168",
     "letra_url": "",
     "content": [
       "Eu sei, seu Espírito está agindo, passo a passo sei que encontrarei<br>Sua vontade em minha vida<br>Rompe dentro em mim um amor inovador<br>Sinto gosto em tua palavra, amor a hóstia consagrada",
@@ -9130,8 +9140,8 @@ const repertorioInicial = [
     "id": "catanduvas-146",
     "name": "Segura na mão de Deus",
     "artist": "",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=chGe2ga3h2A",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=169",
     "letra_url": "",
     "content": [
       "Se as águas do mar da vida quiserem te afogar segura na mão de Deus e vai.<br>Se as tristezas desta vida quiserem te sufocar segura na mão de Deus e vai.",
@@ -9144,8 +9154,8 @@ const repertorioInicial = [
     "id": "catanduvas-147",
     "name": "Um coração para amar",
     "artist": "Pe. Zezinho",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=pyFnJ3d40RI",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=170",
     "letra_url": "",
     "content": [
       "Um coração para amar, pra perdoar e sentir,<br>Para chorar e sorrir ao me criar Tu me deste.<br>Um coração pra sonhar, inquieto e sempre a bater,<br>Ansioso por entender as coisas que Tu disseste.",
@@ -9158,7 +9168,7 @@ const repertorioInicial = [
     "name": "Historia de Maria",
     "artist": "Pe. Zezinho",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=172",
     "letra_url": "",
     "content": [
       "Vou lhe contar uma história, de uma jovem chamada Maria<br>Em Nazaré da Galiléia, outra igual eu não sei se existia<br>Não sei se eram verdes seus olhos, se tinha cabelos morenos,<br>Só sei que Maria de Nazaré resolveu se casar com José.<br>Vou começar minha história, relembrando as garotas de então<br>Em Nazaré da Galiléia, o assunto era libertação",
@@ -9174,7 +9184,7 @@ const repertorioInicial = [
     "name": "Louvado seja meu Senhor",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=174",
     "letra_url": "",
     "content": [
       "Louvado seja meu Senhor, louvado seja meu Senhor<br>Louvado seja meu Senhor, louvado seja meu Senhor",
@@ -9187,8 +9197,8 @@ const repertorioInicial = [
     "id": "catanduvas-151",
     "name": "Maria de Deus, Senhora da paz",
     "artist": "",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=ZsSXEGSV9uA",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=175",
     "letra_url": "",
     "content": [
       "É bom estarmos juntos nesta mesa do senhor.<br>E sentirmos. Sua presença no calor do nosso irmão.<br>Deus nos reuni aqui, em um só Espírito, em um só coração<br>Toda família vem, não falta ninguém nesta comunhão.",
@@ -9200,8 +9210,8 @@ const repertorioInicial = [
     "id": "catanduvas-152",
     "name": "Meu coração é para ti",
     "artist": "",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=m8sHGJ0DCg4",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=176",
     "letra_url": "",
     "content": [
       "Meu coração é para Ti, Senhor. Meu coração é para Ti, Senhor.<br>Meu coração é para Ti, Senhor. Meu coração é para Ti.<br>Porque Tu me deste a vida, porque Tu me deste o existir,<br>Porque Tu me deste o carinho, me deste o amor !",
@@ -9214,7 +9224,7 @@ const repertorioInicial = [
     "name": "Morada Santa",
     "artist": "Márcio Pacheco",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=177",
     "letra_url": "",
     "content": [
       "Basta que me toques e serei feliz<br>Basta que eu Te encontre e terei a paz<br>Sinto que me queres ao Teu lado sim<br>Para ser morada santa da Tua graça",
@@ -9226,7 +9236,7 @@ const repertorioInicial = [
     "name": "Marchando para o Senhor",
     "artist": "Cosme",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=178",
     "letra_url": "",
     "content": [
       "Olha só quem vem lá<br>Marchando para nos salvar<br>É o exército de Deus<br>E eu também quero marchar",
@@ -9237,8 +9247,8 @@ const repertorioInicial = [
     "id": "catanduvas-155",
     "name": "Mãe do novo homem",
     "artist": "",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=GTvc8uui2t8",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=179",
     "letra_url": "",
     "content": [
       "Singela doce pura, Maria de José<br>Mãe terna e escolhida, és Mãe leal da fé<br>Seu nome é Mari...a de Deus",
@@ -9250,8 +9260,8 @@ const repertorioInicial = [
     "id": "catanduvas-156",
     "name": "Mãe do Céu Morena",
     "artist": "",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=XuexYSnlQhM",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=180",
     "letra_url": "",
     "content": [
       "Mãe do Céu morena, Senhora da América latina<br>De olhar e caridade tão divina, de cor igual a cor de tantas raças<br>Virgem tão serena, Senhora destes povos tão sofridos<br>Patrona dos pequenos e oprimidos, derrama sobre nós as<br>tuas graças",
@@ -9267,8 +9277,8 @@ const repertorioInicial = [
     "id": "catanduvas-157",
     "name": "Me faz novo",
     "artist": "Cosme",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=RyZbwneyw3A",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=181",
     "letra_url": "",
     "content": [
       "Me faz novo, todo novo<br>Renovado em Jesus",
@@ -9281,7 +9291,7 @@ const repertorioInicial = [
     "name": "Nossa Senhora",
     "artist": "Roberto Carlos",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=182",
     "letra_url": "",
     "content": [
       "Cubra-me com seu manto de amor, guarda-me na paz de seu olhar<br>Cura-me as feridas e a dor.... me faz suportar....<br>Que as pedras do meu caminho... meus pés suportem a pisar...<br>Mesmo ferido de espinhos... me ajude a passar...<br>Se ficam magoas de mim... Mãe tira do meu coração...<br>E aqueles que eu fiz sofrer... Peço perdão...",
@@ -9295,7 +9305,7 @@ const repertorioInicial = [
     "name": "Nova criatura Sou",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=183",
     "letra_url": "",
     "content": [
       "Só o poder de Deus pode mudar teu ser<br>A prova que te dou. Ele mudou o meu<br>Não vês que sou feliz seguindo ao Senhor.",
@@ -9307,7 +9317,7 @@ const repertorioInicial = [
     "name": "Nova civilização",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=184",
     "letra_url": "",
     "content": [
       "Uma terra que não tem mais fronteiras<br>Mãos que unidas no mundo formarão.<br>Uma corrente mais forte que a guerra e que a morte<br>Nós sabemos, o caminho é o amor.<br>Uma pátria mais justa e mais fraterna, onde juntos construímos a unidade<br>E ninguém é desprezado porque todos são chamados.",
@@ -9320,8 +9330,8 @@ const repertorioInicial = [
     "id": "catanduvas-161",
     "name": "Ninguém Te ama como Eu",
     "artist": "Martín Valverde",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=2n0h6DUKcTU",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=185",
     "letra_url": "",
     "content": [
       "Tenho esperado este momento, tenho esperado que viestes a mim.<br>Tenho esperado que me fales<br>Tenho esperado que estivesses assim<br>Eu sei bem o que tens vivido, sei também que tens chorado.<br>Eu sei bem que tens sofrido, pois permaneço ao teu lado.",
@@ -9334,7 +9344,7 @@ const repertorioInicial = [
     "name": "O Homem de Nazaré",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=187",
     "letra_url": "",
     "content": [
       "Ei! Já chegou o ano 2000, tanto tempo faz que Ele morreu<br>O mundo se modificou, mas ninguém jamais o esqueceu<br>E eu sou ligado no que Ele falou, sou parado no que Ele deixou<br>O mundo só será feliz se a gente cultivar o amor<br>Ei, irmão, vamos seguir com fé<br>Tudo o que ensinou o Homem de Nazaré",
@@ -9346,8 +9356,8 @@ const repertorioInicial = [
     "id": "catanduvas-163",
     "name": "Obra Nova",
     "artist": "",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=-xPqIF_0NWs",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=188",
     "letra_url": "",
     "content": [
       "Tchurururu, tchurururu, a, a . ( 2x )",
@@ -9359,8 +9369,8 @@ const repertorioInicial = [
     "id": "catanduvas-164",
     "name": "O Senhor é Rei",
     "artist": "Alfredo",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=mt_-Xazaqqw",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=189",
     "letra_url": "",
     "content": [
       "Está no céu...",
@@ -9374,7 +9384,7 @@ const repertorioInicial = [
     "name": "O Importante é a Rosa",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=190",
     "letra_url": "",
     "content": [
       "Ei você eu vai sozinho pelas ruas da cidade,<br>Não repare a falsidade dos que vão.<br>Deixe tudo no caminho, vem que é outro o seu destino,<br>Há uma rosa e um menino em você.",
@@ -9387,7 +9397,7 @@ const repertorioInicial = [
     "name": "Ontem um menino",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=192",
     "letra_url": "",
     "content": [
       "Ontem um menino que brincava me falou<br>Que hoje é semente do amanhã<br>Para não ter medo, que este tempo vai passar<br>Não se desespere não, não pare se sonhar<br>Nunca se entregue nasça sempre com as manhãs<br>Deixe a luz do sol brilhar no céu do teu olhar",
@@ -9399,7 +9409,7 @@ const repertorioInicial = [
     "name": "Pão da Vida",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=194",
     "letra_url": "",
     "content": [
       "Eu sempre quis você assim,<br>Tão certo e tão mais perto em mim.<br>E neste gesto entendo quanto<br>Teus filhos buscam a ti Jesus.",
@@ -9412,7 +9422,7 @@ const repertorioInicial = [
     "name": "Posso lhe falar de Deus",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=200",
     "letra_url": "",
     "content": [
       "Posso lhe falar de Deus, se quiser<br>Mas meu canto irá dizer tudo que queres saber<br>Para o céu não se irá quem não cantar a canção<br>Que Deus criou com seu louvor. ( 2x )",
@@ -9424,7 +9434,7 @@ const repertorioInicial = [
     "name": "Feliz com Jesus",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=201",
     "letra_url": "",
     "content": [
       "Passe a ser mais feliz tendo o amor por Jesus<br>Vem viver, viver bem, vida igual assim não tem<br>Você vai ter o que ele prometeu<br>A vida eterna te dará<br>Meu amigo venha logo ter Jesus no coração<br>Ele prometeu e te dará a salvação",
@@ -9438,7 +9448,7 @@ const repertorioInicial = [
     "name": "Quero dizer yes",
     "artist": "Geraldo Freitas/Márcio Pacheco",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=203",
     "letra_url": "",
     "content": [
       "Porque eu quero dizer sim a Deus<br>Porque eu quero dizer yes<br>O que eu posso dizer se Ele mudou a minha vida<br>O que eu posso fazer se Ele me faz feliz<br>Nada se compara a Sua companhia<br>Que bom saber que nada pode me faltar",
@@ -9449,8 +9459,8 @@ const repertorioInicial = [
     "id": "catanduvas-176",
     "name": "Quem Não Te Louvará",
     "artist": "",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=P8CA9fKHR-g",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=204",
     "letra_url": "",
     "content": [
       "Quem não te louvará, ó senhor dos exércitos?<br>Quem não te louvará, ó senhor dos exércitos?",
@@ -9465,8 +9475,8 @@ const repertorioInicial = [
     "id": "catanduvas-177",
     "name": "Quero te dar a paz.",
     "artist": "",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=nOo0NZfn1hE",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=205",
     "letra_url": "",
     "content": [
       "Quero te dar a paz do meu Senhor com muito amor (2x)",
@@ -9485,7 +9495,7 @@ const repertorioInicial = [
     "name": "Quem é esta que avança",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=207",
     "letra_url": "",
     "content": [
       "Quem é Esta Que Avança Como Aurora<br>Quem é Esta que avança como Aurora.<br>Temível como exército em ordem de batalha.<br>Brilhante como o sol e como a lua.<br>Mostrando os caminhos aos filhos seus.",
@@ -9498,7 +9508,7 @@ const repertorioInicial = [
     "name": "Queima",
     "artist": "Tiago Pagliarini",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=208",
     "letra_url": "",
     "content": [
       "Ei lua, estrelas a fogueira vai queimar.<br>Pecado, solidão e no fogo renovação.",
@@ -9511,8 +9521,8 @@ const repertorioInicial = [
     "id": "catanduvas-180",
     "name": "Quero louvar-te",
     "artist": "",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=aUMF61kHy0I",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=209",
     "letra_url": "",
     "content": [
       "Quero louvar-te sempre mais e mais<br>Quero louvar-te sempre mais e mais",
@@ -9524,8 +9534,8 @@ const repertorioInicial = [
     "id": "catanduvas-181",
     "name": "Renova-me",
     "artist": "",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=7-GFKMDp8ts",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=210",
     "letra_url": "",
     "content": [
       "Renova-me, Senhor Jesus, já não quero ser igual<br>Renova-me, Senhor Jesus, põe em mim Teu coração",
@@ -9536,8 +9546,8 @@ const repertorioInicial = [
     "id": "catanduvas-182",
     "name": "Restauração",
     "artist": "",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=BZqhU494eV0",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=212",
     "letra_url": "",
     "content": [
       "Deus vê o coração. Sonda com a compaixão<br>E sabe o tamanho da tua dor.<br>Ele não pode por limites ao Seu amor, pois<br>Sabe até onde vai o pecador.<br>Lágrimas são suor de almas que lutam só.<br>Só Deus pode entender o que te causa a dor.",
@@ -9550,7 +9560,7 @@ const repertorioInicial = [
     "name": "Rock do pastor",
     "artist": "Pedro",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=213",
     "letra_url": "",
     "content": [
       "Ah! Meu Senhor, hoje eu sei você é meu Pastor<br>Ah! Meu Senhor, hoje eu sei você é meu Pastor<br>Batendo de porta em porta Procurando um caminho<br>Não encontrava paz, felicidade, percebi que estava sozinho<br>Prazeres desta vida já não me sustentavam<br>Só tristeza em minh'alma, pensamentos me atormentavam",
@@ -9563,7 +9573,7 @@ const repertorioInicial = [
     "name": "Rei Davi",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=215",
     "letra_url": "",
     "content": [
       "Quando o Espírito de Deus se move em mim<br>Eu rezo como o Rei Davi. ( 2x )",
@@ -9580,7 +9590,7 @@ const repertorioInicial = [
     "name": "Eu vi o senhor (Ricardo Sá)",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=216",
     "letra_url": "",
     "content": [
       "Se eu não tivesse visto aquele jovem dizer:Não uso mais drogas<br>Se eu não tivesse ouvido aquele homem dizendo:Eu creio em Deus!.<br>Se eu não tivesse ouvido aquela música, tão cheia da força de Deus,<br>Capaz de libertar, curar o povo, e levá-lo ao louvor!<br>Mas eu vi, vi o Senhor! Eu vi Jesus curando o seu povo!<br>Mas eu vi, vi o Senhor! Eu vi Jesus aqui!",
@@ -9594,7 +9604,7 @@ const repertorioInicial = [
     "name": "Santo é",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=218",
     "letra_url": "",
     "content": [
       "Santo, Santo é, Santo, Santo é,<br>Deus do Universo, ó Senhor Javé.<br>Santo, Santo é, Santo, Santo é,<br>Deus do Universo, ó Senhor Javé.",
@@ -9606,8 +9616,8 @@ const repertorioInicial = [
     "id": "catanduvas-189",
     "name": "Cristo tem poder",
     "artist": "Autoria: DR - Arranjo Banda Dominus",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=fnPtCOO6hJ0",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=219",
     "letra_url": "",
     "content": [
       "Cristo tem poder, Cristo tem poder, Cristo tem poder,<br>Aleluia tem poder.<br>Cristo tem poder, Cristo tem poder, Jesus Cristo é poderoso, Jesus<br>Cristo tem poder.<br>Na Bíblia está escrito lá no Novo Testamento que em Caná da Galiléia<br>Jesus foi a um casamento, transformando água em vinho e dando ao povo",
@@ -9622,8 +9632,8 @@ const repertorioInicial = [
     "id": "catanduvas-191",
     "name": "Sabes, Senhor",
     "artist": "",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=Qbkjk8kMjFA",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=222",
     "letra_url": "",
     "content": [
       "Sabes, Se......nhor, o que temos é tão pouco pra dar<br>Mas este pouco, nós queremos com os irmãos compartilhar.",
@@ -9637,7 +9647,7 @@ const repertorioInicial = [
     "name": "Seu amor é D+",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=224",
     "letra_url": "",
     "content": [
       "Sei que seu coração dói<br>Sei que o mundo lhe destrói<br>Não, não se entregue assim, irmão<br>Vale a pena viver, nova vida viver<br>Vem, deixe tudo para trás<br>Sim, nova vida você vai ganhar",
@@ -9650,7 +9660,7 @@ const repertorioInicial = [
     "name": "Seu nome é Jesus Cristo e passa fome",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=225",
     "letra_url": "",
     "content": [
       "Seu nome é Jesus Cristo e passa fome, e grita pela boca dos famintos<br>E a gente quando vê passa adiante, as vezes pra chegar depressa a igreja<br>Seu nome é Jesus cristo e está sem casa, e dorme pelas beiras das calçadas<br>E a gente quando vê aperta o passo e diz que ele dormiu embriagado.<br>Entre nós estás e não o conhecemos<br>Entre nós estás. E nós o desprezamos",
@@ -9664,7 +9674,7 @@ const repertorioInicial = [
     "name": "Te amarei",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=226",
     "letra_url": "",
     "content": [
       "Me chamaste para caminhar na vida contigo<br>Decidi para sempre seguir-te não voltar atrás<br>Me puseste uma brasa no peito e uma flecha na alma<br>É difícil agora viver sem lembrar-me de ti.",
@@ -9677,8 +9687,8 @@ const repertorioInicial = [
     "id": "catanduvas-195",
     "name": "Tomado pela mão",
     "artist": "",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=XcsVKN2LDNQ",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=227",
     "letra_url": "",
     "content": [
       "Tomado pela mão com Jesus eu vou,<br>Sigo-o como ovelha que encontrou pastor<br>Tomado pela mão com Jesus eu vou aonde Ele for.",
@@ -9691,7 +9701,7 @@ const repertorioInicial = [
     "name": "Teu nome é lindo (Eugênio Jorge)",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=230",
     "letra_url": "",
     "content": [
       "Jesus, Teu nome é lindo<br>É maravilhoso, é mais que demais<br>Jesus, eu quero Te amar<br>Com todas as forças do meu coração",
@@ -9709,7 +9719,7 @@ const repertorioInicial = [
     "name": "Uma estrela",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=231",
     "letra_url": "",
     "content": [
       "Deixa deste cansaço esqueça tudo que te faz triste<br>O amor existe está tão perto, estende a mão<br>Ao teu irmão de um sorriso para a vida<br>Jesus te chama e ilumina o teu caminho, perdoa tudo, te fortalece<br>Pede somente que você abra o coração",
@@ -9721,8 +9731,8 @@ const repertorioInicial = [
     "id": "catanduvas-199",
     "name": "Um novo caminho",
     "artist": "",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=yX8p87bcfrs",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=232",
     "letra_url": "",
     "content": [
       "Hoje o mundo oferece caminhos demais, você chora, você ri<br>Nem sempre és feliz.",
@@ -9738,7 +9748,7 @@ const repertorioInicial = [
     "name": "Utopia",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=234",
     "letra_url": "",
     "content": [
       "Das muitas coisas do meu tempo de criança, guardo vivo na<br>lembrança o aconchego do meu lar. No fim da tarde quando tudo<br>se aquietava a família se ajuntava lá no alpendre a conversar.<br>Meus pais não tinham nem escola e nem dinheiro todo dia o ano<br>inteiro trabalhavam sem parar, faltava tudo mas a gente nem<br>ligava o importante não faltava, seu sorriso e seu olhar... Ô, ô, ô, ô , ô, ô, ô, ô, ô, ô, ô, ô,",
@@ -9751,8 +9761,8 @@ const repertorioInicial = [
     "id": "catanduvas-201",
     "name": "Venho Senhor",
     "artist": "",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=k8Smqd8dC-4",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=235",
     "letra_url": "",
     "content": [
       "Venho Senhor te receber agora<br>Teu santo corpo, Senhor me enche do teu amor.<br>Venho Senhor te receber agora<br>Teu santo sangue, Senhor<br>transborda meu coração Senhor.",
@@ -9765,7 +9775,7 @@ const repertorioInicial = [
     "name": "Vamos cantar",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=236",
     "letra_url": "",
     "content": [
       "Vamos cantar, cantar na paz do meu Senhor Jesus.<br>Deixar que o amor de Deus se torne nossa vida a Luz.",
@@ -9778,7 +9788,7 @@ const repertorioInicial = [
     "name": "Vamos todos amar",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=237",
     "letra_url": "",
     "content": [
       "Vamos todos amar e ao Senhor louvar<br>E esta mensagem levar<br>Ouça bem meu irmão o que eu vou lhe dizer<br>O Senhor quer amar através de você.",
@@ -9789,8 +9799,8 @@ const repertorioInicial = [
     "id": "catanduvas-204",
     "name": "Vamos celebrar com júbilo",
     "artist": "",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=3b5JWiNeQK8",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=238",
     "letra_url": "",
     "content": [
       "Vamos celebrar com júbilo, a festa do Rei Jesus<br>Os homens dão glória, as mulheres aleluia, vamos celebrar ao Rei",
@@ -9802,8 +9812,8 @@ const repertorioInicial = [
     "id": "catanduvas-205",
     "name": "Vem amigo vem",
     "artist": "",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=otKNLR5P4PA",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=239",
     "letra_url": "",
     "content": [
       "Vem amigo vem, vem para entregar<br>Este coração que Deus te deu para amar, só para amar.( 2x ).",
@@ -9815,7 +9825,7 @@ const repertorioInicial = [
     "name": "Senhor, põe teus anjos aqui",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=241",
     "letra_url": "",
     "content": [
       "Senhor, põe teus anjos aqui. Senhor, põe teus anjos aqui<br>Com a espada desembanhada. Senhor, põe teus anjos aqui.",
@@ -9831,7 +9841,7 @@ const repertorioInicial = [
     "name": "Descoberta",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=242",
     "letra_url": "",
     "content": [
       "Hoje eu descobri uma nova vida<br>Um novo caminho, que quero seguir<br>Hoje eu descobri uma luz, uma nova glória<br>É o meu Jesus<br>É o meu Jesus<br>É o meu Jesus",
@@ -9843,7 +9853,7 @@ const repertorioInicial = [
     "name": "O meu Senhor tem muitos filhos",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=243",
     "letra_url": "",
     "content": [
       "O Senhor tem muitos filhos, muitos filhos Ele têm,<br>eu sou um deles você também, louvemos ao Senhor.",
@@ -9862,7 +9872,7 @@ const repertorioInicial = [
     "name": "Ida",
     "artist": "Pe. Kiko",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=244",
     "letra_url": "",
     "content": [
       "Quem é que vai? Eu vou, eu vou. Quem é que vai?<br>Quem é que vai nesta barca de Jesus, quem é que vai?<br>Tem muita gente esperando por você.<br>A caminhar esperando por você.<br>Todos cantando esperando por você.<br>Juntos com Jesus esperando por você.",
@@ -9875,7 +9885,7 @@ const repertorioInicial = [
     "name": "Vitória",
     "artist": "David Julien",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=247",
     "letra_url": "",
     "content": [
       "Vitória, tu reinarás! Ó cruz tu nos salvarás!<br>Vitória, tu reinarás! Ó cruz tu nos salvarás!",
@@ -9889,7 +9899,7 @@ const repertorioInicial = [
     "name": "O Vira de Jesus",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=248",
     "letra_url": "",
     "content": [
       "E os homens porque vieram ? Viemos louvar ao Senhor!<br>E os homens porque vieram ? Viemos louvar ao Senhor!<br>Aleluia, aleluia, glória e louvor ao Senhor!<br>Aleluia, aleluia, glória e louvor ao Senhor!",
@@ -9906,8 +9916,8 @@ const repertorioInicial = [
     "id": "catanduvas-214",
     "name": "Te louvo em verdade",
     "artist": "Martin Valverde",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=339NF6Nd87Q",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=250",
     "letra_url": "",
     "content": [
       "Mesmo na tempestade, mesmo que se agite o mar<br>Te louvo, te louvo em verda...de<br>Mesmo longe dos meus, mesmo na solidão<br>Te louvo, te louvo em verda...de",
@@ -9919,8 +9929,8 @@ const repertorioInicial = [
     "id": "catanduvas-215",
     "name": "Eu não quero só dizer amém",
     "artist": "Nelsinho Corrêa",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=AvT4RqHYwgM",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=251",
     "letra_url": "",
     "content": [
       "Eu não quero só dizer amém<br>Preciso mostrar com a vida que eu creio<br>Eu não quero só dizer muito obrigado<br>Minha vida vai ser um grande louvor",
@@ -9934,7 +9944,7 @@ const repertorioInicial = [
     "name": "Drogas Nunca Mais",
     "artist": "Dunga",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=252",
     "letra_url": "",
     "content": [
       "Existe uma saída para acabar com o seu vício<br>Existe solução e você pode acreditar<br>Existe uma injeção que não machuca o seu corpo<br>Mas quando te penetra pode te fazer chorar",
@@ -9946,8 +9956,8 @@ const repertorioInicial = [
     "id": "catanduvas-217",
     "name": "Eu e minha casa serviremos ao Senhor",
     "artist": "",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=4HsHBrWQYWg",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=253",
     "letra_url": "",
     "content": [
       "Eu e minha casa serviremos ao Senhor, Eu e minha casa serviremos ao Senhor<br>Deus não quer nos condenar quer de nós uma decisão<br>Para o nosso bem: pra nos salvar pergunta hoje então:<br>A quem você quer servir? A quem você quer servir?<br>A quem você quer servir? A quem você quer servir?",
@@ -9961,7 +9971,7 @@ const repertorioInicial = [
     "name": "Quando Contemplo (Eu Preciso de Você)",
     "artist": "Rozeli Duque",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=254",
     "letra_url": "",
     "content": [
       "Quando contemplo a sua face sua paz envolve o meu ser<br>E eu só sei dizer que te quero mais que tudo nesta vida<br>Mais que o ar que eu respiro eu preciso de Você",
@@ -9974,7 +9984,7 @@ const repertorioInicial = [
     "name": "Olhos Firmes",
     "artist": "Betinho",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=257",
     "letra_url": "",
     "content": [
       "Olhos Firmes em Deus, Olhos firmes em Deus, para não desanimar<br>Olhos Firmes em Deus, Olhos firmes em Deus, sim agora vou amar<br>Não desanimar ao peso da cruz, olhe para o teu Jesus<br>Não desanimar ao ser deixado, Deus está do teu lado",
@@ -9986,8 +9996,8 @@ const repertorioInicial = [
     "id": "catanduvas-222",
     "name": "És Água Viva",
     "artist": "",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=eog-GRrsHqo",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=258",
     "letra_url": "",
     "content": [
       "Eu te peço desta água que tu tens, é água viva<br>meu Senhor tenho sede e tenho fome de amor<br>E acredito nesta fonte de onde vens.<br>Vens de Deus, estás em Deus, também és Deus e Deus contigo<br>faz um só. Eu porém que vim da terra e volto ao<br>pó quero viver eternamente ao lado teu.",
@@ -9999,8 +10009,8 @@ const repertorioInicial = [
     "id": "catanduvas-223",
     "name": "Minha Vida tem Sentido",
     "artist": "Pe. Zezinho",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=6BHVzxeycsQ",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=259",
     "letra_url": "",
     "content": [
       "Minha Vida tem sentido, cada vez que eu venho aqui<br>E te faço meu pedido, de não me esquecer de ti",
@@ -10014,7 +10024,7 @@ const repertorioInicial = [
     "name": "Caminhando eu vou",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=260",
     "letra_url": "",
     "content": [
       "Caminhando eu vou para Canaã<br>Caminhando eu vou para Canaã<br>Caminhando eu vou para Canaã<br>Oi Glória a Deus, caminhando eu vou para Canaã",
@@ -10030,8 +10040,8 @@ const repertorioInicial = [
     "id": "catanduvas-226",
     "name": "Espírito Santo",
     "artist": "",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=gQ50grww7LQ",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=262",
     "letra_url": "",
     "content": [
       "Espírito, Espírito, Espírito Santo de Deus<br>Espírito, Espírito, Espírito Santo de Deus<br>Vem controlar todo o meu ser<br>Vem dirigir o meu viver<br>O meu pensar, o meu falar<br>O meu sentir, o meu agir",
@@ -10043,7 +10053,7 @@ const repertorioInicial = [
     "name": "Nosso General",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=263",
     "letra_url": "",
     "content": [
       "Pelo Senhor, marchamos, sim, seu exército poderoso é",
@@ -10064,7 +10074,7 @@ const repertorioInicial = [
     "name": "Deus Habita",
     "artist": "Agnus dei",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=264",
     "letra_url": "",
     "content": [
       "Deus habita no meu coração",
@@ -10080,8 +10090,8 @@ const repertorioInicial = [
     "id": "catanduvas-229",
     "name": "Glória",
     "artist": "Martin Valverde",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=Q1MM9T3eMjQ",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=265",
     "letra_url": "",
     "content": [
       "Glória, Gloria<br>A Jesus o Senhor, ao Cordeiro de deus",
@@ -10095,7 +10105,7 @@ const repertorioInicial = [
     "name": "Quero Transformar Numa Canção",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=267",
     "letra_url": "",
     "content": [
       "Quero transformar numa canção<br>As juras de amor por ti meu Deus",
@@ -10107,8 +10117,8 @@ const repertorioInicial = [
     "id": "catanduvas-232",
     "name": "A Vossa Palavra, Senhor",
     "artist": "",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=qi5c3S0wpRg",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=269",
     "letra_url": "",
     "content": [
       "A vossa palavra Senhor, é sinal de interesse por nós (2x)",
@@ -10124,8 +10134,8 @@ const repertorioInicial = [
     "id": "catanduvas-233",
     "name": "É Prova de amor",
     "artist": "",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=LDXzvhteCM8",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=271",
     "letra_url": "",
     "content": [
       "É prova de amor junto à mesa partilhar",
@@ -10145,7 +10155,7 @@ const repertorioInicial = [
     "name": "Trindade Santa",
     "artist": "Dalvimar Gallo (CD Jean- “Teu Amor”)",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=272",
     "letra_url": "",
     "content": [
       "Te adoro Pai do céu",
@@ -10166,7 +10176,7 @@ const repertorioInicial = [
     "name": "Teu amor",
     "artist": "Jean",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=273",
     "letra_url": "",
     "content": [
       "Sou dependente desse amor<br>Que é sustento para o meu caminhar<br>Que reanima as minhas forças<br>Me faz sentir alegria em viver",
@@ -10179,8 +10189,8 @@ const repertorioInicial = [
     "id": "catanduvas-236",
     "name": "Fonte de Água Viva",
     "artist": "",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=nXRL1J8sCUA",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=274",
     "letra_url": "",
     "content": [
       "Água cristalina que jorra do peito<br>Aberto de Jesus lá na Cruz<br>É uma água viva que cura e que liberta<br>Cuja a fonte é o próprio Jesus",
@@ -10192,7 +10202,7 @@ const repertorioInicial = [
     "name": "Nascer de Novo",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=275",
     "letra_url": "",
     "content": [
       "Em verdade, em verdade te digo<br>Quem não nascer de novo<br>Não poderá ver o reino de Deus (2x)",
@@ -10206,7 +10216,7 @@ const repertorioInicial = [
     "name": "A Montanha",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=276",
     "letra_url": "",
     "content": [
       "Eu vou seguir uma luz lá no alto, eu vou ouvir uma voz que me chama<br>Eu vou subir a montanha e ficar bem mais perto de Deus e rezar<br>Eu vou gritar para o mundo me ouvir e acompanhar toda a minha escalada<br>E ajudar a mostrar como é o meu grito de amor e de fé<br>Eu vou pedir que as estrelas não parem de brilhar<br>E as crianças não deixem de sorrir, e que os homens jamais se esqueçam de agradecer",
@@ -10220,7 +10230,7 @@ const repertorioInicial = [
     "name": "Amor de Pai",
     "artist": "Letra / Música : Flavinho",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=277",
     "letra_url": "",
     "content": [
       "Pai eu estava longe de Ti,<br>mas Tu estavas perto de mim eu sei.<br>Não me abandonas,<br>me acolhes num olhar,<br>desejas me abraçar,<br>e com Teu amor, Teu amor de Pai",
@@ -10234,7 +10244,7 @@ const repertorioInicial = [
     "name": "Grande é o Senhor",
     "artist": "Autoria: Dalvimar Gallo / Marcos Pavan",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=278",
     "letra_url": "",
     "content": [
       "Grande é o meu Senhor, como é grande o Senhor meu Deus<br>Justo é o seu amor, é tão grande o amor de Deus, meu criador.<br>Grande é o meu Senhor, como é grande o Senhor meu Deus<br>Justo é o seu amor, é tão grande o amor de Deus, meu criador.<br>Sempre foi assim sei que nada vai mudar, a força desse amor sobre nós.<br>Forte como o sol, singelo como flor é o amor de Deus o Senhor.",
@@ -10248,7 +10258,7 @@ const repertorioInicial = [
     "name": "Mais uma vez",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=279",
     "letra_url": "",
     "content": [
       "Aqui estou Jesus para pedir-te mais uma vez<br>Olha pra mim, vê o meu coração<br>Toca com tua mão, muda minha vida<br>Pois infiel eu fui, não aceitei Tua cruz, ,meu Jesus<br>Quero a Ti retornar, e só contigo ficar para sempre",
@@ -10260,7 +10270,7 @@ const repertorioInicial = [
     "name": "Um grão de Areia",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=280",
     "letra_url": "",
     "content": [
       "Quem disse que um grão de areia não é uma parte desta construção<br>É só uma pequenina parte mais juntando as partes chego a conclusão",
@@ -10275,8 +10285,8 @@ const repertorioInicial = [
     "id": "catanduvas-243",
     "name": "Mãezinha do Céu",
     "artist": "",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=0ECCbMivFos",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=281",
     "letra_url": "",
     "content": [
       "Mãezinha do céu, eu não sei rezar<br>Eu só sei dizer, que eu quero te amar<br>Azul é teu manto, branco é teu véu<br>Mãezinha eu quero te ver lá no céu<br>Mãezinha eu quero te ver lá no céu",
@@ -10288,8 +10298,8 @@ const repertorioInicial = [
     "id": "catanduvas-244",
     "name": "Eu preciso de você",
     "artist": "",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=1bqyHqBeH0M",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=282",
     "letra_url": "",
     "content": [
       "Eu preciso de você, você precisa de mim<br>Nós precisamos de Cristo até o fim",
@@ -10304,7 +10314,7 @@ const repertorioInicial = [
     "name": "Tudo Novo",
     "artist": "Letra e Música: Thesco ( Ministério Átrios )",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=283",
     "letra_url": "",
     "content": [
       "Novo ,tudo novo, renovado,<br>o Espírito de Deus me renovou.<br>Tudo novo, renovado",
@@ -10318,7 +10328,7 @@ const repertorioInicial = [
     "name": "Um Deus Apaixonado",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=284",
     "letra_url": "",
     "content": [
       "Desperta povo meu, para o louvor e a adoração<br>Desperta povo meu, pra bendizer, aquele que é Santo<br>Desperta povo meu, para o louvor e a adoração<br>Desperta povo meu, pra bendizer, aquele que é Santo",
@@ -10332,7 +10342,7 @@ const repertorioInicial = [
     "name": "Deus é Família",
     "artist": "Pe. Marcelo",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=286",
     "letra_url": "",
     "content": [
       "Erguei as mãos pedindo a Deus<br>A proteção, a união pela família<br>Erguei as mãos pedindo a Deus<br>A proteção, a união pela família<br>Não há gesto mais bonito do que este<br>Quando o filho pede a bênção aos seus pais",
@@ -10346,7 +10356,7 @@ const repertorioInicial = [
     "name": "Pare de Pecar",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=287",
     "letra_url": "",
     "content": [
       "Pó pará. Vamos todos pará<br>Pode pará, pode pará, de pecar<br>Pó pará. Vamos todos pará<br>Pode pará, pode pará de pecá<br>Meu irmão aceite a provação<br>Que é submetida a sua fé",
@@ -10363,7 +10373,7 @@ const repertorioInicial = [
     "name": "Pai",
     "artist": "Dunga",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=288",
     "letra_url": "",
     "content": [
       "Sem querer ouvir suas palavras<br>Pensando como pudesse ser<br>Se ao invés de você<br>Outro pai eu pudesse ter<br>Sem tentar entender<br>Julgava eu apenas ser",
@@ -10378,7 +10388,7 @@ const repertorioInicial = [
     "name": "Desculpa Mãe",
     "artist": "Pe. Zezinho",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=289",
     "letra_url": "",
     "content": [
       "Desculpa-me depois de tanto tempo<br>Por que te machuquei aquela vez<br>Desculpa-me por tantos contratempos<br>Que a minha rebeldia te causou",
@@ -10394,7 +10404,7 @@ const repertorioInicial = [
     "name": "Guardião da minha vida",
     "artist": "Letra e música: Jean / Cristiano",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=291",
     "letra_url": "",
     "content": [
       "Por amor Deus me enviou alguém<br>Para sempre ao meu lado ficar<br>Para olhar por mim para me cuidar<br>E assim eu sou feliz sei não estou só",
@@ -10408,7 +10418,7 @@ const repertorioInicial = [
     "name": "Eu não sou ninguém",
     "artist": "Cosme",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=292",
     "letra_url": "",
     "content": [
       "Eu não sou ninguém<br>Sem tua presença<br>Eu não sou ninguém sem teu amor<br>Eu não sou ninguém sem tua graça<br>Eu não sou ninguém,<br>Eu não sou ninguém",
@@ -10420,7 +10430,7 @@ const repertorioInicial = [
     "name": "Os 10 Soldados",
     "artist": "Cosme · Álbum: Cante e Dance",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=294",
     "letra_url": "",
     "content": [
       "Cristo escolheu para si<br>Dez soldados pra a batalha<br>Cristo escolheu pra si<br>Dez soldados pra a batalha",
@@ -10434,7 +10444,7 @@ const repertorioInicial = [
     "name": "Acorda pra vida",
     "artist": "Dunga",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=295",
     "letra_url": "",
     "content": [
       "Se você pensar um pouco, vai chegar a conclusão<br>Que a história de sua vida é marcada pelo amor<br>Basta Olhar ao seu redor e ver que muitos torcem por você<br>Não sabem mais o que fazem pra não mais te ver sofrer<br>Imaginamos situações, criamos tantas fantasias que depois<br>Fica difícil conviver com as pessoas que nos amam e nos faz crescer",
@@ -10446,8 +10456,8 @@ const repertorioInicial = [
     "id": "catanduvas-256",
     "name": "Estou Aqui",
     "artist": "Dalvimar Gallo / Marcelo Duarte",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=uR32nEfW8Dg",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=296",
     "letra_url": "",
     "content": [
       "Estou aqui pra ser amado e te amar<br>E te olhar nos olhos e deixar me apaixonar<br>Diante de ti pra me render ao teu amor<br>E confessar minhas fraquezas: sou pecador<br>Também estou aqui pra pedir perdão<br>Pelas almas que ainda não buscam teu coração",
@@ -10459,7 +10469,7 @@ const repertorioInicial = [
     "name": "Estou Falando de vida",
     "artist": "Cosme",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=297",
     "letra_url": "",
     "content": [
       "Estou falando de vida, de vida nova em Jesus<br>Estou falando de vida, de vida nova em Jesus",
@@ -10476,7 +10486,7 @@ const repertorioInicial = [
     "name": "Olhar Apaixonado",
     "artist": "Cosme",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=298",
     "letra_url": "",
     "content": [
       "Olhar apaixonado, não me deixa duvidar",
@@ -10489,7 +10499,7 @@ const repertorioInicial = [
     "name": "A busca",
     "artist": "Felipe D’avila",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=299",
     "letra_url": "",
     "content": [
       "Custei pra Te encontrar<br>Agora eu quero estar<br>Sempre junto a Ti",
@@ -10503,7 +10513,7 @@ const repertorioInicial = [
     "name": "Somos irmãos",
     "artist": "Marcos pavan",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=300",
     "letra_url": "",
     "content": [
       "Ei, você! Venha me dizer se não somos filhos do mesmo Deus!<br>Ninguém vai poder tirar de nós a grande alegria de viver na paz",
@@ -10517,7 +10527,7 @@ const repertorioInicial = [
     "name": "Jardim fechado",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=301",
     "letra_url": "",
     "content": [
       "Senhor estou aqui para te adorar<br>Em tua presença desejo estar<br>Eu sei que nada sou, mas vim me humilhar<br>Preciso de ti, vem me restaurar<br>Eu quero ser como um jardim fechado<br>Regado e cuidado pelo teu espírito",
@@ -10530,7 +10540,7 @@ const repertorioInicial = [
     "name": "Mãe da fé",
     "artist": "Dalvimar Gallo",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=302",
     "letra_url": "",
     "content": [
       "Não há no mundo ninguém que não precise de uma Mãe<br>Até o Filho de Deus teve os carinhos de uma Mãe<br>Mãe que quando fala nos traz tanta paz com sua voz<br>Mãe que só sabe amar senhora que trouxe o céu a nós nossa Mãe",
@@ -10544,7 +10554,7 @@ const repertorioInicial = [
     "name": "Mais que amigos",
     "artist": "Dalvimar Gallo",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=303",
     "letra_url": "",
     "content": [
       "Não é preciso mais adormecer pra sonhar com um anjo descendo do céu<br>Basta você perceber que sou mais que um amigo fiel<br>Sou aquele que traz a alegria de Deus e a entrega direto ao seu coração<br>E com você vou sorrir e chorar. Lado a lado vamos caminhar<br>Quando de ajuda você precisar dou minha vida para lhe resgatar<br>Esse é o desejo de Deus de hoje em diante o seu anjo sou eu!",
@@ -10557,8 +10567,8 @@ const repertorioInicial = [
     "id": "catanduvas-264",
     "name": "Ponto de partida",
     "artist": "",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=5LKo6v8Mm90",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=304",
     "letra_url": "",
     "content": [
       "Pra quê tanta pressa de chegar a nenhum lugar se não se tem<br>Convicção pra acreditar que quem espera vê além<br>Pra quê tanto medo de perder a gente só perde o que não tem<br>O que é eterno vem de Deus e o que vem de Deus ninguém detém",
@@ -10573,7 +10583,7 @@ const repertorioInicial = [
     "name": "Eu louvo a Ti",
     "artist": "Muysés Mauricio · (Moita)",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=305",
     "letra_url": "",
     "content": [
       "Tenho tantos motivos pra louvar<br>Mesmo que triste eu possa estar<br>Deus é maior que tudo isso",
@@ -10588,7 +10598,7 @@ const repertorioInicial = [
     "name": "Tudo podes",
     "artist": "Walmir Alencar",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=306",
     "letra_url": "",
     "content": [
       "Sei que tudo podes, meu Deus<br>Nada pra ti é impossível<br>Sei que tudo podes, meu Deus<br>Nada pra ti é impossível",
@@ -10601,8 +10611,8 @@ const repertorioInicial = [
     "id": "catanduvas-267",
     "name": "Olha pra mim",
     "artist": "Maria do Rosário",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=ZVPYAPuE3wg",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=307",
     "letra_url": "",
     "content": [
       "O teu manto vim tocar, tua benção vim buscar<br>Eu te peço, Deus de amor, olha pra mim<br>Minha vida vim te dar, os meus sonhos te entregar<br>E eu te peço, meu Jesus, olha pra mim",
@@ -10617,7 +10627,7 @@ const repertorioInicial = [
     "name": "Vinde, Espírito Santo",
     "artist": "Autoria: Walmir Alencar",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=308",
     "letra_url": "",
     "content": [
       "Vinde ó Espírito Santo, enchei os corações dos vossos fiéis.<br>Vinde ó Espírito Santo, enchei os corações dos voss....os fiéis.",
@@ -10632,7 +10642,7 @@ const repertorioInicial = [
     "name": "Permite",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=309",
     "letra_url": "",
     "content": [
       "Permite que eu te toque apenas uma vez, permite que eu te fale apenas um instante<br>Permite que eu me atire em teus braços, e deixa Que eu te entregue o meu cansaço",
@@ -10649,7 +10659,7 @@ const repertorioInicial = [
     "name": "Vivo ofertório de Maria",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=310",
     "letra_url": "",
     "content": [
       "Vivo ofertório de Maria<br>Dando aquele sim, sempre até o fim<br>Firme e fiel por toda a vida",
@@ -10663,7 +10673,7 @@ const repertorioInicial = [
     "name": "A melhor Religião",
     "artist": "Pe. Antônio Maria",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=311",
     "letra_url": "",
     "content": [
       "O Amor é bom, e do mal não se recente<br>E até nas aflições é paciente<br>É o bem maior que o Senhor nos oferece<br>Só quem ama de verdade à Deus conhece<br>O amor Jamais se acaba<br>Não se cansa do perdão",
@@ -10676,7 +10686,7 @@ const repertorioInicial = [
     "name": "Igual a Jesus Cristo não há",
     "artist": "Cassiane",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=312",
     "letra_url": "",
     "content": [
       "Saia deste grande abismo, deste mar de solidão<br>Deus não te fez pra isso, pra viver na escravidão Olhe para o céu<br>Ninguém foi capaz de suportar a cruz como o meu Jesus<br>Derramou se sangue puro, e por isso eu asseguro<br>Se você crer ouça o que eu vou lhe dizer<br>Ele vai abrir a porta pra você, igual a Jesus Cristo não há",
@@ -10690,7 +10700,7 @@ const repertorioInicial = [
     "name": "Medley de Louvor / Walmir Alencar",
     "artist": "Autoria: Jorge Mongó / Walmir Alencar",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=313",
     "letra_url": "",
     "content": [
       "Eu te louvarei Senhor, de todo coração, com toda a minha alma.<br>Eu te louvarei Senhor, Teu santo nome para sempre bendirei.",
@@ -10708,7 +10718,7 @@ const repertorioInicial = [
     "name": "Tua Família",
     "artist": "Dalvimar Gallo",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=314",
     "letra_url": "",
     "content": [
       "Percebe e entende que os melhores amigos<br>São aqueles que estão em casa esperando por ti<br>Acredita, nos momentos mais difíceis da vida<br>Eles sempre estarão por perto pois só sabem te amar<br>E se por acaso a dor chegar ao teu lado vão estar<br>Pra te acolher e te amparar pois não há nada como um lar",
@@ -10724,7 +10734,7 @@ const repertorioInicial = [
     "name": "Feridas rasgadas",
     "artist": "Dalvimar gallo",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=317",
     "letra_url": "",
     "content": [
       "Cada vez que você vem a mim<br>E me pede pra curar suas dores<br>Ao contrário do que possa imaginar<br>Que ao meu toque as suas chagas vão fechar...",
@@ -10738,7 +10748,7 @@ const repertorioInicial = [
     "name": "Amigo",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=318",
     "letra_url": "",
     "content": [
       "Amigo...<br>É o maestro de uma orquestra, do enxame a abelha mestra<br>Do Cantor a inspiração<br>Amigo...<br>É o sol depois da chuva, do operário a mão, a luva<br>É a veia principal do coração",
@@ -10751,7 +10761,7 @@ const repertorioInicial = [
     "name": "Ouvir o Livro",
     "artist": "Cantores de Deus",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=320",
     "letra_url": "",
     "content": [
       "Quero ser teu filho, contemplar teu brilho<br>Caminhar no trilho dos teus pensamentos",
@@ -10764,7 +10774,7 @@ const repertorioInicial = [
     "name": "Te encontrei",
     "artist": "Autoria: Dunga",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=321",
     "letra_url": "",
     "content": [
       "Em meio a tantos momentos, vivendo talvez muitas situações,<br>É como eu te encontro e posso ver no teu olhar,<br>A vontade de ser, aquilo que Deus te imaginou (Introdução...)<br>E quando você aqui entrou, algo em ti se acendeu,<br>Parece que aquela vontade de ser feliz enfim bateu,<br>Começa agora a luta pra esquecer o que ficou pra traz",
@@ -10778,7 +10788,7 @@ const repertorioInicial = [
     "name": "Maior motivo",
     "artist": "Autoria: Walmir Alencar",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=322",
     "letra_url": "",
     "content": [
       "A vida oferece tanta coisa e sei que é tão fácil a gente se apegar<br>Mas tudo tem um começo e um fim, tudo passa, tudo passará.<br>Custei a entender o que dizia: que vale ao homem<br>Ganhar o mundo inteiro e vir a perder a vida eterna?",
@@ -10792,7 +10802,7 @@ const repertorioInicial = [
     "name": "Eternamente",
     "artist": "Autoria: Dida",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=323",
     "letra_url": "",
     "content": [
       "Vou te contemplar no teu santuário para te dizer como é bom sentir<br>O teu amor, Senhor, o teu amor, Senhor<br>Vou te adorar em espírito e em verdade com o meu viver, vou testemunhar<br>O teu amor, Senhor, o teu amor, Senhor",
@@ -10806,7 +10816,7 @@ const repertorioInicial = [
     "name": "Campo da Vida",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=324",
     "letra_url": "",
     "content": [
       "É no campo da vida, que se esconde um tesouro<br>Vale mais que o ouro, mais que a prata que brilha<br>É presente de Deus, é o céu já aqui<br>O amor mora ali, e se chama família",
@@ -10819,8 +10829,8 @@ const repertorioInicial = [
     "id": "catanduvas-282",
     "name": "Jesus é o Senhor!",
     "artist": "Autoria: Walmir Alencar",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=Fw04g6ibhuY",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=326",
     "letra_url": "",
     "content": [
       "Exaltamos aquele que um dia virá,<br>Como um veloz relâmpago no céu surgirá<br>Nada pode escapar ao resplendor de sua luz,<br>Toda autoridade está no nome Jesus.<br>Todo joelho se dobrará diante daquele que vai reinar.<br>E toda língua confessará que Jesus Cristo é o Senhor.",
@@ -10833,7 +10843,7 @@ const repertorioInicial = [
     "name": "Tente outra vez",
     "artist": "Raul Seixas",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=327",
     "letra_url": "",
     "content": [
       "Veja .....Não diga que a canção está perdida<br>....Tenha em fé em Deus, tenha fé na vida<br>Tente ou...tra vez",
@@ -10847,7 +10857,7 @@ const repertorioInicial = [
     "name": "Coragem",
     "artist": "Walmir Alencar · CD Iguais · Cantores de Deus",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=328",
     "letra_url": "",
     "content": [
       "Sempre ouviu dizer, de um Deus longe no céu<br>Distante de sua vida o imaginou<br>Quando de repente veio a entender<br>Ele a todo tempo estava ali",
@@ -10861,7 +10871,7 @@ const repertorioInicial = [
     "name": "Benção sobre benção",
     "artist": "Autoria: Marcos Witt",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=329",
     "letra_url": "",
     "content": [
       "Benção sobre benção, é benção sobre benção<br>vivendo cada dia no Senhor...(bis)",
@@ -10873,7 +10883,7 @@ const repertorioInicial = [
     "name": "Cântico de Maria",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=331",
     "letra_url": "",
     "content": [
       "Manifestou o poder do seu braço.<br>Desconcertou os corações assoberbados.<br>Derrubou do trono os poderosos.<br>Exaltou os humildes.",
@@ -10886,7 +10896,7 @@ const repertorioInicial = [
     "name": "O nome de Jesus é doce / Dê um sorriso",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=332",
     "letra_url": "",
     "content": [
       "O nome de Jesus é doce, traz gozo, paz e alegria. Cantando essa melodia:<br>Jesus, Jesus, Jesus.<br>Subindo, subindo, subindo para o céu eu vou.<br>Tristeza não vai comigo porque Jesus já me libertou.<br>Joguei a tristeza fora e em paz agora contente estou.",
@@ -10900,7 +10910,7 @@ const repertorioInicial = [
     "name": "Palmas pra Jesus",
     "artist": "Autoria: D. R.",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=333",
     "letra_url": "",
     "content": [
       "Palmas pra Jesus, palmas pro Senhor.<br>Palmas pra Jesus, palmas pro Senhor.",
@@ -10915,7 +10925,7 @@ const repertorioInicial = [
     "name": "Pensando em Deus",
     "artist": "Pe. Zezinho",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=336",
     "letra_url": "",
     "content": [
       "Estou pensando em Deus<br>Estou pensando no amor (2x)<br>Os homens fogem do amor e depois que se esvaziam<br>Do vazio se angustiam e duvidam de você<br>Você chega perto deles mesmo assim ninguém tem fé",
@@ -10929,7 +10939,7 @@ const repertorioInicial = [
     "name": "Ao Soberano Deus",
     "artist": "Autoria: Rodolfo Ribeiro",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=337",
     "letra_url": "",
     "content": [
       "Exaltamos o teu nome para sempre, Deus infinito<br>O universo resplandece o Teu amor. Ó justo amigo<br>Justo é o teu querer em meio a nós.<br>Tudo que existe é obra de tuas mãos,<br>Todas as coisas revelam teu poder<br>Nós também somos parte da tua criação",
@@ -10942,8 +10952,8 @@ const repertorioInicial = [
     "id": "catanduvas-293",
     "name": "Seu amor me conquistou",
     "artist": "Autoria: Walmir Alencar",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=zJxDOOGUaz8",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=338",
     "letra_url": "",
     "content": [
       "O Senhor habita sempre no louvor. Sua presença em nosso meio nos alegrou.<br>Desde que eu o provei, um grande tesouro encontrei,<br>Seu amor me conquistou, Seu amor me conquistou, sou feliz.<br>Desde que eu o provei, um grande tesouro encontrei,<br>Seu amor me conquistou, Seu amor me conquistou, sou feliz.<br>Quando estamos reunidos em Seu nome, maravilhas mostram Seu poder.",
@@ -10958,7 +10968,7 @@ const repertorioInicial = [
     "name": "Nova criatura",
     "artist": "Autoria: Walmir Alencar/Fábio de Melo",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=339",
     "letra_url": "",
     "content": [
       "Andei por tantos caminhos, busquei preencher o vazio que havia em mim<br>Provei de tantas procuras, não vi. Na cor de tantos sonhos me perdi.",
@@ -10973,7 +10983,7 @@ const repertorioInicial = [
     "name": "Foi assim",
     "artist": "Autoria: Paulo César da Silva",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=340",
     "letra_url": "",
     "content": [
       "Conheci um mundo mal e com ele seus ardis<br>Me arrastei no lamaçal, tudo isso porque eu quis<br>Saber mais que qualquer um, construir algum amor.<br>Onde a paz pudesse ser a verdade pra eu ver.",
@@ -10987,7 +10997,7 @@ const repertorioInicial = [
     "name": "Lugar do coração",
     "artist": "Autoria: Laércio Oliveira",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=341",
     "letra_url": "",
     "content": [
       "Peguei as minha coisas, e fui viajar<br>Saudade era tamanha, fui pro meu lugar",
@@ -11001,7 +11011,7 @@ const repertorioInicial = [
     "name": "Manda-me um bilhete de regresso",
     "artist": "Pe. Zezinho",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=342",
     "letra_url": "",
     "content": [
       "Eu tinha tanta fome de ir embora, pra ver a vida como a vida era<br>Pra aquele teu conselho eu não liguei, e agora eu vejo o quanto me enganei",
@@ -11018,7 +11028,7 @@ const repertorioInicial = [
     "name": "Cumprirei",
     "artist": "Autoria: Rosana Pádua",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=343",
     "letra_url": "",
     "content": [
       "És obra preciosa do Senhor teu Deus<br>És jóia rara e preciosa aos olhos meus. Todo amor eu te dei<br>Toda compaixão te envi.......ei, tudo o que é meu é teu.<br>A mim tudo foi confiado, a ti confiarei muito mais<br>Basta que te abras, basta que me ouças e que confies em mim.",
@@ -11032,7 +11042,7 @@ const repertorioInicial = [
     "name": "Serei teu amigo",
     "artist": "Walmir Alencar",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=344",
     "letra_url": "",
     "content": [
       "É preciso o caminho enfrentar, quando o tempo difícil chegar<br>Com coragem caminharás<br>Porque ao teu lado eu quero estar! Deus nos ajudará",
@@ -11046,7 +11056,7 @@ const repertorioInicial = [
     "name": "Entrego à Ti",
     "artist": "Betinho · Álbum: Olhos firmes",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=345",
     "letra_url": "",
     "content": [
       "No meu pensamento se misturam os problemas<br>É nesse momento que preciso me entregar<br>Tantas coisas passam por minha cabeça agora<br>Mas é nesse momento que preciso me entregar",
@@ -11059,8 +11069,8 @@ const repertorioInicial = [
     "id": "catanduvas-301",
     "name": "Cenáculo de amor",
     "artist": "Walmir Alencar",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=t5YnWw4-pVw",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=346",
     "letra_url": "",
     "content": [
       "Reunidos aqui, num Cenáculo de amor<br>Pedimos forças pelas mãos de Maria<br>Ela conhece bem todos seus queridos filhos<br>E não deixará faltar para nós seu auxílio",
@@ -11071,8 +11081,8 @@ const repertorioInicial = [
     "id": "catanduvas-302",
     "name": "Deus é bom e fiel",
     "artist": "Walmir Alencar",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=uwNKEW4TbyY",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=348",
     "letra_url": "",
     "content": [
       "Caminharei (bis) Não me cansarei (bis)<br>E seguirei (bis) rumo ao Rei dos reis (bis)<br>Ele é minha força!<br>Deus é bom e fiel<br>Ele está sempre perto",
@@ -11085,8 +11095,8 @@ const repertorioInicial = [
     "id": "catanduvas-303",
     "name": "Ao Cordeiro de Deus",
     "artist": "Walmir Alencar",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=2gzGAuJRvyE",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=349",
     "letra_url": "",
     "content": [
       "O louvor, o poder e a glória ao grande Rei<br>Gratidão renderei pelas maravilhas que ele fez<br>Ao Cordeiro de Deus que com esplendor vencendo vem<br>Seja o louvor pelos séculos dos séculos, amém! (bis)",
@@ -11098,7 +11108,7 @@ const repertorioInicial = [
     "name": "O mistério da Trindade",
     "artist": "Walmir Alencar",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=350",
     "letra_url": "",
     "content": [
       "Caminhando na praia deserta, me vi a pensar<br>No mistério da Trindade Santa<br>Quando ao longe um menino tentava com uma concha<br>Colocar o mar num buraquinho na areia<br>Logo me aproximei dizendo a ele<br>Que era um trabalho em vão",
@@ -11110,7 +11120,7 @@ const repertorioInicial = [
     "name": "Ao partir do pão",
     "artist": "Walmir Alencar",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=352",
     "letra_url": "",
     "content": [
       "Quem podia imaginar que aquela cruz<br>Era só o começo de uma história de amor?<br>Comentavam com grande dor tudo o que se passou<br>E jamais esperavam reencontrar o Senhor<br>Aconteceu, sem mesmo esperar,<br>Ele apareceu em meio aos discípulos, a caminhar",
@@ -11124,7 +11134,7 @@ const repertorioInicial = [
     "name": "Santo é o Senhor",
     "artist": "Betinho · CD Olhos Firmes",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=353",
     "letra_url": "",
     "content": [
       "Santo, Santo, Santo, Santo é o Senhor<br>Deus do Universo, O Senhor é Santo",
@@ -11138,7 +11148,7 @@ const repertorioInicial = [
     "name": "A chuva no Telhado",
     "artist": "CD Simplesmente 10 · Pe. Zeca",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=354",
     "letra_url": "",
     "content": [
       "Para mim a chuva no telhado, é cantiga de ninar<br>Mas o pobre Meu irmão, para ele a chuva fria<br>Vai entrando em seu barraco, e faz lama pelo chão (Bis)",
@@ -11152,7 +11162,7 @@ const repertorioInicial = [
     "name": "Consagra-se",
     "artist": "Betinho",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=355",
     "letra_url": "",
     "content": [
       "Falo agora daquela que não esperou pra pensar<br>E aceitou, dizendo faça-se em mim segundo a Tua palavra<br>Esta é Maria, mulher escolhida pra ser Mãe do Salvador",
@@ -11165,7 +11175,7 @@ const repertorioInicial = [
     "name": "Solidão de Amigos",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=356",
     "letra_url": "",
     "content": [
       "Lenha na fogueira, lua na lagoa<br>Vento na poeira, vai rolando a toa<br>A cantiga espera, quem me dê ouvidos<br>A viola entoa solidão de amigos",
@@ -11178,8 +11188,8 @@ const repertorioInicial = [
     "id": "catanduvas-311",
     "name": "Oração de Cura",
     "artist": "",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=g0ZKyOCO46Y",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=358",
     "letra_url": "",
     "content": [
       "Toca Senhor, Toca Senhor<br>Com o teu amor, com o teu amor",
@@ -11199,8 +11209,8 @@ const repertorioInicial = [
     "id": "catanduvas-312",
     "name": "Alguém te ama",
     "artist": "Autoria: A. Aguilar E. Alvarez / Martim Valverde",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=NolgRPtr2Ic",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=359",
     "letra_url": "",
     "content": [
       "Quando tudo está escuro, quando crês que ninguém te quer.<br>Pensa que existe alguém que te ama de verdade.",
@@ -11213,7 +11223,7 @@ const repertorioInicial = [
     "name": "Gálatas 4,6 (Aba Pai!)",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=360",
     "letra_url": "",
     "content": [
       "A prova de que sois filhos é que Deus enviou aos vossos corações<br>O Espírito de seu Filho que clama, clama: “Aba, Pai!” (bis)",
@@ -11225,7 +11235,7 @@ const repertorioInicial = [
     "name": "Misericórdia infinita",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=362",
     "letra_url": "",
     "content": [
       "Olha para tua história, tua vida<br>Por que ainda te prende<br>Ao que passou?<br>Se tantos hinos cantamos<br>Tantos salmos recitamos<br>Falando da misericórdia infinita do Pai",
@@ -11238,7 +11248,7 @@ const repertorioInicial = [
     "name": "Sopro do espírito",
     "artist": "João Otávio - José Rodrigo",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=363",
     "letra_url": "",
     "content": [
       "Um só caminho, um só porto a atracar<br>Uma só luz a iluminar<br>Somos peregrinos neste mundo a caminhar<br>De encontro ao Pai, só Jesus pode guiar",
@@ -11252,7 +11262,7 @@ const repertorioInicial = [
     "name": "Está aqui, em mim, em ti",
     "artist": "Cosme",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=364",
     "letra_url": "",
     "content": [
       "Está aqui, está aqui, nós cantamos porque Deus está aqui<br>Está aqui, está aqui, Aleluia, nosso Deus está aqui",
@@ -11266,7 +11276,7 @@ const repertorioInicial = [
     "name": "Davi cantou",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=366",
     "letra_url": "",
     "content": [
       "Davi cantou na presença de Deus<br>Davi Rezou na presença de Deus<br>Estou alegre com meu Jesus<br>Também posso dançar na presença de Deus",
@@ -11280,7 +11290,7 @@ const repertorioInicial = [
     "name": "Quem me tocou",
     "artist": "Cosme",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=367",
     "letra_url": "",
     "content": [
       "Quem me tocou, quem me tocou<br>Olho para um lado e para o outro e não vejo ninguém<br>Olho para um lado e para o outro e não vejo ninguém",
@@ -11294,7 +11304,7 @@ const repertorioInicial = [
     "name": "Ela é Maria",
     "artist": "Cosme",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=369",
     "letra_url": "",
     "content": [
       "Ela é a Mãe de Deus, Ela é a minha Mãe<br>Ela acolhe o povo de Deus, como filhos muito amados<br>Ela é maravilhosa, Ela foi assunta ao céu<br>Ela ama cada ser feito imagem de Jesus",
@@ -11306,7 +11316,7 @@ const repertorioInicial = [
     "name": "Jesus cristo te escolheu",
     "artist": "Cosme",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=371",
     "letra_url": "",
     "content": [
       "Jesus Cristo te escolheu sem se importar com a sua cor<br>Se é vermelho amarelo preto branco ou multicor<br>Se tem sangue Americano, Africano ou Holandês<br>O que importa é que Jesus te ama e por ti morreu",
@@ -11318,7 +11328,7 @@ const repertorioInicial = [
     "name": "Vaso Transborda",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=372",
     "letra_url": "",
     "content": [
       "Quando o meu vaso tranborda meu Senhor é pra valer<br>Eu sinto em minha vida a sua graça e o seu poder (2x)",
@@ -11331,7 +11341,7 @@ const repertorioInicial = [
     "name": "Deus te ama do Jeitinho como és",
     "artist": "Cosme",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=374",
     "letra_url": "",
     "content": [
       "Não importa se o cabelo já caiu da sua cabeça<br>Ou se a sua barriga está em forma de barril<br>Não importa se sua orelha te abana no calor<br>Deus te ama, eu te amo e te amarei<br>Não importa se você é um espanador da lua<br>Ou se a turma só te chama de pintor de rodapé",
@@ -11344,8 +11354,8 @@ const repertorioInicial = [
     "id": "catanduvas-323",
     "name": "De coração",
     "artist": "Autoria: Walmir Alencar",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=ZQh6Zn7r7qc",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=375",
     "letra_url": "",
     "content": [
       "Tão distante e tão próximo tão oculto e tão claro.<br>Ele é o princípio de um plano de amor<br>O próprio amor encerrado no altar.",
@@ -11359,7 +11369,7 @@ const repertorioInicial = [
     "name": "Servo por Amor",
     "artist": "Gen Rosso",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=376",
     "letra_url": "",
     "content": [
       "Numa noite de suor sobre o barco em alto mar<br>O céu começa a clarear, a tua rede está vazia<br>Mas a voz que te chama te mostrará um outro mar<br>E sobre muitos corações a tua rede lançarás",
@@ -11372,7 +11382,7 @@ const repertorioInicial = [
     "name": "Somos uma família",
     "artist": "Autoria:DR · Adaptação: Ezequiel Soares",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=378",
     "letra_url": "",
     "content": [
       "Somos uma família no ritmo do coração<br>Somos uma famí......lia, a família de Deus<br>Deus é nosso pai, Maria é nossa Mãe<br>Jesus nosso irmão mai.....or na Família de Deus",
@@ -11384,7 +11394,7 @@ const repertorioInicial = [
     "name": "Coragem Deus te chama",
     "artist": "Graziela",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=380",
     "letra_url": "",
     "content": [
       "Não fique preso ao medo nem as desilusões<br>Não guarde mais segredos, Deus vê teu coração<br>Não viva no passado nem preso aos teus pecados<br>Crê, Ele te chama e quer te ver feliz, feliz",
@@ -11396,7 +11406,7 @@ const repertorioInicial = [
     "name": "Vamos louvar ao Senhor",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=381",
     "letra_url": "",
     "content": [
       "Vamos louvar ao Senhor<br>Vamos Bendizer o seu nome<br>Seu amor é infinito, vamos louvar<br>Vamos louvar ao Senhor",
@@ -11408,7 +11418,7 @@ const repertorioInicial = [
     "name": "É Fiel",
     "artist": "Ana Paula",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=383",
     "letra_url": "",
     "content": [
       "É Fiel, é fiel Cumpre o que nos diz<br>É fiel, é fiel sua palavra quer ouvir",
@@ -11420,7 +11430,7 @@ const repertorioInicial = [
     "name": "Princesa",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=384",
     "letra_url": "",
     "content": [
       "Princesa, singela, rosa do meu jardim<br>Diamante, brilhante, Amor sem fim.<br>Paixão, calor, sempre quer me dar<br>Em Troca vou dar minha vida neste altar.",
@@ -11435,7 +11445,7 @@ const repertorioInicial = [
     "name": "Cante Dance",
     "artist": "Cosme",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=385",
     "letra_url": "",
     "content": [
       "Cante, Dance e louve ao Senhor<br>Cante, salte, exalte o seu amor",
@@ -11452,7 +11462,7 @@ const repertorioInicial = [
     "name": "Tesouro sagrado",
     "artist": "Autoria: Rogério da Cruz e Alexandre Saes · CD Vida Reluz - Deus é Capaz",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=386",
     "letra_url": "",
     "content": [
       "O teu coração é grande demais<br>E nele há tanto amor que não se pode medir<br>Ao olhar eu contemplo toda a simplicidade<br>Carregado no pei.....to o tesouro sagrad....o<br>Te convido a entrar e comigo ficar<br>Pois tua presença em mim Senhor",
@@ -11465,7 +11475,7 @@ const repertorioInicial = [
     "name": "Te deixas encontrar",
     "artist": "Autoria: Maryhelen · CD Vida Reluz - Deus é Capaz",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=388",
     "letra_url": "",
     "content": [
       "Procurei tão longe, e outros horizontes o que estava aqui perto de mim<br>Sempre ao meu lado, pronto pra um abraço eu estava sempre a repetir<br>Essa solidão não parece ter fim, eu procurava uma saída para o meu coração<br>Sempre tão distante o coração errante acostumado a cair<br>Foram tantas quedas, perdas eu tivera, continuava a seguir<br>Mas nenhuma palha mudou do lugar,",
@@ -11478,7 +11488,7 @@ const repertorioInicial = [
     "name": "Deus é capaz",
     "artist": "Autoria: Walmir Alencar · CD Vida Reluz - Deus é Capaz",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=389",
     "letra_url": "",
     "content": [
       "Deus é capaz de transformar tua vida o impossível Ele fará<br>Porque és precioso aos meus olhos e se tiveres a coragem e a loucura de acreditar<br>Então irás provar que Ele pode muito mais",
@@ -11491,7 +11501,7 @@ const repertorioInicial = [
     "name": "Seiva da minha vida",
     "artist": "Autoria: Felipe Souza e Luiz Felipe · CD Vida Reluz - Deus é Capaz",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=391",
     "letra_url": "",
     "content": [
       "Eterno o verbo de Deus se faz carne por amor, e o sangue derramou por nós.<br>Pequeno e tão grande, vem a nós num simples pão e enche nosso coração de paz.",
@@ -11504,7 +11514,7 @@ const repertorioInicial = [
     "name": "Filho muito amado",
     "artist": "Autoria: Cristina de Pádua Lorençoni · CD Vida Reluz - Deus é Capaz",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=392",
     "letra_url": "",
     "content": [
       "Eu te vi vagando em meio à multidão, com olhar perdido buscando direção.<br>Eu te vi tão fraco e ferido sentindo-se sozinho qual ovelha sem pastor.<br>Ouve-me, deixa-me dizer o quanto és precioso para mim.<br>Mesmo que todos tenham te esquecido, Eu jamais te esqueceria porque",
@@ -11517,7 +11527,7 @@ const repertorioInicial = [
     "name": "Senhor e Rei",
     "artist": "Autora: Maryhelen · CD Vida Reluz - Deus é Capaz",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=393",
     "letra_url": "",
     "content": [
       "Senhor e rei, em minha alma, estás sempre presente eu sei<br>Por isso eu louvarei levantando minhas mãos para te agradecer",
@@ -11533,8 +11543,8 @@ const repertorioInicial = [
     "id": "catanduvas-338",
     "name": "Nova manhã",
     "artist": "CD-Lindo céu/Adriana · Autor:Dirceu Freire",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=NqHxdP33if0",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=394",
     "letra_url": "",
     "content": [
       "Quando o sol nascer, nova manhã.<br>Mais perto o horizonte você vai ver<br>Nada será como antes. Agora você não está mais sozinho<br>Jesus vai caminhar sempre ao seu lado",
@@ -11546,8 +11556,8 @@ const repertorioInicial = [
     "id": "catanduvas-339",
     "name": "Nova unção",
     "artist": "CD-Lindo céu/Adriana/autor:Adilson Freire",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=IGkQ_sHNSCc",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=395",
     "letra_url": "",
     "content": [
       "Espírito Santo de Deus. Tua presença me alegra.<br>Maravilhoso é te sentir Doce presença!",
@@ -11560,8 +11570,8 @@ const repertorioInicial = [
     "id": "catanduvas-341",
     "name": "Alguém por ti",
     "artist": "CD-Lindo céu/Adriana · Autor:Pe.Fábio de Melo, scj",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=dQ97Z8gICrE",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=397",
     "letra_url": "",
     "content": [
       "Vem, Olha meus olhos conta pra mim<br>Se já não podes mais resistir<br>Descansa tua vida junto de mim<br>Vem pra dividir o que não dá mais<br>Por ser pesado tira tua paz<br>Não tenhas receio em me dizer",
@@ -11575,7 +11585,7 @@ const repertorioInicial = [
     "name": "Lágrimas que purificam",
     "artist": "CD-Lindo céu/Adriana · Autor:Ítalo Villar / Arnóbio Moreira",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=398",
     "letra_url": "",
     "content": [
       "Lágrimas falam mesmo<br>Quando estão escondidas no olhar<br>Mas se elas rolam<br>É a dor que já não dá pra suportar<br>Lágrimas que purificam<br>Lágrimas que santificam",
@@ -11588,7 +11598,7 @@ const repertorioInicial = [
     "name": "Água em vinho",
     "artist": "CD-Lindo céu/Adriana/autor:Ziza Fernandes",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=401",
     "letra_url": "",
     "content": [
       "Pai, traz vinho novo ao meu peito<br>Que eu já nem sei direito<br>O que se passa dentro de mim",
@@ -11601,7 +11611,7 @@ const repertorioInicial = [
     "name": "Ao teu Encontro",
     "artist": "Fábio e Kátia · CD Eliana Ribeiro - Tempo de colheita",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=402",
     "letra_url": "",
     "content": [
       "O meu coração tem sede em Te amar<br>Vim ao teu encontro ansiosa em Te adorar (2X)",
@@ -11616,7 +11626,7 @@ const repertorioInicial = [
     "name": "Dom Bosco",
     "artist": "Carlos · CD Eliana Ribeiro - Tempo de colheita",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=404",
     "letra_url": "",
     "content": [
       "Viveu, trabalhou, sofreu, se alegrou<br>Não perdeu tempo e com a vida evangelizou<br>Viveu, trabalhou, sofreu, se alegrou<br>Não perdeu tempo e com a vida evangelizou",
@@ -11629,7 +11639,7 @@ const repertorioInicial = [
     "name": "Nada me falta",
     "artist": "Márcio Todeschini · CD Eliana Ribeiro - Tempo de colheita",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=405",
     "letra_url": "",
     "content": [
       "Quando se deixa tudo para a Deus seguir,<br>Não se tem idéia de: onde Ele vai nos levar?<br>A vida passa a ter o hoje e só...<br>O amanhã d’Ele depende, só nos resta confiar.<br>Estar aberto ao novo a cada dia e amar...<br>Amar os que Deus quer ao nosso lado e seguir...",
@@ -11642,7 +11652,7 @@ const repertorioInicial = [
     "name": "Meu lugar",
     "artist": "Fábio Roniel e Eliana Ribeiro · CD Eliana Ribeiro - Tempo de colheita",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=406",
     "letra_url": "",
     "content": [
       "É, se do Teu caminho eu me desviei<br>A tua misericórdia eu rejeitei<br>Nesta vida nada me fará feliz<br>Mas, Teu amor é bem maior que o meu pecado<br>Que me resgatou de tudo que é errado<br>Hoje sou feliz vivendo por Ti",
@@ -11655,7 +11665,7 @@ const repertorioInicial = [
     "name": "Glória",
     "artist": "Fábio Roniel · CD Eliana Ribeiro - Tempo de colheita",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=407",
     "letra_url": "",
     "content": [
       "Glória, Glória<br>Glória, Glória<br>Glória a Deus Pai, criador<br>Glória a Jesus, o Redentor<br>E ao Santo Espírito que santifica<br>Glória!"
@@ -11666,7 +11676,7 @@ const repertorioInicial = [
     "name": "Olhando pra mim",
     "artist": "Eliana e Fábio · CD Eliana Ribeiro - Tempo de colheita",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=408",
     "letra_url": "",
     "content": [
       "Diante de Deus, lembrei-me de ti<br>Do teu carinho e amor<br>Bondade e calor, gestos tão simples<br>Por nós filhos teus...<br>Mas tua marca, imagem gravada nos corações<br>É teu sorriso que hoje me ensina",
@@ -11680,7 +11690,7 @@ const repertorioInicial = [
     "name": "Grão de trigo",
     "artist": "Cadu · CD Eliana Ribeiro - Tempo de colheita",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=409",
     "letra_url": "",
     "content": [
       "Quero abraçar a Tua vontade<br>Não se faça o meu querer<br>Mas o que em mim queres fazer<br>Quero abraçar tua cruz, o que me ordenares<br>Mesmo que na dor venha sofrer<br>Se estou em Ti vou renascer",
@@ -11693,7 +11703,7 @@ const repertorioInicial = [
     "name": "Brisa Suave",
     "artist": "Ziza Fernandes - CD Meu Tudo",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=411",
     "letra_url": "",
     "content": [
       "Vem oh Espírito Santo<br>Brisa Suave<br>Refaz meu viver<br>Vem oh Espírito Santo<br>Brisa Suave<br>Refaz meu viver",
@@ -11706,7 +11716,7 @@ const repertorioInicial = [
     "name": "Santo",
     "artist": "Toca de Assis",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=413",
     "letra_url": "",
     "content": [
       "Santo, Santo, Santo, Santo, Santo, é Jeesus<br>Santo, Santo, Santo, Santo, Santo, é...",
@@ -11720,7 +11730,7 @@ const repertorioInicial = [
     "name": "Pão dos anjos",
     "artist": "Toca de Assis",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=414",
     "letra_url": "",
     "content": [
       "Não Ficou só, à fria terra<br>Não ficou seco o duro deserto<br>Para matar nossa sede de amor<br>Nos deste o alimento verdadeiro",
@@ -11733,7 +11743,7 @@ const repertorioInicial = [
     "name": "Eu te adoro",
     "artist": "Toca de Assis",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=415",
     "letra_url": "",
     "content": [
       "Quando olho tua santidade<br>Quando venho ao teu altar Senhor<br>Tua luz invade dissipando, a sombr a em mim<br>Que alegria é contemplar tua Glória<br>E exaltar o teu imenso amor<br>Teu poder me invade transformando todo o meu ser",
@@ -11746,7 +11756,7 @@ const repertorioInicial = [
     "name": "Sacramento da Comunhão",
     "artist": "Nelsinho Correa / Dalvimar Gallo",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=417",
     "letra_url": "",
     "content": [
       "Senhor quando te vejo no sacramento da comunhão<br>Sinto o céu se abrir e uma luz a me atingir<br>Esfriando minha cabeça esquentando meu coração<br>Senhor Graças e Louvores sejam dadas a todo momento<br>Quero te louvar na dor, na alegria e no sofrimento<br>E se em meio a tribulação eu me esquecer de ti",
@@ -11760,7 +11770,7 @@ const repertorioInicial = [
     "name": "Emoção no coração",
     "artist": "Cosme",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=418",
     "letra_url": "",
     "content": [
       "Ao sentir a cabeça rodar<br>O seu corpo mole o coração palpitar<br>Ao sentir as suas mãos tremerem<br>Suas pernas bambas ao ver um irmão",
@@ -11772,7 +11782,7 @@ const repertorioInicial = [
     "name": "Majestosa Eucaristia",
     "artist": "Dalvimar Gallo",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=420",
     "letra_url": "",
     "content": [
       "Ao abrir meus olhos no altar<br>Vi o Cálice Sagrado com o sangue de Jesus<br>E de dentro desse mesmo Cálice subia<br>Magestosa A Eucaristia<br>Em tua presença eu me sinto<br>Um mendigo sentado à mesa de um Rei",
@@ -11786,7 +11796,7 @@ const repertorioInicial = [
     "name": "Amigo Irmão",
     "artist": "Michel W.Smith e Debora · Versão: Dalvimar Gallo",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=421",
     "letra_url": "",
     "content": [
       "Colhendo os sonhos que Deus plantou<br>No solo fértil do seu coração<br>Vejo dor mas também vejo esperanças<br>Que o Senhor depositou em suas mãos",
@@ -11799,8 +11809,8 @@ const repertorioInicial = [
     "id": "catanduvas-364",
     "name": "Neste nome há poder",
     "artist": "Cleidimar Moreira",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=EDB2q51gUFE",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=425",
     "letra_url": "",
     "content": [
       "Jesus, neste nome há poder Jesus , neste nome há poder<br>O seu nome é poderoso, Sua glória em toda a terra<br>Há poder no nome de Jesus (2x)",
@@ -11813,7 +11823,7 @@ const repertorioInicial = [
     "name": "O Amor de Deus",
     "artist": "Cleidimar Moreira",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=426",
     "letra_url": "",
     "content": [
       "O amor de Deus, o amor de Deus, o amor de Deus supera tudo<br>O amor de Deus, o amor de Deus o amor de Deus supera tudo",
@@ -11829,8 +11839,8 @@ const repertorioInicial = [
     "id": "catanduvas-366",
     "name": "Santo",
     "artist": "Cleidimar Moreira",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=WJ4OVZ9q_28",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=427",
     "letra_url": "",
     "content": [
       "Santo, Santo, Santo é o Senhor, / Deus do universo<br>Santo, Santo, Santo é o Senhor, / Deus do universo",
@@ -11845,8 +11855,8 @@ const repertorioInicial = [
     "id": "catanduvas-367",
     "name": "A Volta",
     "artist": "",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=-obgs8wHdbk",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=428",
     "letra_url": "",
     "content": [
       "Andei por onde não podia andar<br>E vi o que eu não queria ver<br>Desprezei o bem que aprendi<br>Não lembrei o que senti<br>Quando Cristo segurou em minhas mãos<br>A tristeza foi o prêmio pela fuga",
@@ -11858,8 +11868,8 @@ const repertorioInicial = [
     "id": "catanduvas-368",
     "name": "Tudo é do Pai",
     "artist": "",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=IWi2XK82pqA",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=429",
     "letra_url": "",
     "content": [
       "Eu pensei que podia viver por mim mesmo<br>Eu pensei que as coisas do mundo não iriam me derrubar<br>O orgulho tomou conta do meu ser<br>E o pecado devastou o meu viver<br>Fui embora, disse ao Pai: -Dá-me o que é meu!<br>Dá-me a parte que me cabe da herança!",
@@ -11872,7 +11882,7 @@ const repertorioInicial = [
     "name": "Digno",
     "artist": "Dom",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=430",
     "letra_url": "",
     "content": [
       "Rei dos Reis<br>Cantarei louvores a Ti<br>Cantarei tuas Glórias em mim<br>Em louvor a Teu Santo nome<br>Te celebrarei, ho, Rei<br>Com o meu cantar",
@@ -11886,7 +11896,7 @@ const repertorioInicial = [
     "name": "Tua Graça me basta",
     "artist": "Jorge Mongó",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=431",
     "letra_url": "",
     "content": [
       "A Tua graça me basta, Senhor<br>É tudo o que eu preciso Ter<br>O teu amor é o que me conduz<br>Razão maior do meu viver",
@@ -11898,8 +11908,8 @@ const repertorioInicial = [
     "id": "catanduvas-371",
     "name": "Enche-me Senhor",
     "artist": "Jorge Mongó",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=dfxpaKX0fAY",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=432",
     "letra_url": "",
     "content": [
       "Enche-me senhor com Teu Espírito<br>E minh’alma reviverá<br>Enche-me senhor com Teu Espírito<br>E minh’alma reviverá",
@@ -11911,7 +11921,7 @@ const repertorioInicial = [
     "name": "Dom de Deus",
     "artist": "Nicodemos Costa",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=434",
     "letra_url": "",
     "content": [
       "Dom de Deus é conhecer amigos, irmãos, que dentro do coração<br>Revolucionam todo o meu viver;<br>Que alegria é você! Que alegria é ter você!",
@@ -11923,7 +11933,7 @@ const repertorioInicial = [
     "name": "Vou Te Louvar",
     "artist": "Shalom",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=435",
     "letra_url": "",
     "content": [
       "Vou te louvar e te agradecer<br>Engrandecer Teu nome com meu viver<br>Elevar o meu canto até o céu<br>Declarar ao mundo que tu és Deus<br>Desde a aurora renderei louvor<br>E bendirei até anoitecer",
@@ -11937,7 +11947,7 @@ const repertorioInicial = [
     "name": "Um Novo Amor",
     "artist": "Shalom",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=436",
     "letra_url": "",
     "content": [
       "Vem Espírito Santo de Deus<br>Vem fazer obra nova em meu coração<br>Retirar o que é velho em mim<br>Traz Salvação (2x)",
@@ -11950,7 +11960,7 @@ const repertorioInicial = [
     "name": "Quem me segurou Foi Deus",
     "artist": "Nelsinho Correa",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=438",
     "letra_url": "",
     "content": [
       "Quem me segurou foi Deus<br>Com seu amor de Pai<br>Quem me segurou foi Deus<br>Quem cuidou de mim<br>Foi Deus com seu amor de Pai<br>Quem me amparou foi Deus",
@@ -11964,7 +11974,7 @@ const repertorioInicial = [
     "name": "Adoremos",
     "artist": "Sara Beltrame",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=439",
     "letra_url": "",
     "content": [
       "O meu amor encerra-se em Teu olhar<br>Te imaginar tão lindo em minha frente<br>Viverei eu pra te adorar<br>Deus de tão imensa Glória que eu nem posso imaginar",
@@ -11977,7 +11987,7 @@ const repertorioInicial = [
     "name": "Digno",
     "artist": "Ítali Villar",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=440",
     "letra_url": "",
     "content": [
       "Digno de toda Glória, digno de toda honra<br>É o Senhor Jesus que vive e reina está aqui.",
@@ -11991,7 +12001,7 @@ const repertorioInicial = [
     "name": "Essa Galera",
     "artist": "Cleidimar Moreira",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=441",
     "letra_url": "",
     "content": [
       "Essa galera que canta agora é cheia de vida<br>Essa galera que canta e ama<br>É descendente do amor de Deus(2x)",
@@ -12005,7 +12015,7 @@ const repertorioInicial = [
     "name": "Reina Senhor",
     "artist": "Cleidimar Moreira",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=442",
     "letra_url": "",
     "content": [
       "Reina Senhor neste Santo lugar<br>Aqui estamos pra ti exaltar<br>O entronizamos neste templo santo<br>Em união para te adorar",
@@ -12017,7 +12027,7 @@ const repertorioInicial = [
     "name": "Deus Tudo Pode",
     "artist": "Ítalo Villar",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=443",
     "letra_url": "",
     "content": [
       "Vejo em teu olha pofunda tristeza<br>Onde é que foi parar aquele brilho<br>Se desanimado estás levante a cabeça<br>Deus é tua força Ele vai te levantar<br>Seja qual for o teu problema Ele esta contigo<br>Se precisar de um ombro amigo, Ele é teu consolo",
@@ -12031,7 +12041,7 @@ const repertorioInicial = [
     "name": "Em Tua Presença",
     "artist": "Cleidimar Moreira",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=445",
     "letra_url": "",
     "content": [
       "Eu quero estar em tua presença e contemplar<br>A tua face, meu Senhor e meu Deus<br>Eu quero estar em tua presença e contemplar<br>A tua face, meu Senhor e meu Deus",
@@ -12043,7 +12053,7 @@ const repertorioInicial = [
     "name": "Eu vou pelo mundo",
     "artist": "Frederico Cruz e Márcio Pacheco",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=446",
     "letra_url": "",
     "content": [
       "Sei que Tu és Deus, que Tu és sim<br>O motivo que me faz cantar somente para Ti<br>Não, eu não quero saber de olhar para trás<br>E ver o que passei longe do Teu amor<br>Quero apenas sorrir e dizer para o mundo<br>Que tenho motivos para ser feliz",
@@ -12057,7 +12067,7 @@ const repertorioInicial = [
     "name": "Em todas as línguas",
     "artist": "Frederico Cruz · DOM",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=447",
     "letra_url": "",
     "content": [
       "Se sua vida está fria<br>Não tem nenhum sentido<br>Não há motivação<br>Fique certo que há sempre uma saída<br>Basta olhar a sua volta<br>E contemplar a Criação de Deus, porque...",
@@ -12070,7 +12080,7 @@ const repertorioInicial = [
     "name": "Tudo passa",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=448",
     "letra_url": "",
     "content": [
       "Tudo passa, tudo passa, tudo vai passar<br>Só não muda o amor de Deus que é Pai.<br>Nem a morte, nem a dor, nem a solidão<br>Pode superar o amor de Deus por mim oh! oh!",
@@ -12084,7 +12094,7 @@ const repertorioInicial = [
     "name": "Por entre aclamações",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=449",
     "letra_url": "",
     "content": [
       "Por entre aclamações o Senhor ressuscitou<br>O Senhor ressurgiu ao toque da trombeta. (2x)",
@@ -12099,7 +12109,7 @@ const repertorioInicial = [
     "name": "Quero voltar",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=450",
     "letra_url": "",
     "content": [
       "Quantas vezes eu falei como não devia<br>Quantas vezes eu calei quando não podia<br>Quantas vezes eu deixei a mesa vasia<br>Eu nunca imaginei ver meu pai chorar um dia",
@@ -12113,7 +12123,7 @@ const repertorioInicial = [
     "name": "Glória! Aleluia!",
     "artist": "Celina Borges",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=451",
     "letra_url": "",
     "content": [
       "Glóri.....a! Alelui...a!<br>Glória! Aleluia!<br>Glória! Alelui....a! (2x)",
@@ -12126,7 +12136,7 @@ const repertorioInicial = [
     "name": "Bate coração",
     "artist": "Celina Borges",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=452",
     "letra_url": "",
     "content": [
       "Deus está falando comigo<br>É a sua voz, é sua paz que eu sinto<br>Deus está falando comigo<br>Meu coração bate forte por isso<br>E quando o ouço falar, me deixo apaixonar<br>E dentro de mim faz",
@@ -12139,7 +12149,7 @@ const repertorioInicial = [
     "name": "Jhonny Reggae",
     "artist": "Cosme",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=454",
     "letra_url": "",
     "content": [
       "Vivia minha vida sem saber o que fazer, meu sonho lá no fundo era conhecer Você<br>Fazia rebeldia só pra ser notado, vivia pelos cantos puchando um baseado",
@@ -12155,7 +12165,7 @@ const repertorioInicial = [
     "name": "Em mim não mandará",
     "artist": "Cosme",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=455",
     "letra_url": "",
     "content": [
       "Muitas vezes o inimigo vem te afrontar, querendo distruir sua missão<br>Dizendo que o pecado não é errado, porque ser um servo se pode sem<br>Oferece mil caminhos que são ilusões, uma estrada muito bela e muito irreal<br>Por isso repreenda agora o “fêio” com toda força do seu coração",
@@ -12172,7 +12182,7 @@ const repertorioInicial = [
     "name": "João Alberto",
     "artist": "Cosme",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=456",
     "letra_url": "",
     "content": [
       "João Alberto era um cara bonitão<br>Sua vaidade era acima o normal<br>O seu cabelo era cabelo era do tipo “gomalina”<br>Batia um vento e do lugar nunca saía<br>As suas roupas eram de griffe do momento<br>Até o perfume que usava era francês",
@@ -12188,7 +12198,7 @@ const repertorioInicial = [
     "name": "Quero louvar e agradecer",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=458",
     "letra_url": "",
     "content": [
       "Quero louvar e agradecer<br>Porque Você Senhor mostrou-me a vida<br>Agora eu sei o quanto O amo<br>O quanto preciso de você",
@@ -12201,7 +12211,7 @@ const repertorioInicial = [
     "name": "Amor de namorado",
     "artist": "Enes Gomes",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=460",
     "letra_url": "",
     "content": [
       "Eu te amo, eu te amo<br>E peço a Deus por nosso amor<br>Nossos sonhos e projetos<br>Eu ponho aqui nas mãos do meu Senhor<br>Eu te amo, eu te amo<br>E peço a Deus por nosso amor",
@@ -12215,7 +12225,7 @@ const repertorioInicial = [
     "name": "Pedi e Recebereis",
     "artist": "Enes gomes",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=461",
     "letra_url": "",
     "content": [
       "Pedi e recebereis, assim diz a palavra de Deus<br>Aquele que pede recebe<br>Essa é a promessa de Deus",
@@ -12228,7 +12238,7 @@ const repertorioInicial = [
     "name": "Algo em comum",
     "artist": "Enes Gomes",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=462",
     "letra_url": "",
     "content": [
       "Tem algo em comum entre eu e você<br>Olhe nos meus olhos veja<br>Quanto mais eu sei, mais eu quero crer<br>Que Deus tem planos pra mim e você",
@@ -12240,7 +12250,7 @@ const repertorioInicial = [
     "name": "Discípulos da Cruz",
     "artist": "Pe. Roberto, Ir. Bernardo · Toca de Assis",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=463",
     "letra_url": "",
     "content": [
       "“Se quiseres chegar a possuir Cristo<br>jamais o busque sem a cruz”<br>São João da Cruz",
@@ -12253,7 +12263,7 @@ const repertorioInicial = [
     "name": "Teu Tudo",
     "artist": "Ir. Bernardo · Toca de Assis",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=464",
     "letra_url": "",
     "content": [
       "“Jesus pede de nós somente...Tudo,<br>quem perder sua vida por causa<br>d’Ele vai ganhá-la”",
@@ -12266,7 +12276,7 @@ const repertorioInicial = [
     "name": "Sublime Silêncio",
     "artist": "Toca de Assis",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=465",
     "letra_url": "",
     "content": [
       "Do teu majestoso silêncio estás a me olhar<br>Nada mais preciso nem anseio<br>Em Ti, Senhor a minha liberdade<br>Minhas asas são teu braços abertos na Cruz<br>Quando entras em mim todo meu ser<br>Se ilumina, e o meu nada se faz tudo pelo fogo do teu amor",
@@ -12278,7 +12288,7 @@ const repertorioInicial = [
     "name": "Tudo de bom pra você",
     "artist": "Enes Gomes",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=466",
     "letra_url": "",
     "content": [
       "Eu entendo tão pouco de amor<br>Mas te amo com tudo que eu sei e sou<br>Eu entendo tão pouco de paixão<br>Mas não sou mais o dono do meu coração",
@@ -12295,7 +12305,7 @@ const repertorioInicial = [
     "name": "Olhos nos Olhos",
     "artist": "Enes gomes",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=467",
     "letra_url": "",
     "content": [
       "Olhos nos olhos cruzam-se os sonhos<br>Temos muito que sonhar<br>Vejo em seus olhos sonhos e planos<br>Vamos juntos realizar<br>Quero te dar todo apoio quando você precisar<br>Quero te dar o carinho, o aconchego de amar",
@@ -12311,7 +12321,7 @@ const repertorioInicial = [
     "name": "Arrasta-nos",
     "artist": "Shalom",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=469",
     "letra_url": "",
     "content": [
       "Escolheste-nos Senhor<br>Nós tão fracos, nós tão lentos<br>Mas quiseste-nos assim<br>Quiseste-nos pra ti<br>Somos gratos ó Jesus<br>Por amor tão perfeito",
@@ -12325,7 +12335,7 @@ const repertorioInicial = [
     "name": "Presença Divina",
     "artist": "Shalom",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=470",
     "letra_url": "",
     "content": [
       "Sinto Sua presença invadindo este lugar,<br>Sinto meu coração palpitando sem parar.<br>Sinto Sua presença transformando este lugar.<br>Sinto meus pés vibrando: que vontade de dançar.",
@@ -12337,7 +12347,7 @@ const repertorioInicial = [
     "name": "Como Tu, Maria",
     "artist": "Izaías Luciano · CD Novo Ardor",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=471",
     "letra_url": "",
     "content": [
       "A minh’alma glorifica o Senhor... A minh’alma glorifica o Senhor...<br>A tua disposição vem nos ensinar<br>Que é preciso dizer sim a Deus, saber amar.<br>Como tu, Maria, eu também quero estar disponível, quero te imitar.<br>Como tu, Maria, em louvor e em plena alegria quero ir aonde Deus mandar.",
@@ -12349,7 +12359,7 @@ const repertorioInicial = [
     "name": "Resplandeceu",
     "artist": "Shalom",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=472",
     "letra_url": "",
     "content": [
       "A.....le.........luia, A.....le.........luia,<br>A.....le.........luia, A.....le.........luia",
@@ -12362,7 +12372,7 @@ const repertorioInicial = [
     "name": "Felicidade Eterna",
     "artist": "Shalom",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=473",
     "letra_url": "",
     "content": [
       "És consolo e defensor, amável hospede da alma<br>Alívio incomparável ,descanso no trabalho<br>Brisa no calor ardente, consolo na aflição",
@@ -12375,7 +12385,7 @@ const repertorioInicial = [
     "name": "Glória a Deus nas alturas",
     "artist": "Shalom",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=474",
     "letra_url": "",
     "content": [
       "Glória, glória a Deus nas alturas<br>Ô Ô, glória e a nós a sua paz<br>Glória, glória a Deus nas alturas<br>Ô Ô, glória e a nós a sua paz",
@@ -12389,7 +12399,7 @@ const repertorioInicial = [
     "name": "Perdoai-me",
     "artist": "Shalom",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=475",
     "letra_url": "",
     "content": [
       "Senhor, eu pequei<br>Pratiquei o que é mau<br>Tem piedade perdoai-nos<br>Por misericó..........rdia",
@@ -12402,7 +12412,7 @@ const repertorioInicial = [
     "name": "Bênção de Paz",
     "artist": "Shalom",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=476",
     "letra_url": "",
     "content": [
       "Deus te abençoe e te guarde<br>Resplande.............ça so......bre ti<br>Mostre a Sua face e te dê a paz<br>Enfim, Jesus",
@@ -12414,7 +12424,7 @@ const repertorioInicial = [
     "name": "Santo é o Senhor",
     "artist": "Shalom",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=478",
     "letra_url": "",
     "content": [
       "San.........to, San.....to, Santo é o Senhor<br>San.......to, San......to, Santo é o Senhor<br>Céus e terra proclamam vossa glória<br>Hosana nas alturas",
@@ -12427,7 +12437,7 @@ const repertorioInicial = [
     "name": "Saudade",
     "artist": "Diac. Nelsinho Corrêa",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=479",
     "letra_url": "",
     "content": [
       "Só se tem saudade do que é bom<br>E se chorei de saudade não foi por fraqueza<br>Foi porque eu amei<br>E se eu amei quem vai me condenar?<br>E se eu chorei quem vai me criticar?",
@@ -12439,7 +12449,7 @@ const repertorioInicial = [
     "name": "O milagre desta Comunhão",
     "artist": "Walmir Alencar/Gilberto Monteiro",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=480",
     "letra_url": "",
     "content": [
       "Quanto amor existe neste altar!<br>Tanta vida para celebrar<br>Gente que aqui se uniu, pôs as mãos e o coração<br>E em cada detalhe veio preparar<br>Flores para enfeitar, velas para iluminar<br>Tudo enfim pra celebrar",
@@ -12453,7 +12463,7 @@ const repertorioInicial = [
     "name": "O amor precisa ser amado",
     "artist": "Walmir Alencar",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=481",
     "letra_url": "",
     "content": [
       "O amor não é amado nos becos e nas ruas<br>O amor se encontra enfermo no leito de um hospital<br>Não é visitado nos asilos, vive num presídio encarcerado<br>O amor tem fome e sede de amor<br>O amor precisa ser amado",
@@ -12467,7 +12477,7 @@ const repertorioInicial = [
     "name": "Onde está o teu irmão",
     "artist": "Walmir Alencar",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=482",
     "letra_url": "",
     "content": [
       "Onde estará aquele que eu concebi<br>Confiei aos cuidados teus e agora não está aqui<br>Onde andará o que um dia se descuidou<br>Acaso os erros que cometeu são maiores que os teus<br>Onde se esconde aquele que foi difamado<br>Não pudes te limpar ao menos seu nome",
@@ -12481,7 +12491,7 @@ const repertorioInicial = [
     "name": "Confiança",
     "artist": "Rodrigo Pires",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=483",
     "letra_url": "",
     "content": [
       "Em teu coração, um abrigo sei que posso encontrar<br>Como amigo acolhe o outro em seu lar, nem precisa chamar<br>Pequeno sou, mas em Deus a força podemos ter<br>Como a água rega e faz crescer, amadure...cer<br>Assim eu quero ser se um dia faltar alento em teu viver",
@@ -12495,7 +12505,7 @@ const repertorioInicial = [
     "name": "Bom e agradável",
     "artist": "Walmir Alencar / Rodrigo Pires",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=484",
     "letra_url": "",
     "content": [
       "Abre um sorriso<br>Porque o Senhor contigo está<br>Tudo o que era velho ficou para trás<br>Deixa Deus te alcançar e te contagiar<br>Com a verdadeira paz que o mundo não dá",
@@ -12508,7 +12518,7 @@ const repertorioInicial = [
     "name": "Forte presença",
     "artist": "Jorge Mongó",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=485",
     "letra_url": "",
     "content": [
       "Nada é maior que a tua presença<br>Nada é melhor que sentir teu amor",
@@ -12521,7 +12531,7 @@ const repertorioInicial = [
     "name": "A Promessa",
     "artist": "Walmir Alencar / Maryhelen",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=487",
     "letra_url": "",
     "content": [
       "Se de perto ou longe alguém souber, a promessa é para quem quiser<br>Se a vida ele prometeu, certamente ele cumprirá<br>Essa força que jorrando vem, só em Cristo todo mundo tem<br>Esteja onde estiver, a promessa é para quem quiser",
@@ -12536,7 +12546,7 @@ const repertorioInicial = [
     "name": "Tudo por Jesus, Nada sem Maria",
     "artist": "Nelsinho Correa",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=488",
     "letra_url": "",
     "content": [
       "Tudo por Jesus, nada sem Maria<br>Se viver com o Pai é bom, com Pai e mãe que maravilha<br>Se viver com o Pai é bom, com Pai e mãe que maravilha<br>Canto a Glória do seu nome, canto a todos seu amor<br>Jesus Cristo é vida nova, dou a Ele meu louvor<br>Tudo que hoje eu tenho, devo ao Senhor Jesus",
@@ -12550,7 +12560,7 @@ const repertorioInicial = [
     "name": "Vinde ó irmãos adorar",
     "artist": "DR",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=489",
     "letra_url": "",
     "content": [
       "Bem-vindos à mesa do Pai,<br>Onde o Filho se faz fraternal refeição<br>É Cristo a forte comida, o Pão que dá vida com amor-comunhão.",
@@ -12566,7 +12576,7 @@ const repertorioInicial = [
     "name": "Bom Pastor",
     "artist": "Shalom",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=490",
     "letra_url": "",
     "content": [
       "Sei que é misericórdia teu amor por mim<br>Porque sou tão fraco para, então, seguir",
@@ -12580,7 +12590,7 @@ const repertorioInicial = [
     "name": "Na Tua Presença",
     "artist": "Shalom",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=491",
     "letra_url": "",
     "content": [
       "Vou morar no teu santuário<br>E sobre o teu olhar poderei enfim repousar!<br>Quero estar em tua presença<br>Abrir meu coração e em ti poder me encontrar!",
@@ -12593,7 +12603,7 @@ const repertorioInicial = [
     "name": "Te Amo e Te Amarei",
     "artist": "Pe. Zezinho",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=492",
     "letra_url": "",
     "content": [
       "Teus pais serão meus pais, meus pais serão teus pais",
@@ -12611,7 +12621,7 @@ const repertorioInicial = [
     "name": "Autor da fé",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=493",
     "letra_url": "",
     "content": [
       "Deus está aqui neste momento, sua presença é real em meu viver<br>Entregue sua vida, seus problemas, fale com Deus, Ele vai ajudar você. oh, oh, oh",
@@ -12626,7 +12636,7 @@ const repertorioInicial = [
     "name": "Êxtase",
     "artist": "Guilherme Arantes",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=494",
     "letra_url": "",
     "content": [
       "Eu ja sonhava te amar desse jeito, hoje nasceu novo sol no meu peito<br>Quero acordar te sentindo ao meu lado, viver o êxtase de ser amado",
@@ -12641,7 +12651,7 @@ const repertorioInicial = [
     "name": "De lá do interior",
     "artist": "Pe. Zezinho",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=495",
     "letra_url": "",
     "content": [
       "Eu vim de lá do interior<br>Aonde a religião ainda é importante<br>Lá se alguém passa em frente da matriz",
@@ -12655,8 +12665,8 @@ const repertorioInicial = [
     "id": "catanduvas-427",
     "name": "Cura-me Senhor Jesus!",
     "artist": "Dalvimar Gallo",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=3VUw1gSWxZI",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=496",
     "letra_url": "",
     "content": [
       "Senhor, estou nesse momento aqui,<br>Por tuas chagas vou pedir, cura-me, cura-me!<br>E lava o meu passado com teu sangue derramado!",
@@ -12671,7 +12681,7 @@ const repertorioInicial = [
     "name": "Você tem Valor",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=497",
     "letra_url": "",
     "content": [
       "Quero que você valorize o que você tem você é um ser você é<br>alguém tão importante para Deus Nada de ficar sofrendo<br>angústia e dor nesse seu complexo interior dizendo as vezes<br>que não é ninguém<br>Eu venho falar do valor que você tem Há.... eu venho falar<br>do valor que você tem",
@@ -12684,7 +12694,7 @@ const repertorioInicial = [
     "name": "Passa fogo",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=498",
     "letra_url": "",
     "content": [
       "Vem fogo vem...",
@@ -12699,7 +12709,7 @@ const repertorioInicial = [
     "name": "Ele Vem",
     "artist": "DR",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=499",
     "letra_url": "",
     "content": [
       "O tempo de cantar chegou<br>O tempo de adorar chegou<br>O tempo de dançar chegou<br>O tempo de louvar chegou",
@@ -12713,7 +12723,7 @@ const repertorioInicial = [
     "name": "Eternos Amigos",
     "artist": "Anjos de Resgate",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=500",
     "letra_url": "",
     "content": [
       "Se eu tentasse definir o quão especial tu és para mim<br>Palavras não teriam fim<br>Definir o amor não dá direi então apenas obrigado<br>Sei que entenderás",
@@ -12729,7 +12739,7 @@ const repertorioInicial = [
     "name": "Foi por você",
     "artist": "Anjos de Resgate",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=501",
     "letra_url": "",
     "content": [
       "Encontrei-me com Jesus no jardim, nunca vi nada tão lindo assim<br>Minhas dores entreguei em suas mãos, e Jesus foi falando pra mim:<br>“Das feridas que eu recebi, não saíram sangue, nem dor<br>Foi por isso que o mal eu venci, porque delas só saía amor,<br>Foi sempre o meu amor",
@@ -12743,8 +12753,8 @@ const repertorioInicial = [
     "id": "catanduvas-433",
     "name": "Maria e o Anjo",
     "artist": "Anjos de Resgate",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=h3St7LvvDcY",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=502",
     "letra_url": "",
     "content": [
       "Quem serás Tu, criatura bela<br>Que encheu meu quarto com tua luz?<br>O teu lhar e trouxe a paz<br>Tua presença me refaz",
@@ -12759,7 +12769,7 @@ const repertorioInicial = [
     "name": "Meu senhor",
     "artist": "Anjos de Resgate",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=503",
     "letra_url": "",
     "content": [
       "Meu senhor<br>Como o rio ao mar se entrega<br>Sou o barco que navega em teu mar",
@@ -12777,7 +12787,7 @@ const repertorioInicial = [
     "name": "Oceano de Misericórdia",
     "artist": "Anjos De Resgate",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=504",
     "letra_url": "",
     "content": [
       "Todo pecador vive um drama, nem sempre erra porque quer, o pecado o inflama.<br>Pais e filhos não se traem simplesmente por querer.<br>O pecado cega a vítima e faz perecer.",
@@ -12790,8 +12800,8 @@ const repertorioInicial = [
     "id": "catanduvas-436",
     "name": "Por Amor",
     "artist": "Anjos De Resgate",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=fSW_RKxsESw",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=505",
     "letra_url": "",
     "content": [
       "Ferido por cravos e espinhos, chagado por meus pecados.<br>Sou eu a lança na mão do soldado que feriu Seu Sagrado Coração.",
@@ -12804,7 +12814,7 @@ const repertorioInicial = [
     "name": "Um passo pra Jesus",
     "artist": "Anjos De Resgate",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=506",
     "letra_url": "",
     "content": [
       "Se você não sabe aonde a vida mora",
@@ -12818,7 +12828,7 @@ const repertorioInicial = [
     "name": "Glórias ao Rei Jesus",
     "artist": "Anjos De Resgate",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=507",
     "letra_url": "",
     "content": [
       "Um grito pela paz, ecoa pelo ar...(Glórias ao Rei Jesus)<br>Ensinando corações o milagre de amar...(Glórias ao Rei Jesus)<br>Até as nuvens que passam no ar, irão se alegrar.<br>Pois sobre elas Jesus nosso Rei em sua glória virá (assim será)",
@@ -12830,8 +12840,8 @@ const repertorioInicial = [
     "id": "catanduvas-439",
     "name": "Espera no Senhor",
     "artist": "Eliana Ribeiro",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=fghvmFajIc8",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=509",
     "letra_url": "",
     "content": [
       "Espera no Senhor, mesmo quando a vida pedir de ti mais do que podes dar.<br>E o cansaço já fizer teu passo vacilar.<br>Espera no Senhor, mesmo se a solidão teu peito machucar,<br>E te der vontade de ir embora e tudo abandonar,",
@@ -12843,8 +12853,8 @@ const repertorioInicial = [
     "id": "catanduvas-440",
     "name": "Livre acesso",
     "artist": "",
-    "youtube_url": "",
-    "cifra_url": "",
+    "youtube_url": "https://www.youtube.com/watch?v=yfZeGimLWOs",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=510",
     "letra_url": "",
     "content": [
       "Eu abro as portas do meu coração,<br>Te dou livre acesso Senhor.<br>Eu abro as portas do meu coração,<br>Te dou livre acesso.",
@@ -12856,7 +12866,7 @@ const repertorioInicial = [
     "name": "Mão de fogo",
     "artist": "Pe. Zezinho",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=511",
     "letra_url": "",
     "content": [
       "Quem se prosta na presença de meu Deus<br>Beberá na sua fonte e transbordara no Espírito.<br>Quem se prosta na presença de meu Deus<br>Se consumirá.. no Espírito Santo<br>Mãos de fogo te pedimos<br>Mãos de fogo te pedimos (2x)",
@@ -12869,7 +12879,7 @@ const repertorioInicial = [
     "name": "Levanta-te",
     "artist": "Kerigmania",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=512",
     "letra_url": "",
     "content": [
       "A Cruz Sagrada seja minha luz, não seja o dragão o meu guia<br>Retira-te satanás, não me aconselhes coisas vãs.<br>Pois é mal o que tu ofereces (3x) Bebe tu mesmo o teu veneno.",
@@ -12882,7 +12892,7 @@ const repertorioInicial = [
     "name": "Quão grande és Tu",
     "artist": "",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=513",
     "letra_url": "",
     "content": [
       "Senhor meu Deus, quan do eu, maravilhado,<br>Fico a pensar nas obras de Tuas mãos,<br>Estrelas mil a cintilar no espaço,<br>De Teu poder, em manifestação,",
@@ -12897,7 +12907,7 @@ const repertorioInicial = [
     "name": "Levanta-te (Desperta tu que dormes)",
     "artist": "Autoria: Pedrinho",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=514",
     "letra_url": "",
     "content": [
       "Desperta tu que dormes, G7 retoma o teu ardor<br>Desperta tu que dormes, levanta dentre os mortos<br>E Cristo te iluminará.<br>Deus conta com você, por isso te escolheu e te<br>Deu uma missão é preciso prosseguir proclamando sempre<br>Teu nome, Teu nome, Teu nome.",
@@ -12909,7 +12919,7 @@ const repertorioInicial = [
     "name": "Precioso Jesus",
     "artist": "Pacrom",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=515",
     "letra_url": "",
     "content": [
       "Daí-me teu colo para chorar<br>Tua mão chagada a me acariciar<br>Teus olhos nos meus tua vóz tão doce<br>Preciso de Ti, Precioso Jesus",
@@ -12921,7 +12931,7 @@ const repertorioInicial = [
     "name": "O amado",
     "artist": "Walmir Alencar",
     "youtube_url": "",
-    "cifra_url": "",
+    "cifra_url": "https://diocesedecatanduva.com.br/wp-content/uploads/2025/03/CIFRAS-1.pdf#page=516",
     "letra_url": "",
     "content": [
       "Vejam só aonde eu fui chegar não imaginei... ir tão distante<br>Assim teu olhar por certo me atraiu e tua voz... ainda<br>Ressoa em mim Neste chão plantei o meu querer<br>Igual o grão... que se entrega ao fim cultivei, reguei com<br>A vida e a luz do sol... gerou vida em meu jardim<br>Já passei... por tantos lugares descobri: ias sempre ao meu",

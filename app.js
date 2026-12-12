@@ -15,6 +15,8 @@ const slides = el("slides");
 const queueList = el("queue-list");
 const status = el("status");
 const preview = el("preview");
+const adminDialog = el("admin-dialog");
+const adminForm = el("admin-form");
 const editor = el("song-editor");
 const songForm = el("song-form");
 const editorError = el("editor-error");
@@ -40,19 +42,23 @@ themeToggle.onclick = () => {
 };
 
 const bundledById = new Map(repertorioInicial.map((song) => [song.id, song]));
+const correctedLinkIds = new Set(["natal-noite-feliz", "catanduvas-074"]);
 const bundledCollections = [
   { version: "bacabal-2026", prefix: "hinario-liturgico-bacabal-" },
   { version: "catanduvas-2010", prefix: "catanduvas-" }
 ];
-const bundledHymnal = bundledCollections.map(({ version }) => version).join("+");
+const bundledLinkRevision = "links-2026-12";
+const bundledHymnal = [...bundledCollections.map(({ version }) => version), bundledLinkRevision].join("+");
 let repertoireDocument = { musics: repertorioInicial };
-let linkedFile;
+let adminAuthenticated = false;
+let repertoireRevision;
 let editingSong;
 let catalog;
 let byId;
 let selected;
 let queue = [];
 let cursor = -1;
+let pendingResultSelection;
 let projection = { mode: "clear", text: "" };
 let projectionBeforeBlack;
 let matches = [];
@@ -100,7 +106,7 @@ function prepare(records) {
     songs.push({
       id, sourceIndex, name, sortName: name.replace(/^\d{3,}\s+/, "") || name,
       artist, hymnNumber, content,
-      links: validLinks(record, record.id === "natal-noite-feliz" ? bundledById.get(record.id) : undefined),
+      links: validLinks(record, correctedLinkIds.has(record.id) ? bundledById.get(record.id) : undefined),
       names: tokenize(name), artists: tokenize(artist),
       lines: lines.map((line) => ({ line, tokens: tokenize(line) }))
     });
@@ -109,10 +115,22 @@ function prepare(records) {
 }
 
 const linkFields = [["YouTube", "youtube_url"], ["Letra", "letra_url"], ["Cifra", "cifra_url"]];
+const searchableLinks = new Map([
+  ["YouTube", { label: "Buscar no YouTube", url: "https://www.youtube.com/results", parameter: "search_query", term: "canto católico" }],
+  ["Cifra", { label: "Buscar cifra", url: "https://www.google.com/search", parameter: "q", term: "cifra canto católico" }]
+]);
 
-function validLinks(record, demo) {
+function songSearchLink(label, name) {
+  const searchLink = searchableLinks.get(label);
+  if (!searchLink) return undefined;
+  const url = new URL(searchLink.url);
+  url.searchParams.set(searchLink.parameter, name + " " + searchLink.term);
+  return [searchLink.label, url.href];
+}
+
+function validLinks(record, fallback) {
   return linkFields.flatMap(([label, field]) => {
-    const value = field === "cifra_url" && !String(record[field] ?? "").trim() ? demo?.cifra_url : record[field];
+    const value = String(record[field] ?? "").trim() || fallback?.[field];
     try {
       const url = new URL(value);
       if (!["https:", "http:"].includes(url.protocol) || url.username || url.password) return [];
@@ -259,9 +277,19 @@ function appendResults() {
     if (details) button.append(make("small", details));
     const line = excerpt ?? song.lines[0];
     if (line) button.append(snippet(line, terms));
-    button.onclick = () => select(song);
+    button.onclick = (event) => {
+      clearTimeout(pendingResultSelection);
+      if (event.detail === 0 || projection.mode === "clear" || projection.prepared) {
+        select(song);
+      } else if (event.detail === 1) {
+        // Deixe o clique duplo adicionar à fila sem apagar o canto projetado.
+        pendingResultSelection = setTimeout(() => select(song), 500);
+      }
+    };
     button.ondblclick = (event) => {
-      if (event.button === 0) enqueueSong(song);
+      if (event.button !== 0) return;
+      clearTimeout(pendingResultSelection);
+      enqueueSong(song);
     };
     button.oncontextmenu = (event) => openResultMenu(event, button, song);
     fragment.append(button);
@@ -272,6 +300,7 @@ function appendResults() {
 
 let terms = [];
 function renderResults() {
+  clearTimeout(pendingResultSelection);
   closeResultMenu();
   terms = [...new Set(tokenize(search.value).map(({ word }) => word))];
   matches = findMatches(terms);
@@ -284,22 +313,33 @@ function renderResults() {
 }
 
 function select(song) {
+  clearTimeout(pendingResultSelection);
+  const preparingNewSong = Boolean(song && song.id !== selected?.id);
   if (song !== selected) cursor = -1;
   selected = song;
+  el("song-home").hidden = Boolean(song);
+  el("song-header").hidden = !song;
+  el("slides-heading").hidden = !song;
+  slides.hidden = !song;
   for (const button of results.querySelectorAll(".result")) {
     button.setAttribute("aria-current", String(button.dataset.id === song?.id));
   }
-  el("song-title").textContent = song?.name ?? "Selecione uma música";
+  el("song-title").textContent = song?.name ?? "";
   el("song-info").textContent = song ? [song.hymnNumber && "Nº " + song.hymnNumber, song.artist,
     song.content.length + (song.content.length === 1 ? " slide" : " slides")].filter(Boolean).join(" · ") : "";
   el("enqueue").disabled = !song;
-  el("edit-song").disabled = !song || el("new-song").disabled;
+  el("edit-song").disabled = !adminAuthenticated || !song || el("new-song").disabled;
   el("delete-song").disabled = el("edit-song").disabled;
   el("links").replaceChildren();
   slides.replaceChildren();
   if (!song) return;
-  for (const [label, href] of song.links) {
-    const link = make("a", label);
+  const songLinks = new Map(song.links);
+  for (const [label] of linkFields) {
+    const direct = songLinks.get(label);
+    const destination = direct ? [label, direct] : songSearchLink(label, song.name);
+    if (!destination) continue;
+    const [title, href] = destination;
+    const link = make("a", title);
     const icon = make("span", " ↗");
     icon.setAttribute("aria-hidden", "true");
     link.append(icon);
@@ -317,7 +357,11 @@ function select(song) {
     slides.append(button);
   });
   if (!song.content.length) slides.append(make("p", "Esta música não tem slides.", "empty"));
-  highlightSlide();
+  if (preparingNewSong) {
+    publish({ mode: "black", text: "", prepared: true });
+  } else {
+    highlightSlide();
+  }
 }
 
 function highlightSlide() {
@@ -374,13 +418,14 @@ function paint(screen, state, fade = false) {
 }
 
 function publish(state) {
-  if (state.mode === "black" && projection.mode !== "black") projectionBeforeBlack = projection;
-  if (state.mode !== "black") projectionBeforeBlack = undefined;
+  if (state.prepared || state.mode !== "black") projectionBeforeBlack = undefined;
+  else if (projection.mode !== "black") projectionBeforeBlack = projection;
   projection = state;
   el("black").setAttribute("aria-pressed", String(state.mode === "black"));
   paint(preview, state);
   el("projection-state").textContent = state.mode === "live" ? state.name + " · Slide " + (state.index + 1) :
-    state.mode === "black" ? "Tela preta ativa" : "Sem texto projetado";
+    state.prepared ? "Tela preta · aguardando a primeira estrofe" :
+      state.mode === "black" ? "Tela preta ativa" : "Sem texto projetado";
   highlightSlide();
   if (!popup || popup.closed) return;
   const current = ++revision;
@@ -633,23 +678,143 @@ function addBundledHymns(data, bundledVersion) {
     const collection = repertorioInicial.filter((song) => song.id.startsWith(prefix));
     return collection.some((song) => savedIds.has(song.id)) ? [] : collection;
   });
-  if (!additions.length) return data;
-
+  const includeLinks = !applied.has(bundledLinkRevision);
+  let changed = Boolean(additions.length);
   const songs = data.musics.map((song) => {
     const bundled = bundledById.get(song?.id);
-    return bundled?.hinario_numero && !song.hinario_numero ?
-      { ...song, hinario_numero: bundled.hinario_numero } : song;
+    if (!bundled) return song;
+    const updates = {};
+    if (bundled.hinario_numero && !song.hinario_numero) updates.hinario_numero = bundled.hinario_numero;
+    if (includeLinks) {
+      const current = new Map(validLinks(song));
+      const defaults = new Map(validLinks(bundled));
+      for (const [label, field] of linkFields) {
+        if (searchableLinks.has(label) && !current.has(label) && defaults.has(label)) updates[field] = bundled[field];
+      }
+    }
+    if (!Object.keys(updates).length) return song;
+    changed = true;
+    return { ...song, ...updates };
   });
-  return { ...data, musics: [...songs, ...additions] };
+  return changed ? { ...data, musics: [...songs, ...additions] } : data;
 }
 
 function setRepertoireBusy(busy) {
-  for (const id of ["import", "export", "new-song"]) el(id).disabled = busy;
-  el("edit-song").disabled = busy || !selected;
-  el("delete-song").disabled = busy || !selected;
+  el("export").disabled = busy;
+  el("admin").disabled = busy;
+  for (const id of ["import", "new-song", "admin-logout"]) el(id).disabled = busy || !adminAuthenticated;
+  for (const id of ["edit-song", "delete-song"]) el(id).disabled = busy || !adminAuthenticated || !selected;
 }
 
-async function importRepertoire(file, handle) {
+function setAdminState(authenticated) {
+  adminAuthenticated = authenticated;
+  el("admin").hidden = authenticated;
+  el("admin-tools").hidden = !authenticated;
+  el("edit-song").hidden = !authenticated;
+  setRepertoireBusy(el("export").disabled);
+}
+
+async function serverRequest(path, options = {}) {
+  if (location.protocol === "file:") {
+    throw new Error("A administração precisa do endereço online do Canto.");
+  }
+  let response;
+  try {
+    response = await fetch(path, { cache: "no-store", ...options });
+  } catch {
+    throw new Error("O servidor do Canto está indisponível.");
+  }
+  const data = await response.json().catch(() => null);
+  if (response.status === 404 || !data) throw new Error("A administração precisa do endereço online do Canto.");
+  if (!response.ok) {
+    if (response.status === 401 && path !== "/api/login") setAdminState(false);
+    throw new Error(data.error || "O servidor não concluiu a operação.");
+  }
+  return { data, revision: response.headers.get("ETag") };
+}
+
+async function refreshSharedRepertoire() {
+  const remote = await serverRequest("/api/repertoire", { signal: AbortSignal.timeout(6500) });
+  if (!remote.revision || !Array.isArray(remote.data.musics)) throw new Error("O servidor não retornou o repertório.");
+  if (remote.revision === repertoireRevision) return;
+  repertoireRevision = remote.revision;
+  repertoireDocument = remote.data;
+  setCatalog(prepare(remote.data.musics));
+  await saveRepertoire(remote.data).catch(() => {});
+}
+
+async function saveSharedRepertoire(data, removedSongId) {
+  if (!adminAuthenticated || !repertoireRevision) throw new Error("Entre na administração para alterar o repertório.");
+  const saved = await serverRequest("/api/repertoire", {
+    method: "PUT",
+    headers: { "Content-Type": "application/json", "If-Match": repertoireRevision },
+    body: JSON.stringify(data)
+  });
+  repertoireRevision = saved.revision;
+  await saveRepertoire(data, removedSongId).catch(() => {});
+}
+
+el("admin").onclick = () => {
+  const offlineFile = location.protocol === "file:";
+  el("local-admin-help").hidden = !offlineFile;
+  adminForm.hidden = offlineFile;
+  adminForm.reset();
+  el("admin-error").hidden = true;
+  adminDialog.showModal();
+  if (offlineFile) el("cancel-local-admin").focus();
+};
+el("cancel-admin").onclick = () => adminDialog.close();
+el("cancel-local-admin").onclick = () => adminDialog.close();
+adminDialog.addEventListener("cancel", (event) => {
+  if (el("login-admin").disabled) event.preventDefault();
+});
+adminForm.onsubmit = async (event) => {
+  event.preventDefault();
+  const login = el("login-admin");
+  if (login.disabled) return;
+  const input = adminForm.elements.namedItem("password");
+  const password = input.value;
+  input.value = "";
+  el("admin-error").hidden = true;
+  login.disabled = true;
+  el("cancel-admin").disabled = true;
+  try {
+    await serverRequest("/api/login", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ password }),
+      signal: AbortSignal.timeout(10_000)
+    });
+    await refreshSharedRepertoire();
+    setAdminState(true);
+    adminDialog.close();
+    el("new-song").focus();
+    status.textContent = "Sessão de administração iniciada.";
+  } catch (error) {
+    el("admin-error").textContent = error.message;
+    el("admin-error").hidden = false;
+    input.focus();
+  } finally {
+    login.disabled = false;
+    el("cancel-admin").disabled = false;
+  }
+};
+el("admin-logout").onclick = async () => {
+  setRepertoireBusy(true);
+  try {
+    await serverRequest("/api/logout", { method: "POST", signal: AbortSignal.timeout(6500) });
+    setAdminState(false);
+    el("admin").focus();
+    status.textContent = "Sessão de administração encerrada.";
+  } catch (error) {
+    status.textContent = error.message;
+  } finally {
+    setRepertoireBusy(false);
+  }
+};
+
+async function importRepertoire(file) {
+  if (!adminAuthenticated || !window.confirm("Substituir o repertório compartilhado pelo conteúdo deste arquivo?")) return;
   setRepertoireBusy(true);
   status.textContent = "Importando " + file.name + "…";
   try {
@@ -663,17 +828,11 @@ async function importRepertoire(file, handle) {
     if (!Array.isArray(data?.musics)) throw new Error('O JSON deve conter um array na propriedade "musics".');
     const songs = prepare(data.musics);
     if (!songs.length) throw new Error("O arquivo não contém músicas com nome preenchido.");
-    try {
-      await saveRepertoire(data);
-    } catch {
-      throw new Error("O navegador não conseguiu salvar o repertório.");
-    }
+    await saveSharedRepertoire(data);
     repertoireDocument = data;
-    linkedFile = handle ? { handle, source } : undefined;
     search.value = "";
     setCatalog(songs);
-    status.textContent = songs.length + " músicas importadas e salvas neste navegador." +
-      (linkedFile ? " Arquivo vinculado: " + file.name + "." : "");
+    status.textContent = songs.length + " músicas importadas no repertório compartilhado.";
   } catch (error) {
     status.textContent = error.message;
   } finally {
@@ -681,20 +840,7 @@ async function importRepertoire(file, handle) {
   }
 }
 
-el("import").onclick = async () => {
-  if (typeof window.showOpenFilePicker === "function") {
-    try {
-      const [handle] = await window.showOpenFilePicker({
-        types: [{ description: "Repertório JSON", accept: { "application/json": [".json"] } }]
-      });
-      await importRepertoire(await handle.getFile(), handle);
-      return;
-    } catch (error) {
-      if (error.name === "AbortError") return;
-    }
-  }
-  el("file").click();
-};
+el("import").onclick = () => { if (adminAuthenticated) el("file").click(); };
 el("file").onchange = (event) => {
   const file = event.target.files[0];
   event.target.value = "";
@@ -706,6 +852,7 @@ function encodeRepertoire(data) {
 }
 
 el("export").onclick = () => {
+  if (!adminAuthenticated) return;
   const url = URL.createObjectURL(new Blob([encodeRepertoire(repertoireDocument)], { type: "application/json" }));
   const link = make("a");
   link.href = url;
@@ -715,6 +862,7 @@ el("export").onclick = () => {
 };
 
 function openSongEditor(song) {
+  if (!adminAuthenticated) return;
   editingSong = song;
   songForm.reset();
   songForm.querySelector("details").open = false;
@@ -733,9 +881,7 @@ function openSongEditor(song) {
       inputs.namedItem(field).value = originalLinks.get(label) ?? "";
     }
   }
-  el("editor-destination").textContent = linkedFile ?
-    "O canto será salvo neste navegador e no arquivo " + linkedFile.handle.name + ", se a gravação for autorizada." :
-    "O canto será salvo neste navegador. Use Baixar JSON para guardar o repertório atualizado.";
+  el("editor-destination").textContent = "As alterações serão salvas no repertório compartilhado.";
   editor.showModal();
 }
 el("new-song").onclick = () => openSongEditor();
@@ -745,38 +891,9 @@ editor.addEventListener("cancel", (event) => {
   if (el("save-song").disabled) event.preventDefault();
 });
 
-async function writeLinkedRepertoire(file, source) {
-  const current = await file.handle.getFile();
-  if (await current.text() !== file.source) {
-    throw new Error("O arquivo foi alterado fora do Canto. Baixe o JSON atualizado para conferir as duas versões.");
-  }
-  const writable = await file.handle.createWritable();
-  try {
-    await writable.write(source);
-    await writable.close();
-  } catch (error) {
-    await writable.abort().catch(() => {});
-    throw error;
-  }
-  file.source = source;
-}
-
-async function repertoireSaveMessage(file, permission, data, action) {
-  const localMessage = action + " neste navegador.";
-  if (!file) return localMessage;
-  if (permission !== "granted") return localMessage + " Para salvar uma cópia do arquivo, use Baixar JSON.";
-  try {
-    await writeLinkedRepertoire(file, encodeRepertoire(data));
-    return action + " no arquivo " + file.handle.name + " e neste navegador.";
-  } catch {
-    linkedFile = undefined;
-    return localMessage + " O arquivo vinculado não foi atualizado. Use Baixar JSON.";
-  }
-}
-
 songForm.addEventListener("submit", async (event) => {
   event.preventDefault();
-  if (el("save-song").disabled) return;
+  if (!adminAuthenticated || el("save-song").disabled) return;
   editorError.hidden = true;
   const fields = new FormData(songForm);
   const name = fields.get("name").trim();
@@ -816,23 +933,16 @@ songForm.addEventListener("submit", async (event) => {
   const data = { ...repertoireDocument, musics };
   const songs = prepare(musics);
   const song = songs.find((item) => item.sourceIndex === sourceIndex);
-  const file = linkedFile;
   el("save-song").disabled = true;
   el("cancel-song").disabled = true;
   setRepertoireBusy(true);
   try {
-    const permission = file ? await file.handle.requestPermission({ mode: "readwrite" }).catch(() => "denied") : "";
-    try {
-      await saveRepertoire(data);
-    } catch {
-      throw new Error("O navegador não conseguiu salvar o canto. A letra continua no formulário.");
-    }
+    await saveSharedRepertoire(data);
     repertoireDocument = data;
     search.value = song.name;
     setCatalog(songs, queue, song.id);
-    const message = await repertoireSaveMessage(file, permission, data, "Canto salvo");
     editor.close();
-    status.textContent = message;
+    status.textContent = "Canto salvo no repertório compartilhado.";
   } catch (error) {
     editorError.textContent = error.message;
     editorError.hidden = false;
@@ -845,9 +955,8 @@ songForm.addEventListener("submit", async (event) => {
 });
 
 el("delete-song").onclick = () => {
-  if (!editor.open || !editingSong) return;
-  el("delete-description").textContent = "“" + editingSong.name + "” será removido do repertório e da fila." +
-    (linkedFile ? " A exclusão também será gravada no JSON vinculado se o navegador autorizar." : "");
+  if (!adminAuthenticated || !editor.open || !editingSong) return;
+  el("delete-description").textContent = "“" + editingSong.name + "” será removido do repertório compartilhado e da fila.";
   el("delete-error").hidden = true;
   deleteDialog.showModal();
 };
@@ -859,7 +968,7 @@ deleteDialog.addEventListener("cancel", (event) => {
 el("delete-form").addEventListener("submit", async (event) => {
   event.preventDefault();
   const song = editingSong;
-  if (!editor.open || !deleteDialog.open || !song || confirmDelete.disabled) return;
+  if (!adminAuthenticated || !editor.open || !deleteDialog.open || !song || confirmDelete.disabled) return;
   const previousSongs = new Map(catalog.map((item) => [item.sourceIndex, item]));
   const used = new Set();
   const musics = repertoireDocument.musics.flatMap((record, index) => {
@@ -872,23 +981,21 @@ el("delete-form").addEventListener("submit", async (event) => {
   });
   const data = { ...repertoireDocument, musics };
   const songs = prepare(musics);
-  const file = linkedFile;
   el("delete-error").hidden = true;
   confirmDelete.disabled = true;
   el("cancel-delete").disabled = true;
   setRepertoireBusy(true);
   try {
-    const permission = file ? await file.handle.requestPermission({ mode: "readwrite" }).catch(() => "denied") : "";
-    await saveRepertoire(data, song.id);
+    await saveSharedRepertoire(data, song.id);
     repertoireDocument = data;
     setCatalog(songs, queue.filter((id) => id !== song.id));
     if (projectionBeforeBlack?.songId === song.id) projectionBeforeBlack = undefined;
     if (projection.songId === song.id) publish({ mode: "clear", text: "" });
-    status.textContent = await repertoireSaveMessage(file, permission, data, "Canto excluído");
+    status.textContent = "Canto excluído do repertório compartilhado.";
     deleteDialog.close();
     editor.close();
-  } catch {
-    el("delete-error").textContent = "O navegador não conseguiu concluir a exclusão.";
+  } catch (error) {
+    el("delete-error").textContent = error.message;
     el("delete-error").hidden = false;
   } finally {
     confirmDelete.disabled = false;
@@ -938,13 +1045,21 @@ results.addEventListener("scroll", () => {
   closeResultMenu();
   if (shown < matches.length && results.scrollTop + results.clientHeight >= results.scrollHeight - 140) appendResults();
 });
+el("start-search").onclick = () => search.focus();
+el("return-home").onclick = () => {
+  select(undefined);
+  search.value = "";
+  renderResults();
+  publish({ mode: "clear", text: "" });
+  el("start-search").focus();
+};
 el("open-screen").onclick = openProjection;
 el("black").onclick = () => publish(projection.mode === "black" ?
   projectionBeforeBlack ?? { mode: "clear", text: "" } : { mode: "black", text: "" });
 el("clear").onclick = () => publish({ mode: "clear", text: "" });
 
 document.addEventListener("keydown", (event) => {
-  if (editor.open || deleteDialog.open || resultMenuIsOpen() ||
+  if (adminDialog.open || editor.open || deleteDialog.open || resultMenuIsOpen() ||
       event.defaultPrevented || event.isComposing) return;
   const key = event.key.toLowerCase();
   const editing = event.target instanceof HTMLElement && (event.target.matches("input,textarea,select") || event.target.isContentEditable);
@@ -995,18 +1110,28 @@ setCatalog(prepare(repertorioInicial));
 publish(projection);
 setRepertoireBusy(true);
 el("save").disabled = true;
-readSaved().then(async (saved) => {
+async function initializeRepertoire() {
+  const saved = await readSaved().catch(() => ({}));
   const { document, bundledVersion } = loadRepertoire(saved.records);
   repertoireDocument = addBundledHymns(document, bundledVersion);
   const songs = repertoireDocument.musics === repertorioInicial ? catalog : prepare(repertoireDocument.musics);
   setCatalog(songs, Array.isArray(saved.queue) ? saved.queue : []);
   if (repertoireDocument !== document) {
-    await saveRepertoire(repertoireDocument);
-    status.textContent = "Hinário incluído no repertório deste navegador.";
+    await saveRepertoire(repertoireDocument).catch(() => {});
+    status.textContent = "Repertório atualizado neste navegador.";
   }
-}).catch(() => {
-  status.textContent = "O armazenamento local está indisponível neste navegador.";
-}).finally(() => {
+  if (location.protocol !== "file:") {
+    try {
+      await refreshSharedRepertoire();
+      const session = await serverRequest("/api/session", { signal: AbortSignal.timeout(4500) });
+      setAdminState(session.data.authenticated === true);
+      navigator.serviceWorker?.register("/service-worker.js").catch(() => {});
+    } catch {
+      setAdminState(false);
+    }
+  }
+}
+initializeRepertoire().finally(() => {
   setRepertoireBusy(false);
   el("save").disabled = false;
 });

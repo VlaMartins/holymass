@@ -391,6 +391,38 @@ mark {
   padding: 20px;
 }
 
+.song > [hidden] {
+  display: none;
+}
+
+.song-home {
+  display: grid;
+  flex: 1;
+  place-items: center;
+  padding: clamp(24px, 5vw, 56px) 12px;
+  text-align: center;
+}
+
+.song-home-content {
+  max-width: 32ch;
+}
+
+.song-home .brand-icon {
+  margin: 0 auto 14px;
+}
+
+.song-home p {
+  margin: 0 0 18px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.song-home .primary {
+  width: auto;
+  padding-inline: 18px;
+}
+
 .song-header {
   border-bottom: 1px solid var(--border);
   padding-bottom: 16px;
@@ -671,20 +703,37 @@ footer {
 .panel-dialog::backdrop {
   background: var(--backdrop);
 }
-#song-form, #delete-form {
+#admin-tools[hidden] {
+  display: none;
+}
+
+#admin-form[hidden] {
+  display: none;
+}
+
+#admin-title, #local-admin-help p {
+  margin-bottom: 12px;
+}
+
+#local-admin-help a {
+  display: inline-flex;
+  align-items: center;
+}
+
+#admin-form, #song-form, #delete-form {
   display: grid;
   gap: 12px;
 }
-#song-form h2, #delete-form h2 {
+#admin-title, #song-form h2, #delete-form h2 {
   font-size: 20px;
 }
-#song-form label {
+#admin-form label, #song-form label {
   display: grid;
   gap: 5px;
   font-size: 13px;
   font-weight: 650;
 }
-#song-form input, #song-form textarea {
+#admin-form input, #song-form input, #song-form textarea {
   width: 100%;
   min-width: 0;
   border: 1px solid var(--border);

@@ -18,9 +18,13 @@
   <div class="brand"><span class="brand-icon" aria-hidden="true">♫</span><div><strong>Canto</strong><small>Projeção de celebrações</small></div></div>
   <div class="repertoire-actions">
     <button id="theme-toggle" class="outline" type="button">Modo escuro</button>
-    <button id="import" class="outline">↑ <span>Importar JSON</span></button>
-    <button id="export" class="outline">↓ <span>Baixar JSON</span></button>
-    <button id="new-song" class="primary">＋ Novo canto</button>
+    <button id="admin" class="outline" type="button">Administração</button>
+    <div id="admin-tools" class="repertoire-actions" hidden>
+      <button id="import" class="outline" type="button">↑ Importar JSON</button>
+      <button id="export" class="outline" type="button">↓ Baixar JSON</button>
+      <button id="new-song" class="primary" type="button">＋ Novo canto</button>
+      <button id="admin-logout" class="subtle" type="button">Sair da administração</button>
+    </div>
   </div>
   <input type="file" id="file" accept=".json,application/json" hidden>
 </header>
@@ -35,13 +39,21 @@
       <div class="queue-actions"><button id="save" class="outline">Salvar fila</button><button id="clear-queue" class="subtle">Limpar fila</button></div>
     </div>
   </section>
-  <section class="panel song" aria-labelledby="song-title">
-    <div class="song-header">
-      <div class="eyebrow" id="song-info"></div><h1 id="song-title"></h1>
-      <div class="song-actions"><button id="enqueue" class="outline">＋ Adicionar à fila</button><button id="edit-song" class="outline">Editar canto</button><div id="links"></div></div>
+  <section class="panel song" aria-label="Painel do canto">
+    <div id="song-home" class="song-home">
+      <div class="song-home-content">
+        <span class="brand-icon" aria-hidden="true">♫</span>
+        <h1>Escolha um canto</h1>
+        <p>Busque pelo título, número ou trecho, ou escolha um canto na fila da celebração.</p>
+        <button id="start-search" class="primary" type="button">Buscar canto</button>
+      </div>
     </div>
-    <div class="slides-heading"><h2>Slides</h2><small class="muted">Clique em um slide para projetar</small></div>
-    <div id="slides" class="slides"></div>
+    <div id="song-header" class="song-header" hidden>
+      <div class="eyebrow" id="song-info"></div><h1 id="song-title"></h1>
+      <div class="song-actions"><button id="enqueue" class="outline">＋ Adicionar à fila</button><button id="edit-song" class="outline" hidden>Editar canto</button><div id="links"></div><button id="return-home" class="subtle" type="button">Voltar ao início</button></div>
+    </div>
+    <div id="slides-heading" class="slides-heading" hidden><h2>Slides</h2><small class="muted">Clique em um slide para projetar</small></div>
+    <div id="slides" class="slides" hidden></div>
   </section>
   <aside class="panel controls" aria-labelledby="projection-heading">
     <div class="section-head"><h2 id="projection-heading">Telão</h2><span id="connection" class="connection">Fechado</span></div>
@@ -59,6 +71,25 @@
 <div id="result-menu" popover>
   <button id="enqueue-menu-item" type="button" autofocus>Adicionar à fila da celebração</button>
 </div>
+<dialog id="admin-dialog" class="panel-dialog" aria-labelledby="admin-title">
+  <h2 id="admin-title">Administração</h2>
+  <div id="local-admin-help" hidden>
+    <p class="muted">Você abriu a versão offline. Acesse o servidor local para entrar com a senha.</p>
+    <div class="editor-actions">
+      <button id="cancel-local-admin" type="button" class="outline">Fechar</button>
+      <a class="primary" href="http://127.0.0.1:3000" target="_blank" rel="noopener">Abrir administração local</a>
+    </div>
+  </div>
+  <form id="admin-form">
+    <p class="muted">Entre para cadastrar, editar ou excluir cantos do repertório compartilhado.</p>
+    <label>Senha do administrador <input name="password" type="password" autocomplete="current-password" required autofocus></label>
+    <p id="admin-error" class="editor-error" role="alert" hidden></p>
+    <div class="editor-actions">
+      <button id="cancel-admin" type="button" class="outline">Cancelar</button>
+      <button id="login-admin" type="submit" class="primary">Entrar</button>
+    </div>
+  </form>
+</dialog>
 <dialog id="song-editor" class="panel-dialog" aria-labelledby="editor-title">
   <form id="song-form">
     <h2 id="editor-title">Novo canto</h2>
